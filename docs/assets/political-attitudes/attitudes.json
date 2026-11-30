@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-21",
+    "updated": "2026-11-30",
     "n": 54
   },
   "attitudes": [
@@ -381,8 +381,8 @@
       "measure": "Average position on the environment and the climate, from 0 (environment first) to 10 (growth first)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 197,
-      "n_surveys": 104,
+      "n_readings": 201,
+      "n_surveys": 105,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
@@ -390,6 +390,7 @@
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
@@ -397,7 +398,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -410,8 +411,8 @@
       "measure": "Average position on immigration and refugees, from 0 (open) to 10 (restrictive)",
       "start": "1991-08-01",
       "last_data": "2026-07-07",
-      "n_readings": 316,
-      "n_surveys": 126,
+      "n_readings": 317,
+      "n_surveys": 127,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -419,12 +420,13 @@
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -592,8 +594,8 @@
       "measure": "Average satisfaction with the way democracy works in Poland, from 0 (not at all satisfied) to 10 (very satisfied)",
       "start": "1990-03-01",
       "last_data": "2026-03-25",
-      "n_readings": 167,
-      "n_surveys": 165,
+      "n_readings": 169,
+      "n_surveys": 167,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -609,7 +611,7 @@
         "Polish National Election Study (PGSW)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -622,8 +624,8 @@
       "measure": "Average support for democracy as the best form of government, from 0 (another system can be better) to 10 (democracy is best)",
       "start": "1992-09-01",
       "last_data": "2025-10-07",
-      "n_readings": 172,
-      "n_surveys": 81,
+      "n_readings": 175,
+      "n_surveys": 82,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
@@ -635,7 +637,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -674,8 +676,8 @@
       "measure": "Average position on executive power, from 0 (a constrained executive) to 10 (a strong leader unconstrained by parliament)",
       "start": "1992-01-01",
       "last_data": "2025-12-15",
-      "n_readings": 71,
-      "n_surveys": 56,
+      "n_readings": 98,
+      "n_surveys": 58,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
@@ -688,7 +690,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -750,20 +752,21 @@
       "measure": "Average sense of political efficacy, from 0 (people like me have no say) to 10 (people like me have a say)",
       "start": "1991-01-01",
       "last_data": "2026-03-25",
-      "n_readings": 151,
-      "n_surveys": 119,
+      "n_readings": 152,
+      "n_surveys": 120,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
+        "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1172,9 +1175,9 @@
       "question": "How often do Poles go to church?",
       "measure": "Average frequency of attending religious services, from 0 (never) to 10 (more than once a week)",
       "start": "1990-03-01",
-      "last_data": "2026-10-06",
-      "n_readings": 488,
-      "n_surveys": 487,
+      "last_data": "2026-11-10",
+      "n_readings": 491,
+      "n_surveys": 490,
       "sources": [
         "CBOS",
         "Central and Eastern Eurobarometer",
@@ -1189,7 +1192,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1202,8 +1205,8 @@
       "measure": "Average religiosity, from 0 (not at all religious) to 10 (deeply religious)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 416,
-      "n_surveys": 350,
+      "n_readings": 417,
+      "n_surveys": 351,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
@@ -1218,7 +1221,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1231,15 +1234,16 @@
       "measure": "Average belief that hidden forces or conspiracies shape events, from 0 (disbelief) to 10 (strong belief)",
       "start": "1995-09-01",
       "last_data": "2023-04-29",
-      "n_readings": 31,
-      "n_surveys": 17,
+      "n_readings": 33,
+      "n_surveys": 18,
       "sources": [
         "CBOS",
         "European Social Survey",
+        "Other surveys",
         "Polish National Election Study (PGSW)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
