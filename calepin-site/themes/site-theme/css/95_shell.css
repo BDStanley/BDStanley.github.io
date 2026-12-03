@@ -90,6 +90,9 @@ html.has-app #ribbon { display: none; }
   padding: 7px 13px; width: auto; font: inherit; font-size: 13px; line-height: 1.3; color: var(--h-ink); white-space: nowrap;
 }
 #ribbon .seg button + button { border-left: 1px solid var(--h-rule); }
+#ribbon .seg button:focus { box-shadow: none; outline: none; }
+#ribbon .seg button:focus-visible { outline: 2px solid var(--h-plum); outline-offset: -3px; }
+#ribbon .seg:has(:focus) { box-shadow: none; }
 #ribbon .seg button[aria-pressed="true"] { background: var(--h-red); color: #fff; font-weight: 500; }
 
 /* ---- Desk and panels ---------------------------------------------------------- */
@@ -194,6 +197,16 @@ ol.pubs .c { flex: none; min-width: 64px; text-align: right; font-size: 12px; co
 ol.pubs .c b { display: block; font-size: 19px; font-weight: 300; color: var(--h-ink); }
 ol.pubs .c a { color: inherit !important; text-decoration: none !important; }
 
+/* Research projects and Media: rows on the same pattern, with a wider date
+   column, a title over one or two grey lines, and a count after each section label. */
+ol.pubs.rows .y { width: 80px; white-space: nowrap; }
+ol.pubs .t .ttl { font-weight: 500; }
+ol.pubs .t a.ttl, ol.pubs .t a.plain { color: var(--h-ink) !important; text-decoration: none !important; }
+ol.pubs .t .sub { display: block; font-size: 14px; color: var(--h-soft); margin-top: 2px; }
+ol.pubs .t .det { display: block; font-size: 13px; color: var(--h-grey); line-height: 1.45; margin-top: 3px; }
+ol.pubs .c .chip { margin-top: 3px; }
+.pub-section h3 .n { color: var(--h-grey); margin-left: 6px; }
+
 /* ---- Polish political analyses ------------------------------------------------ */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 10px; }
 .card { display: flex; gap: 14px; align-items: flex-start; padding: 10px; border: 1px solid var(--h-line); border-radius: 8px; color: var(--h-ink) !important; text-decoration: none !important; }
@@ -209,6 +222,7 @@ ol.pubs .c a { color: inherit !important; text-decoration: none !important; }
   #ribbon .seg button[aria-pressed="false"]:hover { background: var(--h-hover); }
   .card:hover, .thumbs a:hover { background: #f6f6f6; border-color: var(--h-panel-border); }
   .rowl:hover, .kv:hover span, .toc a:hover { color: var(--h-red) !important; }
+  ol.pubs .t a.ttl:hover, ol.pubs .t a.plain:hover { color: var(--h-red) !important; }
   .stat:hover { background: #efefef; }
 }
 
@@ -260,3 +274,55 @@ ol.pubs .c a { color: inherit !important; text-decoration: none !important; }
 body > .academic-page > main:has(.gc-book) { max-width: 1180px; }
 .gc-book { width: auto !important; margin-left: 0 !important; }
 .embed-frame:not(.embed-frame--app) { position: static; left: auto; transform: none; width: 100%; }
+
+/* ---- Teaching course pages (lib/teaching.typ) --------------------------------
+   The same panels and rows as the course landing pages on the Netlify teaching
+   site (Teaching repo, house_site.css): by type or by session, switched in the
+   ribbon. */
+.teach { gap: 12px; }
+.teach-head { display: flex; align-items: baseline; gap: 16px; padding: 0 4px; }
+.teach-head a { font-size: 14px; color: var(--h-grey) !important; text-decoration: none !important; white-space: nowrap; }
+.teach-head h1 { margin: 0 !important; font-size: 26px !important; font-weight: 300 !important; color: var(--h-red); line-height: 1.2; }
+.teach .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; align-items: start; }
+.teach .view-session { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.teach[data-view="type"] .view-session, .teach[data-view="session"] .view-type { display: none; }
+.teach .panel > h2 small { margin-left: auto; }
+.teach .panel h3 { margin: 14px 0 4px !important; font-size: 11px !important; font-weight: 500 !important; letter-spacing: 0.15em; text-transform: uppercase; color: var(--h-red); }
+.teach .panel .eyebrow { margin-bottom: 2px; }
+.teach .panel.session > h2 { font-size: 19px !important; }
+.teach .empty { margin: 4px 0 8px; color: var(--h-soft); }
+.teach .row {
+  display: flex; gap: 12px; align-items: flex-start; min-height: 44px;
+  padding: 9px 6px; border-top: 1px solid var(--h-line); border-radius: 6px;
+  color: var(--h-ink) !important; text-decoration: none !important;
+}
+.teach .row .n {
+  flex: none; width: 26px; height: 26px; margin-top: 1px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--h-desk); font-size: 13px; font-weight: 500;
+}
+.teach .row .ki { flex: none; width: 22px; height: 22px; margin-top: 1px; fill: none; stroke: var(--h-grey); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.teach .row .t { flex: 1; min-width: 0; font-size: 15px; line-height: 1.35; }
+.teach .row .t a:not(.chip) { color: var(--h-ink) !important; text-decoration: none !important; }
+.teach .row .k { display: block; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--h-grey); }
+.teach .row .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.teach .row.soon { color: var(--h-grey) !important; }
+.teach .row.soon .n { background: none; border: 1px dashed #bbbbbb; color: var(--h-grey); }
+.teach .row.soon .t { font-size: 14px; }
+.teach .panel.soon { background: transparent; border-style: dashed; padding-bottom: 14px; }
+.teach .panel.soon > h2 { color: var(--h-grey); font-size: 16px !important; margin: 0 !important; }
+.teach .panel.soon .eyebrow { color: var(--h-grey); }
+#ribbon .info { justify-content: center; gap: 2px; padding: 6px 16px; font-size: 13px; border-right: 0; white-space: nowrap; }
+#ribbon .info b { font-weight: 500; }
+#ribbon .muted { color: var(--h-grey); }
+@media (hover: hover) {
+  .teach a.row:hover { background: #f6f6f6; color: var(--h-red) !important; }
+  .teach .row .t a:not(.chip):hover { color: var(--h-red) !important; }
+  .teach .chip:hover { background: rgba(165, 44, 96, 0.18); }
+}
+@media (max-width: 699px) {
+  .teach .cols, .teach .view-session { grid-template-columns: 1fr; gap: 10px; }
+  .teach .row { padding: 11px 4px; }
+  .teach-head { flex-direction: column; gap: 2px; }
+  #ribbon .info { display: none; }
+}

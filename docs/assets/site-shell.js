@@ -6,7 +6,8 @@
 //  - moves a page's own ribbon groups (.page-ribbon > .grp) into the ribbon in
 //    place of the default ones, and its status note (.page-status) into the
 //    status bar, so a page keeps its controls in its own source;
-//  - wires the ribbon's filters and sort orders (data-filter / data-sort);
+//  - wires the ribbon's filters and sort orders (data-filter / data-sort) and
+//    view switch (data-set-view);
 //  - measures the tab row, ribbon and status bar so an analysis app's frame
 //    fills the space between them (--chrome in css/95_shell.css).
 (() => {
@@ -72,6 +73,23 @@
       list.append(...items);
     });
   }));
+
+  // ---- A page with two views (Teaching course pages) -------------------------
+  // Buttons with data-set-view switch the data-view of the page's [data-view]
+  // container; the choice is remembered, as on the Netlify teaching site.
+  const viewed = document.querySelector(".desk[data-view]");
+  const viewBtns = [...document.querySelectorAll("[data-set-view]")];
+  if (viewed && viewBtns.length) {
+    const setView = v => {
+      viewed.dataset.view = v;
+      viewBtns.forEach(b => b.setAttribute("aria-pressed", b.dataset.setView === v ? "true" : "false"));
+    };
+    try { if (localStorage.getItem("landing-view") === "session") setView("session"); } catch (e) {}
+    viewBtns.forEach(b => b.addEventListener("click", () => {
+      setView(b.dataset.setView);
+      try { localStorage.setItem("landing-view", b.dataset.setView); } catch (e) {}
+    }));
+  }
 
   // ---- Room for an app frame -------------------------------------------------
   const fit = () => {

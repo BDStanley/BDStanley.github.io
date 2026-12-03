@@ -166,4 +166,4 @@ include = [
 # Keep theme internals and the CV Typst sources from being built as site pages.
 # (cv/cv.yml is still read by the publications/research-projects pages via yaml().)
 [pages]
-exclude = ["themes/**", "cv/**", "_site/**"]
+exclude = ["themes/**", "cv/**", "lib/**", "_site/**"]

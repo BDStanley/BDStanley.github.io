@@ -5,12 +5,19 @@ READ-ONLY with respect to the Teaching repo (BDStanley/Classes). It parses the
 Quarto sources there and writes Typst pages into THIS site:
 
     pages/teaching.typ              the landing page (Heiss-style flat course list)
-    pages/teaching/<slug>.typ       one page per course (slide/handout link lists)
+    pages/teaching/<slug>.typ       one page per course (a stub; see lib/teaching.typ)
+    data/teaching.json              the Teaching repo's landing.json, copied
 
-The per-course pages list the same links/stubs as the Teaching repo's `.qmd`
-files; each link points at the already-rendered artifact on the Netlify
-teaching site (https://bdstanley.netlify.app/<stub>). Nothing is copied or
-re-rendered — only the small index/course markdown is read.
+Both are drawn from the Teaching repo's landing.json, which its
+scripts/gen_landing.py writes beside the course landing pages it generates for
+the Netlify teaching site (https://bdstanley.netlify.app). The file is copied
+here as data/teaching.json, and each course page is a stub that hands its slug to
+lib/teaching.typ, which draws the page as the Netlify one is drawn: slides,
+handouts and exercises by type or by session (the ribbon's View switch), greyed
+rows for files not yet released, chips for answer keys, the Quiz button and the
+course code. landing.json holds links only for released files, since this
+repository is public; a file released since the Teaching site was last built
+shows as greyed here until both have been rebuilt.
 
 build.sh runs this before `calepin compile`, so editing the Teaching repo and
 rebuilding benstanley.eu reflects the changes here. The Teaching repo location
@@ -20,6 +27,7 @@ TEACHING_NETLIFY_BASE.
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import shutil
@@ -34,6 +42,7 @@ SITE_DIR = SCRIPT_DIR.parent                           # calepin-site
 PAGES_DIR = SITE_DIR / "pages"
 LANDING_FILE = PAGES_DIR / "teaching.typ"
 COURSE_DIR = PAGES_DIR / "teaching"
+DATA_FILE = SITE_DIR / "data" / "teaching.json"
 
 # Default: the sibling Teaching checkout (…/Positron/Teaching).
 DEFAULT_TEACHING_SRC = SITE_DIR.parent.parent / "Teaching"
@@ -111,12 +120,6 @@ SEASONS = {
     "zimowy": (1, "Winter", "Zima"),
 }
 
-LINK_RE = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")
-H_RE = re.compile(r"^(#{2,6})\s+(.*)$")
-OL_RE = re.compile(r"^\s*\d+\.\s+(.*)$")
-UL_RE = re.compile(r"^\s*[-*]\s+(.*)$")
-INDEX_TERM_RE = re.compile(r"^##\s+(.*)$")
-INDEX_COURSE_RE = re.compile(r"^###\s+\[([^\]]+)\]\(([^)]+)\)\s*$")
 
 
 # ---------------------------------------------------------------------------
@@ -130,34 +133,6 @@ def smart(s: str) -> str:
 def tystr(s: str) -> str:
     """Escape a (display) string for use inside a Typst string literal."""
     return smart(s).replace("\\", "\\\\").replace('"', '\\"')
-
-
-def resolve_href(target: str) -> str:
-    """Turn a Teaching-repo link target into an absolute URL on the Netlify site,
-    keeping the original stub/path exactly as authored."""
-    t = target.strip()
-    if t.startswith("http://") or t.startswith("https://"):
-        return t
-    if t.startswith("/"):
-        return NETLIFY_BASE + t
-    return NETLIFY_BASE + "/" + t
-
-
-def split_frontmatter(text: str) -> tuple[dict, str]:
-    """Return (frontmatter dict (title only), body) for a .qmd file."""
-    lines = text.splitlines()
-    fm: dict[str, str] = {}
-    body = lines
-    if lines and lines[0].strip() == "---":
-        for i in range(1, len(lines)):
-            if lines[i].strip() == "---":
-                for fl in lines[1:i]:
-                    m = re.match(r"^title:\s*(.+)$", fl.strip())
-                    if m:
-                        fm["title"] = m.group(1).strip().strip('"').strip("'")
-                body = lines[i + 1 :]
-                break
-    return fm, "\n".join(body)
 
 
 # ---------------------------------------------------------------------------
@@ -225,103 +200,19 @@ def hex_src(slug: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# Parsing course bodies into blocks
-# ---------------------------------------------------------------------------
-def parse_item_parts(item: str):
-    """Split a list item into ordered parts: ('link', label, href) | ('text', s)."""
-    parts = []
-    pos = 0
-    for m in LINK_RE.finditer(item):
-        if m.start() > pos:
-            txt = item[pos : m.start()]
-            if txt:
-                parts.append(("text", txt))
-        parts.append(("link", m.group(1), resolve_href(m.group(2))))
-        pos = m.end()
-    tail = item[pos:]
-    if tail:
-        parts.append(("text", tail))
-    return parts
-
-
-def parse_course_body(body: str):
-    """Return an ordered list of blocks: heading / olist / ulist."""
-    blocks = []
-    cur_list = None  # ("ol"|"ul", [items])
-
-    def flush():
-        nonlocal cur_list
-        if cur_list:
-            blocks.append(("olist" if cur_list[0] == "ol" else "ulist", cur_list[1]))
-            cur_list = None
-
-    for raw in body.splitlines():
-        line = raw.rstrip()
-        hm = H_RE.match(line)
-        if hm:
-            flush()
-            blocks.append(("heading", len(hm.group(1)), hm.group(2).strip()))
-            continue
-        om = OL_RE.match(line)
-        if om:
-            if not cur_list or cur_list[0] != "ol":
-                flush()
-                cur_list = ("ol", [])
-            cur_list[1].append(parse_item_parts(om.group(1).strip()))
-            continue
-        um = UL_RE.match(line)
-        if um:
-            if not cur_list or cur_list[0] != "ul":
-                flush()
-                cur_list = ("ul", [])
-            cur_list[1].append(parse_item_parts(um.group(1).strip()))
-            continue
-        # blank or other → break any open list
-        if line.strip() == "":
-            flush()
-    flush()
-    return blocks
-
-
-# ---------------------------------------------------------------------------
 # Emitting Typst
 # ---------------------------------------------------------------------------
-def emit_item(parts) -> str:
-    """One list item as a Typst code block evaluating to content."""
-    pieces = []
-    for p in parts:
-        if p[0] == "link":
-            pieces.append('link("%s", "%s")' % (tystr(p[2]), tystr(p[1])))
-        else:
-            pieces.append('[#"%s"]' % tystr(p[1]))
-    return "{ " + " + ".join(pieces) + " }"
-
-
-def emit_list(kind: str, items) -> str:
-    fn = "enum" if kind == "olist" else "list"
-    body = ",\n  ".join(emit_item(it) for it in items)
-    return "#%s(\n  %s,\n)" % (fn, body)
-
-
-def emit_course_page(title: str, blocks) -> str:
-    out = [GENERATED_NOTE]
-    out.append('#set document(title: "%s")' % tystr(title))
-    out.append('#metadata((title: "%s")) <website-metadata>' % tystr(title))
-    out.append("")
-    out.append(
-        '#html.elem("p", attrs: (class: "teaching-back"))[#link("../teaching.html", "← All courses")]'
-    )
-    out.append("")
-    out.append('#heading(level: 1)[#"%s"]' % tystr(title))
-    out.append("")
-    for b in blocks:
-        if b[0] == "heading":
-            level = max(2, b[1])  # course title is the only h1
-            out.append('#heading(level: %d)[#"%s"]' % (level, tystr(b[2])))
-        else:
-            out.append(emit_list(b[0], b[1]))
-        out.append("")
-    return "\n".join(out).rstrip() + "\n"
+def emit_course_page(slug: str, title: str) -> str:
+    """A course page: the title for the tab and the metadata, then the shared
+    template (lib/teaching.typ) draws the rest from data/teaching.json."""
+    return "\n".join([
+        GENERATED_NOTE,
+        '#set document(title: "%s")' % tystr(title),
+        '#metadata((title: "%s")) <website-metadata>' % tystr(title),
+        '#import "/lib/teaching.typ": course-page',
+        '#course-page("%s")' % slug,
+        "",
+    ])
 
 
 def emit_landing(entries) -> str:
@@ -359,28 +250,18 @@ def emit_landing(entries) -> str:
 # Main
 # ---------------------------------------------------------------------------
 def main() -> int:
-    index = TEACHING_SRC / "index.qmd"
-    if not index.is_file():
+    source = TEACHING_SRC / "landing.json"
+    if not source.is_file():
         print(
-            "  [teaching] source not found at %s — skipping (existing pages kept)."
-            % TEACHING_SRC,
+            "  [teaching] %s not found — skipping (existing pages kept)." % source,
             file=sys.stderr,
         )
         return 0
-
-    # Parse the landing index: terms -> courses (title + slug), preserving order.
-    terms = []
-    cur = None
-    for line in index.read_text(encoding="utf-8").splitlines():
-        tm = INDEX_TERM_RE.match(line)
-        if tm:
-            cur = {"name": tm.group(1).strip(), "courses": []}
-            terms.append(cur)
-            continue
-        cm = INDEX_COURSE_RE.match(line)
-        if cm and cur is not None:
-            slug = Path(cm.group(2).strip()).stem  # foo.qmd -> foo
-            cur["courses"].append({"title": cm.group(1).strip(), "slug": slug})
+    model = json.loads(source.read_text(encoding="utf-8"))
+    DATA_FILE.write_text(json.dumps(model, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    courses = model["courses"]
+    terms = [{"name": t["term"], "courses": [{"title": courses[s]["title"], "slug": s} for s in t["courses"]]}
+             for t in model["terms"]]
 
     # Clean previously generated output so removed courses disappear.
     if COURSE_DIR.exists():
@@ -398,16 +279,10 @@ def main() -> int:
         tinfo = parse_term(term["name"])
         for c in term["courses"]:
             slug = c["slug"]
-            qmd = TEACHING_SRC / (slug + ".qmd")
-            if not qmd.is_file():
-                print("  [teaching] missing course file %s — skipping." % qmd.name, file=sys.stderr)
-                continue
-
             if slug not in by_slug:
-                fm, body = split_frontmatter(qmd.read_text(encoding="utf-8"))
-                title = fm.get("title", c["title"])
+                title = c["title"]
                 (COURSE_DIR / (slug + ".typ")).write_text(
-                    emit_course_page(title, parse_course_body(body)), encoding="utf-8"
+                    emit_course_page(slug, title), encoding="utf-8"
                 )
                 n_courses += 1
                 sm = slide_meta(slug)
@@ -423,7 +298,7 @@ def main() -> int:
                     missing.append("icon")
                 by_slug[slug] = {
                     "slug": slug,
-                    "title": c["title"],      # the landing label curated in index.qmd
+                    "title": c["title"],      # the course title from landing.json
                     "meta": meta,
                     "description": COURSE_DESCRIPTIONS.get(slug, ""),
                     "hex": hexsrc,

@@ -1,0 +1,3842 @@
+{
+ "_about": "Written by scripts/gen_landing.py; read by benstanley.eu's sync-teaching.py. Released files only. Do not edit.",
+ "site": "https://bdstanley.netlify.app",
+ "terms": [
+  {
+   "term": "2027 summer term",
+   "courses": [
+    "unia-europejska",
+    "jezyk-angielski",
+    "podstawy-dziennikarstwa",
+    "english-professional-purposes"
+   ]
+  },
+  {
+   "term": "2026 winter term",
+   "courses": [
+    "social-research-methodology",
+    "systemy-polityczne",
+    "wyzwania-uprzedzenia"
+   ]
+  },
+  {
+   "term": "2026 summer term",
+   "courses": [
+    "unia-europejska",
+    "jezyk-angielski",
+    "podstawy-dziennikarstwa"
+   ]
+  },
+  {
+   "term": "2025 winter term",
+   "courses": [
+    "wprowadzenie-metodologia",
+    "dziennikarstwo-danych",
+    "wyzwania-uprzedzenia",
+    "systemy-polityczne"
+   ]
+  }
+ ],
+ "courses": {
+  "jezyk-angielski": {
+   "slug": "jezyk-angielski",
+   "title": "Język angielski w zastosowaniu zawodowym",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": null,
+   "quiz": false,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "6 z 6",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Wprowadzenie i podstawy biznesu",
+       "href": "/jezyk-angielski-1-slides-g4edh",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Strategie i struktura",
+       "href": "/jezyk-angielski-2-slides-vgzef",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Kultura organizacyjna i przywództwo",
+       "href": "/jezyk-angielski-3-slides-6vvwf",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Finanse, ludzie i innowacje",
+       "href": "/jezyk-angielski-4-slides-v2cuz",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Umiejętności pisania zawodowego",
+       "href": "/jezyk-angielski-5-slides-q9exp",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Umiejętności komunikacji ustnej",
+       "href": "/jezyk-angielski-6-slides-y43vb",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Materiały",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Wprowadzenie i podstawy biznesu",
+       "href": "/jezyk-angielski-1-handout-s7hz4",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Strategia i struktura",
+       "href": "/jezyk-angielski-2-handout-vxb6c",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Kultura organizacyjna i przywództwo",
+       "href": "/jezyk-angielski-3-handout-6mpgd",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Finanse, ludzie i innowacje",
+       "href": "/jezyk-angielski-4-handout-jh3bg",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Umiejętności pisania zawodowego",
+       "href": "/jezyk-angielski-5-handout-fvgyz",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Umiejętności komunikacji ustnej",
+       "href": "/jezyk-angielski-6-handout-h7tpj",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Ćwiczenia",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Wprowadzenie i podstawy biznesu",
+       "href": "/jezyk-angielski-1-exercises-4apq4",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Strategia i struktura",
+       "href": "/jezyk-angielski-2-exercises-va5e4",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Kultura organizacyjna i przywództwo",
+       "href": "/jezyk-angielski-3-exercises-gaw2h",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Finanse, ludzie i innowacje",
+       "href": "/jezyk-angielski-4-exercises-p9azj",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Umiejętności pisania zawodowego",
+       "href": "/jezyk-angielski-5-exercises-brf2s",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/jezyk-angielski-5-exercises-answers-atmpf"
+        ]
+       ]
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Umiejętności komunikacji ustnej",
+       "href": "/jezyk-angielski-6-exercises-qn8yy",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/jezyk-angielski-6-exercises-answers-6ctrw"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "Wprowadzenie i podstawy biznesu",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/jezyk-angielski-1-slides-g4edh",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/jezyk-angielski-1-handout-s7hz4",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Wprowadzenie i podstawy biznesu",
+       "href": "/jezyk-angielski-1-exercises-4apq4",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Strategie i struktura",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/jezyk-angielski-2-slides-vgzef",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/jezyk-angielski-2-handout-vxb6c",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Strategia i struktura",
+       "href": "/jezyk-angielski-2-exercises-va5e4",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Kultura organizacyjna i przywództwo",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/jezyk-angielski-3-slides-6vvwf",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/jezyk-angielski-3-handout-6mpgd",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Kultura organizacyjna i przywództwo",
+       "href": "/jezyk-angielski-3-exercises-gaw2h",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "Finanse, ludzie i innowacje",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/jezyk-angielski-4-slides-v2cuz",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/jezyk-angielski-4-handout-jh3bg",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Finanse, ludzie i innowacje",
+       "href": "/jezyk-angielski-4-exercises-p9azj",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Umiejętności pisania zawodowego",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/jezyk-angielski-5-slides-q9exp",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/jezyk-angielski-5-handout-fvgyz",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Umiejętności pisania zawodowego",
+       "href": "/jezyk-angielski-5-exercises-brf2s",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/jezyk-angielski-5-exercises-answers-atmpf"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "released": true,
+     "lesson": "Umiejętności komunikacji ustnej",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/jezyk-angielski-6-slides-y43vb",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/jezyk-angielski-6-handout-h7tpj",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Umiejętności komunikacji ustnej",
+       "href": "/jezyk-angielski-6-exercises-qn8yy",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/jezyk-angielski-6-exercises-answers-6ctrw"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "extra": [
+    {
+     "title": "Zaliczenie",
+     "rows": [
+      {
+       "label": "Sprawdzian ustny: pytania otwarte",
+       "href": "/jezyk-angielski-oral-exam-instructions"
+      }
+     ]
+    }
+   ],
+   "status": {
+    "files": "Plików: 19",
+    "next": null
+   }
+  },
+  "unia-europejska": {
+   "slug": "unia-europejska",
+   "title": "Unia Europejska i jej instytucje",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": [
+    "ZP.S12.T07",
+    "semestr letni 2026/27",
+    "Grupa W1"
+   ],
+   "quiz": false,
+   "syllabus": null,
+   "empty": "Materiały do każdych zajęć pojawiają się tutaj dzień przed zajęciami.",
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "0 z 15",
+     "rows": [
+      {
+       "n": 1,
+       "released": false,
+       "text": "Dostępne od 28 lutego 2027"
+      },
+      {
+       "n": 2,
+       "released": false,
+       "text": "Dostępne od 7 marca 2027"
+      },
+      {
+       "n": 3,
+       "released": false,
+       "text": "Dostępne od 14 marca 2027"
+      },
+      {
+       "n": 4,
+       "released": false,
+       "text": "Dostępne od 21 marca 2027"
+      },
+      {
+       "n": 5,
+       "released": false,
+       "text": "Dostępne od 4 kwietnia 2027"
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 11 kwietnia 2027"
+      },
+      {
+       "n": 7,
+       "released": false,
+       "text": "Dostępne od 18 kwietnia 2027"
+      },
+      {
+       "n": 8,
+       "released": false,
+       "text": "Dostępne od 25 kwietnia 2027"
+      },
+      {
+       "n": 9,
+       "released": false,
+       "text": "Dostępne od 9 maja 2027"
+      },
+      {
+       "n": 10,
+       "released": false,
+       "text": "Dostępne od 9 maja 2027"
+      },
+      {
+       "n": 11,
+       "released": false,
+       "text": "Dostępne od 16 maja 2027"
+      },
+      {
+       "n": 12,
+       "released": false,
+       "text": "Dostępne od 23 maja 2027"
+      },
+      {
+       "n": 13,
+       "released": false,
+       "text": "Dostępne od 23 maja 2027"
+      },
+      {
+       "n": 14,
+       "released": false,
+       "text": "Dostępne od 30 maja 2027"
+      },
+      {
+       "n": 15,
+       "released": false,
+       "text": "Dostępne od 6 czerwca 2027"
+      }
+     ]
+    },
+    {
+     "title": "Materiały",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": false,
+       "text": "Dostępne od 28 lutego 2027"
+      },
+      {
+       "n": 2,
+       "released": false,
+       "text": "Dostępne od 7 marca 2027"
+      },
+      {
+       "n": 3,
+       "released": false,
+       "text": "Dostępne od 14 marca 2027"
+      },
+      {
+       "n": 4,
+       "released": false,
+       "text": "Dostępne od 21 marca 2027"
+      },
+      {
+       "n": 5,
+       "released": false,
+       "text": "Dostępne od 4 kwietnia 2027"
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 11 kwietnia 2027"
+      },
+      {
+       "n": 7,
+       "released": false,
+       "text": "Dostępne od 18 kwietnia 2027"
+      },
+      {
+       "n": 8,
+       "released": false,
+       "text": "Dostępne od 25 kwietnia 2027"
+      },
+      {
+       "n": 9,
+       "released": false,
+       "text": "Dostępne od 9 maja 2027"
+      },
+      {
+       "n": 10,
+       "released": false,
+       "text": "Dostępne od 9 maja 2027"
+      },
+      {
+       "n": 11,
+       "released": false,
+       "text": "Dostępne od 16 maja 2027"
+      },
+      {
+       "n": 12,
+       "released": false,
+       "text": "Dostępne od 23 maja 2027"
+      },
+      {
+       "n": 13,
+       "released": false,
+       "text": "Dostępne od 23 maja 2027"
+      },
+      {
+       "n": 14,
+       "released": false,
+       "text": "Dostępne od 30 maja 2027"
+      },
+      {
+       "n": 15,
+       "released": false,
+       "text": "Dostępne od 6 czerwca 2027"
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": false,
+     "text": "Dostępne od 28 lutego 2027"
+    },
+    {
+     "n": 2,
+     "released": false,
+     "text": "Dostępne od 7 marca 2027"
+    },
+    {
+     "n": 3,
+     "released": false,
+     "text": "Dostępne od 14 marca 2027"
+    },
+    {
+     "n": 4,
+     "released": false,
+     "text": "Dostępne od 21 marca 2027"
+    },
+    {
+     "n": 5,
+     "released": false,
+     "text": "Dostępne od 4 kwietnia 2027"
+    },
+    {
+     "n": 6,
+     "released": false,
+     "text": "Dostępne od 11 kwietnia 2027"
+    },
+    {
+     "n": 7,
+     "released": false,
+     "text": "Dostępne od 18 kwietnia 2027"
+    },
+    {
+     "n": 8,
+     "released": false,
+     "text": "Dostępne od 25 kwietnia 2027"
+    },
+    {
+     "n": 9,
+     "released": false,
+     "text": "Dostępne od 9 maja 2027"
+    },
+    {
+     "n": 10,
+     "released": false,
+     "text": "Dostępne od 9 maja 2027"
+    },
+    {
+     "n": 11,
+     "released": false,
+     "text": "Dostępne od 16 maja 2027"
+    },
+    {
+     "n": 12,
+     "released": false,
+     "text": "Dostępne od 23 maja 2027"
+    },
+    {
+     "n": 13,
+     "released": false,
+     "text": "Dostępne od 23 maja 2027"
+    },
+    {
+     "n": 14,
+     "released": false,
+     "text": "Dostępne od 30 maja 2027"
+    },
+    {
+     "n": 15,
+     "released": false,
+     "text": "Dostępne od 6 czerwca 2027"
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "Plików: 0",
+    "next": "Następne zajęcia: 1 marca 2027"
+   }
+  },
+  "dziennikarstwo-danych": {
+   "slug": "dziennikarstwo-danych",
+   "title": "Dziennikarstwo danych",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": null,
+   "quiz": false,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "6 z 6",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Czym jest a czym nie jest dziennikarstwo danych",
+       "href": "/dziennikarstwo-danych-1-slides-2ksrb",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Po co nam kolejny gatunek dziennikarstwa?",
+       "href": "/dziennikarstwo-danych-2-slides-49rah",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Skąd brać dane w data journalism?",
+       "href": "/dziennikarstwo-danych-3-slides-vd4zv",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Proces analizy danych i narzędzia",
+       "href": "/dziennikarstwo-danych-4-slides-qqstc",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Wizualizacja danych: zasady, narzędzia",
+       "href": "/dziennikarstwo-danych-5-slides-xxedd",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Krytyka dziennikarstwa danych / Pułapki dziennikarstwa danych",
+       "href": "/dziennikarstwo-danych-6-slides-gbkvf",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Ćwiczenia",
+     "note": "",
+     "rows": [
+      {
+       "n": 2,
+       "released": true,
+       "label": "Ćwiczenie 1: Identyfikacja tematów wymagających dziennikarstwa danych",
+       "href": "/dziennikarstwo-danych-2-exercise-1-b86b4",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/dziennikarstwo-danych-2-exercise-1-answers-hz55r"
+        ]
+       ]
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Ćwiczenie 2: Wybór tematu projektu końcowego",
+       "href": "/dziennikarstwo-danych-2-exercise-2-z7ahc",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Ćwiczenie grupowe: workflow pozyskiwania danych",
+       "href": "/dziennikarstwo-danych-3-exercise-jster",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Identyfikacja ryzyk projektu",
+       "href": "/dziennikarstwo-danych-6-exercise-3sbuy",
+       "chips": []
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "Czym jest a czym nie jest dziennikarstwo danych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/dziennikarstwo-danych-1-slides-2ksrb",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Po co nam kolejny gatunek dziennikarstwa?",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/dziennikarstwo-danych-2-slides-49rah",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie 1: Identyfikacja tematów wymagających dziennikarstwa danych",
+       "href": "/dziennikarstwo-danych-2-exercise-1-b86b4",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/dziennikarstwo-danych-2-exercise-1-answers-hz55r"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie 2: Wybór tematu projektu końcowego",
+       "href": "/dziennikarstwo-danych-2-exercise-2-z7ahc",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Skąd brać dane w data journalism?",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/dziennikarstwo-danych-3-slides-vd4zv",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie grupowe: workflow pozyskiwania danych",
+       "href": "/dziennikarstwo-danych-3-exercise-jster",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "Proces analizy danych i narzędzia",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/dziennikarstwo-danych-4-slides-qqstc",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Wizualizacja danych: zasady, narzędzia",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/dziennikarstwo-danych-5-slides-xxedd",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "released": true,
+     "lesson": "Krytyka dziennikarstwa danych / Pułapki dziennikarstwa danych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/dziennikarstwo-danych-6-slides-gbkvf",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Identyfikacja ryzyk projektu",
+       "href": "/dziennikarstwo-danych-6-exercise-3sbuy",
+       "chips": []
+      }
+     ]
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "Plików: 10",
+    "next": null
+   }
+  },
+  "podstawy-dziennikarstwa": {
+   "slug": "podstawy-dziennikarstwa",
+   "title": "Podstawy dziennikarstwa danych",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": null,
+   "quiz": false,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "5 z 5",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Wprowadzenie do dziennikarstwa danych",
+       "href": "/podstawy-dziennikarstwa-1-slides-s8vzt",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Źródła i pozyskiwanie danych",
+       "href": "/podstawy-dziennikarstwa-2-slides-aamp3",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Narzędzia i analiza danych",
+       "href": "/podstawy-dziennikarstwa-3-slides-fse3y",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Wizualizacja danych",
+       "href": "/podstawy-dziennikarstwa-4-slides-8c7ga",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Budowanie narracji --- od danych do historii",
+       "href": "/podstawy-dziennikarstwa-5-slides-tqxvv",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Materiały",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Wprowadzenie do dziennikarstwa danych",
+       "href": "/podstawy-dziennikarstwa-1-handout-gqve8",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Źródła i pozyskiwanie danych",
+       "href": "/podstawy-dziennikarstwa-2-handout-4m6r2",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Narzędzia i analiza danych",
+       "href": "/podstawy-dziennikarstwa-3-handout-w4mf9",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Datawrapper --- poradnik do ćwiczenia",
+       "href": "/podstawy-dziennikarstwa-3-handout-datawrapper-anqx2",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "jamovi --- poradnik do ćwiczenia",
+       "href": "/podstawy-dziennikarstwa-3-handout-jamovi-agqhc",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Wizualizacja danych",
+       "href": "/podstawy-dziennikarstwa-4-handout-x9b9t",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Ćwiczenia",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Identyfikacja tematów wymagających dziennikarstwa danych",
+       "href": "/podstawy-dziennikarstwa-1-exercise-yvwry",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Źródła i pozyskiwanie danych",
+       "href": "/podstawy-dziennikarstwa-2-exercise-9edgm",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Narzędzia i analiza danych",
+       "href": "/podstawy-dziennikarstwa-3-exercise-xnud4",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/podstawy-dziennikarstwa-3-exercise-answers-ffqwv"
+        ]
+       ]
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Wizualizacja danych waszego projektu",
+       "href": "/podstawy-dziennikarstwa-4-exercise-sc5kb",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Przykład (UK Housing)",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-0-u8ztq",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-0-plan-w8f6w"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-0-projekt-9zv2t"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-0-dokumentacja-pgtey"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Grupa 1",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-1-jj4t6",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-1-plan-8ztnj"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-1-projekt-deu7r"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-1-dokumentacja-v8wj9"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Grupa 2",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-2-6v8rx",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-2-plan-xdr8x"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-2-projekt-kydcf"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-2-dokumentacja-uaftb"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Grupa 3",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-3-z7anj",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-3-plan-6xqeh"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-3-projekt-2fuv6"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-3-dokumentacja-pkrpv"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Grupa 4",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-4-nhnn7",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-4-plan-pae9z"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-4-projekt-abh29"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-4-dokumentacja-9y8f7"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Grupa 5",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-5-q5xk3",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-5-plan-gevmx"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-5-projekt-cx264"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-5-dokumentacja-try2y"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ćwiczenie narracyjne --- Grupa 6",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-6-w7dua",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-6-plan-4qb5b"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-6-projekt-xbgkn"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-6-dokumentacja-qhx8u"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "Wprowadzenie do dziennikarstwa danych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/podstawy-dziennikarstwa-1-slides-s8vzt",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-1-handout-gqve8",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Identyfikacja tematów wymagających dziennikarstwa danych",
+       "href": "/podstawy-dziennikarstwa-1-exercise-yvwry",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Źródła i pozyskiwanie danych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/podstawy-dziennikarstwa-2-slides-aamp3",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-2-handout-4m6r2",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Źródła i pozyskiwanie danych",
+       "href": "/podstawy-dziennikarstwa-2-exercise-9edgm",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Narzędzia i analiza danych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/podstawy-dziennikarstwa-3-slides-fse3y",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-3-handout-w4mf9",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-3-handout-datawrapper-anqx2",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-3-handout-jamovi-agqhc",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Narzędzia i analiza danych",
+       "href": "/podstawy-dziennikarstwa-3-exercise-xnud4",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/podstawy-dziennikarstwa-3-exercise-answers-ffqwv"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "Wizualizacja danych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/podstawy-dziennikarstwa-4-slides-8c7ga",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-4-handout-x9b9t",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Wizualizacja danych waszego projektu",
+       "href": "/podstawy-dziennikarstwa-4-exercise-sc5kb",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Budowanie narracji --- od danych do historii",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/podstawy-dziennikarstwa-5-slides-tqxvv",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Przykład (UK Housing)",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-0-u8ztq",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-0-plan-w8f6w"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-0-projekt-9zv2t"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-0-dokumentacja-pgtey"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Grupa 1",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-1-jj4t6",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-1-plan-8ztnj"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-1-projekt-deu7r"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-1-dokumentacja-v8wj9"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Grupa 2",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-2-6v8rx",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-2-plan-xdr8x"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-2-projekt-kydcf"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-2-dokumentacja-uaftb"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Grupa 3",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-3-z7anj",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-3-plan-6xqeh"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-3-projekt-2fuv6"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-3-dokumentacja-pkrpv"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Grupa 4",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-4-nhnn7",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-4-plan-pae9z"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-4-projekt-abh29"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-4-dokumentacja-9y8f7"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Grupa 5",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-5-q5xk3",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-5-plan-gevmx"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-5-projekt-cx264"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-5-dokumentacja-try2y"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie narracyjne --- Grupa 6",
+       "href": "/podstawy-dziennikarstwa-5-exercise-group-6-w7dua",
+       "chips": [
+        [
+         "plan modelowy",
+         "/podstawy-dziennikarstwa-5-exercise-group-6-plan-4qb5b"
+        ],
+        [
+         "artykuł",
+         "/podstawy-dziennikarstwa-5-exercise-group-6-projekt-xbgkn"
+        ],
+        [
+         "dokumentacja",
+         "/podstawy-dziennikarstwa-5-exercise-group-6-dokumentacja-qhx8u"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "extra": [
+    {
+     "title": "Źródła",
+     "rows": [
+      {
+       "subheading": "Dane do ćwiczeń"
+      },
+      {
+       "label": "przestepstwa-powiaty-2025.csv",
+       "href": "/Podstawy%20dziennikarstwa%20danych/Resources/przestepstwa-powiaty-2025.csv"
+      },
+      {
+       "label": "wydatki_miasta_2024.csv",
+       "href": "/Podstawy%20dziennikarstwa%20danych/Resources/wydatki_miasta_2024.csv"
+      }
+     ]
+    }
+   ],
+   "status": {
+    "files": "Plików: 24",
+    "next": null
+   }
+  },
+  "systemy-polityczne": {
+   "slug": "systemy-polityczne",
+   "title": "Systemy polityczne",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": [
+    "DZ.S13.T18",
+    "semestr zimowy 2026/27",
+    "Grupy KW1 i KW2"
+   ],
+   "quiz": true,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "5 z 7",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Systemy polityczne - pojęcia i typy",
+       "href": "/systemy-polityczne-1-slides-8taqg",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Demokratyczne systemy polityczne",
+       "href": "/systemy-polityczne-2-slides-apqmg",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Niedemokratyczne systemy polityczne",
+       "href": "/systemy-polityczne-3-slides-d8s5t",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Konstytucja i system polityczny w Polsce. Wartość praworządności.",
+       "href": "/systemy-polityczne-4-slides-dgqqm",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Państwo prawa. Instytucje, procedury, ochrona praw i wolności",
+       "href": "/systemy-polityczne-5-slides-jgt3q",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 7 grudnia"
+      },
+      {
+       "n": 7,
+       "released": false,
+       "text": "Dostępne od 21 grudnia"
+      }
+     ]
+    },
+    {
+     "title": "Materiały",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Systemy polityczne — pojęcia i typy",
+       "href": "/systemy-polityczne-1-handout-te3wa",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Demokratyczne systemy polityczne",
+       "href": "/systemy-polityczne-2-handout-d8xuv",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Niedemokratyczne systemy polityczne",
+       "href": "/systemy-polityczne-3-handout-bpmew",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Konstytucja i system polityczny w Polsce. Wartość praworządności",
+       "href": "/systemy-polityczne-4-handout-z8w98",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Państwo prawa: instytucje, procedury, ochrona praw i wolności",
+       "href": "/systemy-polityczne-5-handout-83634",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 7 grudnia"
+      },
+      {
+       "n": 7,
+       "released": false,
+       "text": "Dostępne od 21 grudnia"
+      }
+     ]
+    },
+    {
+     "title": "Ćwiczenia",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Klasyfikacja i porównanie systemów politycznych",
+       "href": "/systemy-polityczne-1-exercise-c44w9",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/systemy-polityczne-1-exercise-answers-frccc"
+        ]
+       ]
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Nowolandia — trzy spory o demokrację",
+       "href": "/systemy-polityczne-2-exercise-yqndz",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/systemy-polityczne-2-exercise-answers-9xj9f"
+        ]
+       ]
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Po upadku reżimu — diagnoza i zabezpieczenia",
+       "href": "/systemy-polityczne-3-exercise-dtc5e",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/systemy-polityczne-3-exercise-answers-kft8w"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "Systemy polityczne - pojęcia i typy",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/systemy-polityczne-1-slides-8taqg",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/systemy-polityczne-1-handout-te3wa",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Klasyfikacja i porównanie systemów politycznych",
+       "href": "/systemy-polityczne-1-exercise-c44w9",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/systemy-polityczne-1-exercise-answers-frccc"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Demokratyczne systemy polityczne",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/systemy-polityczne-2-slides-apqmg",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/systemy-polityczne-2-handout-d8xuv",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Nowolandia — trzy spory o demokrację",
+       "href": "/systemy-polityczne-2-exercise-yqndz",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/systemy-polityczne-2-exercise-answers-9xj9f"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Niedemokratyczne systemy polityczne",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/systemy-polityczne-3-slides-d8s5t",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/systemy-polityczne-3-handout-bpmew",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Po upadku reżimu — diagnoza i zabezpieczenia",
+       "href": "/systemy-polityczne-3-exercise-dtc5e",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/systemy-polityczne-3-exercise-answers-kft8w"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "Konstytucja i system polityczny w Polsce. Wartość praworządności.",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/systemy-polityczne-4-slides-dgqqm",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/systemy-polityczne-4-handout-z8w98",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Państwo prawa. Instytucje, procedury, ochrona praw i wolności",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/systemy-polityczne-5-slides-jgt3q",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/systemy-polityczne-5-handout-83634",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "released": false,
+     "text": "Dostępne od 7 grudnia"
+    },
+    {
+     "n": 7,
+     "released": false,
+     "text": "Dostępne od 21 grudnia"
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "Plików: 13",
+    "next": "Następne zajęcia: 8 grudnia (KW2)"
+   }
+  },
+  "wprowadzenie-metodologia": {
+   "slug": "wprowadzenie-metodologia",
+   "title": "Wprowadzenie do metodologii badań społecznych",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": null,
+   "quiz": false,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "12 z 12",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Wprowadzenie do projektowania procesu badawczego",
+       "href": "/wprowadzenie-metodologia-1-slides-pg4k5",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Przegląd literatury. Analiza danych zastanych. Plagiat. Stosowanie referencji.",
+       "href": "/wprowadzenie-metodologia-2-slides-jbmac",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Ujęcia jakościowe, ilościowe, mieszane",
+       "href": "/wprowadzenie-metodologia-3-slides-jpe7p",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Planowanie, organizacja i realizacja projektu badawczego",
+       "href": "/wprowadzenie-metodologia-4-slides-s7yhv",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Etyka w badaniach społecznych",
+       "href": "/wprowadzenie-metodologia-5-slides-kdufr",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Logika doboru próby",
+       "href": "/wprowadzenie-metodologia-6-slides-67rnx",
+       "chips": []
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Badania ilościowe",
+       "href": "/wprowadzenie-metodologia-7-slides-46cjt",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Badania jakościowe",
+       "href": "/wprowadzenie-metodologia-8-slides-uq4x8",
+       "chips": []
+      },
+      {
+       "n": 9,
+       "released": true,
+       "label": "Analiza danych ilościowych",
+       "href": "/wprowadzenie-metodologia-9-slides-gf848",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Analiza danych jakościowych",
+       "href": "/wprowadzenie-metodologia-10-slides-rnyxa",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Opis i prezentowanie wyników badań",
+       "href": "/wprowadzenie-metodologia-11-slides-q2sj7",
+       "chips": []
+      },
+      {
+       "n": 12,
+       "released": true,
+       "label": "Seminarium powtórzeniowe",
+       "href": "/wprowadzenie-metodologia-12-slides-9qmc3",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Ćwiczenia",
+     "note": "",
+     "rows": [
+      {
+       "n": 2,
+       "released": true,
+       "label": "Formułowanie pytania badawczego przy użyciu modelu PICO",
+       "href": "/wprowadzenie-metodologia-2-exercise-m67zr",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-2-exercise-answers-uy2d6"
+        ]
+       ]
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Dobór odpowiedniej metody badawczej",
+       "href": "/wprowadzenie-metodologia-3-exercise-9ebbk",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-3-exercise-answers-xbk6w"
+        ]
+       ]
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Planowanie projektu badawczego",
+       "href": "/wprowadzenie-metodologia-4-exercise-yst62",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Analiza dylematów etycznych w badaniach społecznych",
+       "href": "/wprowadzenie-metodologia-5-exercise-3g4uq",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-5-exercise-answers-bsw7x"
+        ]
+       ]
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Projektowanie doboru próby",
+       "href": "/wprowadzenie-metodologia-6-exercise-5bt7j",
+       "chips": []
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Ćwiczenie 1: Korekta kwestionariusza badawczego",
+       "href": "/wprowadzenie-metodologia-7-exercise-1-mmmcr",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-7-exercise-1-answers-ghs5v"
+        ]
+       ]
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Ćwiczenie 2: Projektowanie pytań kwestionariuszowych",
+       "href": "/wprowadzenie-metodologia-7-exercise-2-dje9j",
+       "chips": []
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Notatki do prezentacji: Projektowanie pytań kwestionariuszowych",
+       "href": "/wprowadzenie-metodologia-7-exercise-2-notes-v8azt",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Badania jakościowe - projektowanie scenariusza wywiadu",
+       "href": "/wprowadzenie-metodologia-8-exercise-tp37w",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Analiza danych jakościowych - kodowanie i kategoryzacja",
+       "href": "/wprowadzenie-metodologia-10-exercise-8ej5v",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-10-exercise-answers-fnpja"
+        ]
+       ]
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Wpływ korzystania z mediów społecznościowych na samoocenę nastolatków",
+       "href": "/wprowadzenie-metodologia-11-exercise-1-part-1-mvme2",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Identyfikacja błędów formatowania",
+       "href": "/wprowadzenie-metodologia-11-exercise-1-part-2-f67ps",
+       "chips": []
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "Wprowadzenie do projektowania procesu badawczego",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-1-slides-pg4k5",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Przegląd literatury. Analiza danych zastanych. Plagiat. Stosowanie referencji.",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-2-slides-jbmac",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Formułowanie pytania badawczego przy użyciu modelu PICO",
+       "href": "/wprowadzenie-metodologia-2-exercise-m67zr",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-2-exercise-answers-uy2d6"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Ujęcia jakościowe, ilościowe, mieszane",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-3-slides-jpe7p",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Dobór odpowiedniej metody badawczej",
+       "href": "/wprowadzenie-metodologia-3-exercise-9ebbk",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-3-exercise-answers-xbk6w"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "Planowanie, organizacja i realizacja projektu badawczego",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-4-slides-s7yhv",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Planowanie projektu badawczego",
+       "href": "/wprowadzenie-metodologia-4-exercise-yst62",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Etyka w badaniach społecznych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-5-slides-kdufr",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Analiza dylematów etycznych w badaniach społecznych",
+       "href": "/wprowadzenie-metodologia-5-exercise-3g4uq",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-5-exercise-answers-bsw7x"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "released": true,
+     "lesson": "Logika doboru próby",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-6-slides-67rnx",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Projektowanie doboru próby",
+       "href": "/wprowadzenie-metodologia-6-exercise-5bt7j",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "released": true,
+     "lesson": "Badania ilościowe",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-7-slides-46cjt",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie 1: Korekta kwestionariusza badawczego",
+       "href": "/wprowadzenie-metodologia-7-exercise-1-mmmcr",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-7-exercise-1-answers-ghs5v"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Ćwiczenie 2: Projektowanie pytań kwestionariuszowych",
+       "href": "/wprowadzenie-metodologia-7-exercise-2-dje9j",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Notatki do prezentacji: Projektowanie pytań kwestionariuszowych",
+       "href": "/wprowadzenie-metodologia-7-exercise-2-notes-v8azt",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "released": true,
+     "lesson": "Badania jakościowe",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-8-slides-uq4x8",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Badania jakościowe - projektowanie scenariusza wywiadu",
+       "href": "/wprowadzenie-metodologia-8-exercise-tp37w",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "released": true,
+     "lesson": "Analiza danych ilościowych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-9-slides-gf848",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "released": true,
+     "lesson": "Analiza danych jakościowych",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-10-slides-rnyxa",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Analiza danych jakościowych - kodowanie i kategoryzacja",
+       "href": "/wprowadzenie-metodologia-10-exercise-8ej5v",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wprowadzenie-metodologia-10-exercise-answers-fnpja"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "released": true,
+     "lesson": "Opis i prezentowanie wyników badań",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-11-slides-q2sj7",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Wpływ korzystania z mediów społecznościowych na samoocenę nastolatków",
+       "href": "/wprowadzenie-metodologia-11-exercise-1-part-1-mvme2",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Identyfikacja błędów formatowania",
+       "href": "/wprowadzenie-metodologia-11-exercise-1-part-2-f67ps",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "released": true,
+     "lesson": "Seminarium powtórzeniowe",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wprowadzenie-metodologia-12-slides-9qmc3",
+       "chips": []
+      }
+     ]
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "Plików: 24",
+    "next": null
+   }
+  },
+  "wyzwania-uprzedzenia": {
+   "slug": "wyzwania-uprzedzenia",
+   "title": "Wyzwania życia publicznego - uprzedzenia",
+   "lang": "pl",
+   "words": {
+    "courses": "Kursy",
+    "view": "Widok",
+    "by_type": "Według rodzaju",
+    "by_session": "Według zajęć",
+    "in_class": "Na zajęciach",
+    "quiz": "Quiz",
+    "syllabus": "Sylabus",
+    "session": "Zajęcia"
+   },
+   "info": [
+    "ZP.S12.T17",
+    "semestr zimowy 2026/27",
+    "Grupa S1"
+   ],
+   "quiz": false,
+   "syllabus": null,
+   "empty": "Materiały do każdych zajęć pojawiają się tutaj dzień przed zajęciami.",
+   "by_type": [
+    {
+     "title": "Slajdy",
+     "note": "0 z 6",
+     "rows": [
+      {
+       "n": 1,
+       "released": false,
+       "text": "Dostępne od 14 grudnia"
+      },
+      {
+       "n": 2,
+       "released": false,
+       "text": "Dostępne od 21 grudnia"
+      },
+      {
+       "n": 3,
+       "released": false,
+       "text": "Dostępne od 11 stycznia 2027"
+      },
+      {
+       "n": 4,
+       "released": false,
+       "text": "Dostępne od 11 stycznia 2027"
+      },
+      {
+       "n": 5,
+       "released": false,
+       "text": "Dostępne od 18 stycznia 2027"
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 25 stycznia 2027"
+      }
+     ]
+    },
+    {
+     "title": "Materiały",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": false,
+       "text": "Dostępne od 14 grudnia"
+      },
+      {
+       "n": 2,
+       "released": false,
+       "text": "Dostępne od 21 grudnia"
+      },
+      {
+       "n": 3,
+       "released": false,
+       "text": "Dostępne od 11 stycznia 2027"
+      },
+      {
+       "n": 4,
+       "released": false,
+       "text": "Dostępne od 11 stycznia 2027"
+      },
+      {
+       "n": 5,
+       "released": false,
+       "text": "Dostępne od 18 stycznia 2027"
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 25 stycznia 2027"
+      }
+     ]
+    },
+    {
+     "title": "Ćwiczenia",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": false,
+       "text": "Dostępne od 14 grudnia"
+      },
+      {
+       "n": 2,
+       "released": false,
+       "text": "Dostępne od 21 grudnia"
+      },
+      {
+       "n": 2,
+       "released": false,
+       "text": "Dostępne od 21 grudnia"
+      },
+      {
+       "n": 3,
+       "released": false,
+       "text": "Dostępne od 11 stycznia 2027"
+      },
+      {
+       "n": 4,
+       "released": false,
+       "text": "Dostępne od 11 stycznia 2027"
+      },
+      {
+       "n": 5,
+       "released": false,
+       "text": "Dostępne od 18 stycznia 2027"
+      },
+      {
+       "n": 6,
+       "released": false,
+       "text": "Dostępne od 25 stycznia 2027"
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": false,
+     "text": "Dostępne od 14 grudnia"
+    },
+    {
+     "n": 2,
+     "released": false,
+     "text": "Dostępne od 21 grudnia"
+    },
+    {
+     "n": 3,
+     "released": false,
+     "text": "Dostępne od 11 stycznia 2027"
+    },
+    {
+     "n": 4,
+     "released": false,
+     "text": "Dostępne od 11 stycznia 2027"
+    },
+    {
+     "n": 5,
+     "released": false,
+     "text": "Dostępne od 18 stycznia 2027"
+    },
+    {
+     "n": 6,
+     "released": false,
+     "text": "Dostępne od 25 stycznia 2027"
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "Plików: 0",
+    "next": "Następne zajęcia: 15 grudnia"
+   }
+  },
+  "social-research-methodology": {
+   "slug": "social-research-methodology",
+   "title": "Introduction to Social Research Methodology",
+   "lang": "en",
+   "words": {
+    "courses": "Courses",
+    "view": "View",
+    "by_type": "By type",
+    "by_session": "By session",
+    "in_class": "In class",
+    "quiz": "Quiz",
+    "syllabus": "Syllabus",
+    "session": "Session"
+   },
+   "info": [
+    "IM.S11.T52",
+    "Winter semester 2026/27",
+    "Group KW1"
+   ],
+   "quiz": true,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slides",
+     "note": "9 of 15",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "The nature and purpose of social research",
+       "href": "/social-research-methodology-1-slides-tb7yq",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Research goals and research questions",
+       "href": "/social-research-methodology-2-slides-fynvz",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Hypotheses and research design",
+       "href": "/social-research-methodology-3-slides-dgfsy",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Research ethics",
+       "href": "/social-research-methodology-4-slides-dhwyg",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Conducting a literature review",
+       "href": "/social-research-methodology-5-slides-7e3pe",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Secondary data analysis",
+       "href": "/social-research-methodology-6-slides-77ut2",
+       "chips": []
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Qualitative approaches to social research",
+       "href": "/social-research-methodology-7-slides-ehzrz",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Quantitative approaches and measurement",
+       "href": "/social-research-methodology-8-slides-7kuj4",
+       "chips": []
+      },
+      {
+       "n": 9,
+       "released": true,
+       "label": "Mixed methods research",
+       "href": "/social-research-methodology-9-slides-tdusx",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": false,
+       "text": "Available from 7 December"
+      },
+      {
+       "n": 11,
+       "released": false,
+       "text": "Available from 14 December"
+      },
+      {
+       "n": 12,
+       "released": false,
+       "text": "Available from 21 December"
+      },
+      {
+       "n": 13,
+       "released": false,
+       "text": "Available from 11 January 2027"
+      },
+      {
+       "n": 14,
+       "released": false,
+       "text": "Available from 18 January 2027"
+      },
+      {
+       "n": 15,
+       "released": false,
+       "text": "Available from 25 January 2027"
+      }
+     ]
+    },
+    {
+     "title": "Handouts",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "The nature and purpose of social research",
+       "href": "/social-research-methodology-1-handout-wdrmq",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Research goals and research questions",
+       "href": "/social-research-methodology-2-handout-ycq7u",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Hypotheses and research design",
+       "href": "/social-research-methodology-3-handout-u8873",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Research ethics",
+       "href": "/social-research-methodology-4-handout-tkjyf",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Conducting a literature review",
+       "href": "/social-research-methodology-5-handout-yheep",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Secondary data analysis",
+       "href": "/social-research-methodology-6-handout-z3xdc",
+       "chips": []
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Qualitative approaches to social research",
+       "href": "/social-research-methodology-7-handout-zu4f4",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Quantitative approaches and measurement",
+       "href": "/social-research-methodology-8-handout-s7pfx",
+       "chips": []
+      },
+      {
+       "n": 9,
+       "released": true,
+       "label": "Mixed methods research",
+       "href": "/social-research-methodology-9-handout-cunwp",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": false,
+       "text": "Available from 7 December"
+      },
+      {
+       "n": 11,
+       "released": false,
+       "text": "Available from 14 December"
+      },
+      {
+       "n": 12,
+       "released": false,
+       "text": "Available from 21 December"
+      },
+      {
+       "n": 13,
+       "released": false,
+       "text": "Available from 11 January 2027"
+      },
+      {
+       "n": 14,
+       "released": false,
+       "text": "Available from 18 January 2027"
+      },
+      {
+       "n": 15,
+       "released": false,
+       "text": "Available from 25 January 2027"
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "The nature and purpose of social research",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-1-slides-tb7yq",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-1-handout-wdrmq",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Research goals and research questions",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-2-slides-fynvz",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-2-handout-ycq7u",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Hypotheses and research design",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-3-slides-dgfsy",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-3-handout-u8873",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "Research ethics",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-4-slides-dhwyg",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-4-handout-tkjyf",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Conducting a literature review",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-5-slides-7e3pe",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-5-handout-yheep",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "released": true,
+     "lesson": "Secondary data analysis",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-6-slides-77ut2",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-6-handout-z3xdc",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "released": true,
+     "lesson": "Qualitative approaches to social research",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-7-slides-ehzrz",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-7-handout-zu4f4",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "released": true,
+     "lesson": "Quantitative approaches and measurement",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-8-slides-7kuj4",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-8-handout-s7pfx",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "released": true,
+     "lesson": "Mixed methods research",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-9-slides-tdusx",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-9-handout-cunwp",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "released": false,
+     "text": "Available from 7 December"
+    },
+    {
+     "n": 11,
+     "released": false,
+     "text": "Available from 14 December"
+    },
+    {
+     "n": 12,
+     "released": false,
+     "text": "Available from 21 December"
+    },
+    {
+     "n": 13,
+     "released": false,
+     "text": "Available from 11 January 2027"
+    },
+    {
+     "n": 14,
+     "released": false,
+     "text": "Available from 18 January 2027"
+    },
+    {
+     "n": 15,
+     "released": false,
+     "text": "Available from 25 January 2027"
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "18 files",
+    "next": "Next class: 8 December"
+   }
+  },
+  "english-professional-purposes": {
+   "slug": "english-professional-purposes",
+   "title": "English for Professional Purposes",
+   "lang": "en",
+   "words": {
+    "courses": "Courses",
+    "view": "View",
+    "by_type": "By type",
+    "by_session": "By session",
+    "in_class": "In class",
+    "quiz": "Quiz",
+    "syllabus": "Syllabus",
+    "session": "Session"
+   },
+   "info": null,
+   "quiz": false,
+   "syllabus": null,
+   "empty": null,
+   "by_type": [
+    {
+     "title": "Slides",
+     "note": "11 of 11",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Course introduction / Globalization of the economy",
+       "href": "/english-professional-purposes-1-slides-75kea",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Types of business entities",
+       "href": "/english-professional-purposes-2-slides-vhq2d",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Types of business entities",
+       "href": "/english-professional-purposes-3-slides-5vcc6",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "The grammar of cause and effect in business communication",
+       "href": "/english-professional-purposes-4-slides-hqcf2",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Culture and ethics",
+       "href": "/english-professional-purposes-5-slides-as5xs",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Management and leadership styles",
+       "href": "/english-professional-purposes-6-slides-s8e78",
+       "chips": []
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Finance of organisations",
+       "href": "/english-professional-purposes-7-slides-4ame9",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Active vs. passive voice in people management",
+       "href": "/english-professional-purposes-8-slides-ba4vb",
+       "chips": []
+      },
+      {
+       "n": 9,
+       "released": true,
+       "label": "Speaking skills 1: presentations",
+       "href": "/english-professional-purposes-9-slides-kcvn6",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Speaking skills 2: introduction and presentation of the company profile; calls; negotiations",
+       "href": "/english-professional-purposes-10-slides-ffhhc",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Writing skills",
+       "href": "/english-professional-purposes-11-slides-7mhpn",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "title": "Exercises",
+     "note": "",
+     "rows": [
+      {
+       "n": 1,
+       "released": true,
+       "label": "Reading: global economic shifts",
+       "href": "/english-professional-purposes-1-exercise-comprehension-jvf2s",
+       "chips": []
+      },
+      {
+       "n": 1,
+       "released": true,
+       "label": "Grammar: perfect tenses",
+       "href": "/english-professional-purposes-1-exercise-grammar-86k5d",
+       "chips": []
+      },
+      {
+       "n": 1,
+       "released": true,
+       "label": "Vocabulary: trade and globalisation",
+       "href": "/english-professional-purposes-1-exercise-vocabulary-zkywc",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Comprehension, grammar and vocabulary: small businesses",
+       "href": "/english-professional-purposes-2-exercise-handout-ey2e8",
+       "chips": []
+      },
+      {
+       "n": 2,
+       "released": true,
+       "label": "Reading: are small businesses in big trouble?",
+       "href": "/english-professional-purposes-2-exercise-reading-text-brvkn",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Reading: business strategies for a coffee startup",
+       "href": "/english-professional-purposes-3-exercise-comprehension-text-x2maq",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Sentence adverbials and business vocabulary",
+       "href": "/english-professional-purposes-3-exercise-grammar-vocabulary-rn3f6",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-3-exercise-grammar-vocabulary-answers-3eze7"
+        ]
+       ]
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Comprehension, grammar and vocabulary tasks",
+       "href": "/english-professional-purposes-3-exercise-handout-u5zv8",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Listening questions: the fall of Innovatek",
+       "href": "/english-professional-purposes-3-exercise-listening-questions-pgsky",
+       "chips": []
+      },
+      {
+       "n": 3,
+       "released": true,
+       "label": "Listening script: the fall of Innovatek",
+       "href": "/english-professional-purposes-3-exercise-listening-script-rjed9",
+       "chips": []
+      },
+      {
+       "n": 4,
+       "released": true,
+       "label": "Recommending an organisational structure",
+       "href": "/english-professional-purposes-4-exercise-writing-bbwep",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-4-exercise-writing-answers-7ddsn"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Ethics vocabulary and modal verbs",
+       "href": "/english-professional-purposes-5-exercise-grammar-vocabulary-4mwnh",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-5-exercise-grammar-vocabulary-answers-h3czu"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Group work: profit-focused shareholders (group 1)",
+       "href": "/english-professional-purposes-5-exercise-group-1-qv6t3",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Group work: balanced approach shareholders (group 2)",
+       "href": "/english-professional-purposes-5-exercise-group-2-qcjv2",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Group work: values-driven shareholders (group 3)",
+       "href": "/english-professional-purposes-5-exercise-group-3-8svdg",
+       "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Reading: from idealism to honest coffee",
+       "href": "/english-professional-purposes-5-exercise-group-text-5ufhr",
+       "chips": []
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Choosing a management style",
+       "href": "/english-professional-purposes-6-exercise-case-study-h8qdk",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-6-exercise-case-study-answers-42zbf"
+        ]
+       ]
+      },
+      {
+       "n": 6,
+       "released": true,
+       "label": "Word forms in leadership vocabulary",
+       "href": "/english-professional-purposes-6-exercise-grammar-vocabulary-nadkh",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-6-exercise-grammar-vocabulary-answers-6675n"
+        ]
+       ]
+      },
+      {
+       "n": 7,
+       "released": true,
+       "label": "Finance vocabulary and reported speech",
+       "href": "/english-professional-purposes-7-exercise-grammar-vocabulary-exdx4",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Grammar: active and passive voice",
+       "href": "/english-professional-purposes-8-exercise-grammar-kxz64",
+       "chips": []
+      },
+      {
+       "n": 8,
+       "released": true,
+       "label": "Evaluating employee misconduct",
+       "href": "/english-professional-purposes-8-exercise-group-6zmdj",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-8-exercise-group-answers-9m26t"
+        ]
+       ]
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Company profile presentation (group 1): CloudTech Solutions",
+       "href": "/english-professional-purposes-10-exercise-group-1-tk6cu",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Company profile presentation (group 2): GreenField Manufacturing",
+       "href": "/english-professional-purposes-10-exercise-group-2-9u8vt",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Company profile presentation (group 3): Heritage Financial Services",
+       "href": "/english-professional-purposes-10-exercise-group-3-e5swv",
+       "chips": []
+      },
+      {
+       "n": 10,
+       "released": true,
+       "label": "Company profile presentation (group 4): MediTech Innovations",
+       "href": "/english-professional-purposes-10-exercise-group-4-9cy8t",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Business proposal 1: cloud migration",
+       "href": "/english-professional-purposes-11-exercise-business-proposal-1-dhw9j",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Business proposal 2: sustainable office transformation",
+       "href": "/english-professional-purposes-11-exercise-business-proposal-2-2273j",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Business proposal 3: customer data analytics",
+       "href": "/english-professional-purposes-11-exercise-business-proposal-3-jr7sd",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Six phases of negotiation (group 1)",
+       "href": "/english-professional-purposes-11-exercise-group-1-73y2u",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Six phases of negotiation (group 2)",
+       "href": "/english-professional-purposes-11-exercise-group-2-actgf",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Six phases of negotiation (group 3)",
+       "href": "/english-professional-purposes-11-exercise-group-3-apu4m",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Six phases of negotiation (group 4)",
+       "href": "/english-professional-purposes-11-exercise-group-4-h5qxf",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Memo 1: new expense claim procedures",
+       "href": "/english-professional-purposes-11-exercise-memo-1-bpqhc",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Memo 2: company rebrand",
+       "href": "/english-professional-purposes-11-exercise-memo-2-hga8s",
+       "chips": []
+      },
+      {
+       "n": 11,
+       "released": true,
+       "label": "Memo 3: hot-desking policy",
+       "href": "/english-professional-purposes-11-exercise-memo-3-5h433",
+       "chips": []
+      },
+      {
+       "n": 12,
+       "released": true,
+       "label": "Market research analysis: Meridian Consulting report (Group 1)",
+       "href": "/english-professional-purposes-12-exercise-group-1-5p4y8",
+       "chips": []
+      },
+      {
+       "n": 12,
+       "released": true,
+       "label": "Market research analysis: Thornfield Advisory report (Group 2)",
+       "href": "/english-professional-purposes-12-exercise-group-2-fsjbc",
+       "chips": []
+      },
+      {
+       "n": 12,
+       "released": true,
+       "label": "Market research analysis: Strategic Insights Partnership report (Group 3)",
+       "href": "/english-professional-purposes-12-exercise-group-3-8tzvk",
+       "chips": []
+      }
+     ]
+    }
+   ],
+   "sessions": [
+    {
+     "n": 1,
+     "released": true,
+     "lesson": "Course introduction / Globalization of the economy",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-1-slides-75kea",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Reading: global economic shifts",
+       "href": "/english-professional-purposes-1-exercise-comprehension-jvf2s",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Grammar: perfect tenses",
+       "href": "/english-professional-purposes-1-exercise-grammar-86k5d",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Vocabulary: trade and globalisation",
+       "href": "/english-professional-purposes-1-exercise-vocabulary-zkywc",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "released": true,
+     "lesson": "Types of business entities",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-2-slides-vhq2d",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Comprehension, grammar and vocabulary: small businesses",
+       "href": "/english-professional-purposes-2-exercise-handout-ey2e8",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Reading: are small businesses in big trouble?",
+       "href": "/english-professional-purposes-2-exercise-reading-text-brvkn",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "released": true,
+     "lesson": "Types of business entities",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-3-slides-5vcc6",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Reading: business strategies for a coffee startup",
+       "href": "/english-professional-purposes-3-exercise-comprehension-text-x2maq",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Sentence adverbials and business vocabulary",
+       "href": "/english-professional-purposes-3-exercise-grammar-vocabulary-rn3f6",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-3-exercise-grammar-vocabulary-answers-3eze7"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Comprehension, grammar and vocabulary tasks",
+       "href": "/english-professional-purposes-3-exercise-handout-u5zv8",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Listening questions: the fall of Innovatek",
+       "href": "/english-professional-purposes-3-exercise-listening-questions-pgsky",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Listening script: the fall of Innovatek",
+       "href": "/english-professional-purposes-3-exercise-listening-script-rjed9",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "released": true,
+     "lesson": "The grammar of cause and effect in business communication",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-4-slides-hqcf2",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Recommending an organisational structure",
+       "href": "/english-professional-purposes-4-exercise-writing-bbwep",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-4-exercise-writing-answers-7ddsn"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "released": true,
+     "lesson": "Culture and ethics",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-5-slides-as5xs",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Ethics vocabulary and modal verbs",
+       "href": "/english-professional-purposes-5-exercise-grammar-vocabulary-4mwnh",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-5-exercise-grammar-vocabulary-answers-h3czu"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Group work: profit-focused shareholders (group 1)",
+       "href": "/english-professional-purposes-5-exercise-group-1-qv6t3",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Group work: balanced approach shareholders (group 2)",
+       "href": "/english-professional-purposes-5-exercise-group-2-qcjv2",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Group work: values-driven shareholders (group 3)",
+       "href": "/english-professional-purposes-5-exercise-group-3-8svdg",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Reading: from idealism to honest coffee",
+       "href": "/english-professional-purposes-5-exercise-group-text-5ufhr",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "released": true,
+     "lesson": "Management and leadership styles",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-6-slides-s8e78",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Choosing a management style",
+       "href": "/english-professional-purposes-6-exercise-case-study-h8qdk",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-6-exercise-case-study-answers-42zbf"
+        ]
+       ]
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Word forms in leadership vocabulary",
+       "href": "/english-professional-purposes-6-exercise-grammar-vocabulary-nadkh",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-6-exercise-grammar-vocabulary-answers-6675n"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "released": true,
+     "lesson": "Finance of organisations",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-7-slides-4ame9",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Finance vocabulary and reported speech",
+       "href": "/english-professional-purposes-7-exercise-grammar-vocabulary-exdx4",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "released": true,
+     "lesson": "Active vs. passive voice in people management",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-8-slides-ba4vb",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Grammar: active and passive voice",
+       "href": "/english-professional-purposes-8-exercise-grammar-kxz64",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Evaluating employee misconduct",
+       "href": "/english-professional-purposes-8-exercise-group-6zmdj",
+       "chips": [
+        [
+         "answers",
+         "/english-professional-purposes-8-exercise-group-answers-9m26t"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "released": true,
+     "lesson": "Speaking skills 1: presentations",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-9-slides-kcvn6",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "released": true,
+     "lesson": "Speaking skills 2: introduction and presentation of the company profile; calls; negotiations",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-10-slides-ffhhc",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Company profile presentation (group 1): CloudTech Solutions",
+       "href": "/english-professional-purposes-10-exercise-group-1-tk6cu",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Company profile presentation (group 2): GreenField Manufacturing",
+       "href": "/english-professional-purposes-10-exercise-group-2-9u8vt",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Company profile presentation (group 3): Heritage Financial Services",
+       "href": "/english-professional-purposes-10-exercise-group-3-e5swv",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Company profile presentation (group 4): MediTech Innovations",
+       "href": "/english-professional-purposes-10-exercise-group-4-9cy8t",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "released": true,
+     "lesson": "Writing skills",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/english-professional-purposes-11-slides-7mhpn",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Business proposal 1: cloud migration",
+       "href": "/english-professional-purposes-11-exercise-business-proposal-1-dhw9j",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Business proposal 2: sustainable office transformation",
+       "href": "/english-professional-purposes-11-exercise-business-proposal-2-2273j",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Business proposal 3: customer data analytics",
+       "href": "/english-professional-purposes-11-exercise-business-proposal-3-jr7sd",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Six phases of negotiation (group 1)",
+       "href": "/english-professional-purposes-11-exercise-group-1-73y2u",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Six phases of negotiation (group 2)",
+       "href": "/english-professional-purposes-11-exercise-group-2-actgf",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Six phases of negotiation (group 3)",
+       "href": "/english-professional-purposes-11-exercise-group-3-apu4m",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Six phases of negotiation (group 4)",
+       "href": "/english-professional-purposes-11-exercise-group-4-h5qxf",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Memo 1: new expense claim procedures",
+       "href": "/english-professional-purposes-11-exercise-memo-1-bpqhc",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Memo 2: company rebrand",
+       "href": "/english-professional-purposes-11-exercise-memo-2-hga8s",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Memo 3: hot-desking policy",
+       "href": "/english-professional-purposes-11-exercise-memo-3-5h433",
+       "chips": []
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "released": true,
+     "lesson": "Market research analysis: Meridian Consulting report (Group 1)",
+     "rows": [
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Market research analysis: Meridian Consulting report (Group 1)",
+       "href": "/english-professional-purposes-12-exercise-group-1-5p4y8",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Market research analysis: Thornfield Advisory report (Group 2)",
+       "href": "/english-professional-purposes-12-exercise-group-2-fsjbc",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Exercise",
+       "label": "Market research analysis: Strategic Insights Partnership report (Group 3)",
+       "href": "/english-professional-purposes-12-exercise-group-3-8tzvk",
+       "chips": []
+      }
+     ]
+    }
+   ],
+   "extra": [],
+   "status": {
+    "files": "49 files",
+    "next": null
+   }
+  }
+ }
+}

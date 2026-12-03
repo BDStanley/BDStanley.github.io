@@ -32,7 +32,7 @@ calepin-site/
 ├── pages/
 │   ├── publications.typ      # reads cv/cv.yml → Monographs/Journal/Chapters/Datasets
 │   ├── research-projects.typ # reads cv/cv.yml → Current/Previous research projects
-│   ├── media.typ            # LIVE: Kultura Liberalna scraped at build; Polityka.pl / Other static
+│   ├── media.typ            # data/kultura-liberalna.yml (updated at build) + data/media.yml (by hand)
 │   ├── pooling-the-poles.typ # redirects to the Polling tracker (Shiny app retired)
 │   └── good-change.typ       # two-column book page
 ├── themes/
@@ -181,14 +181,12 @@ cache, `_site/`, and `cv/cv.pdf` are all git-ignored (see `.gitignore`).
   Typst's `yaml()` — see “The CV is the single source of truth” above. No R is
   involved on these pages.
 
-- **Live Kultura Liberalna scrape** (port of `R/KL_article_scraper.R`).
-  `pages/media.typ` scrapes `kulturaliberalna.pl/autor/ben-stanley` with
-  `rvest`/`httr` on every build (newest first), via an R chunk using
-  `results: "typst"`. It is wrapped in `tryCatch` with a cached fallback list
-  baked into the chunk, so the build never fails if the site is unreachable or
-  the packages are missing — it just uses the snapshot. The Polityka.pl and
-  “Other” media lists are static; the `recent_media.lua` filter was not ported
-  (it only reordered the display).
+- **Media** (`pages/media.typ`). Kultura Liberalna pieces come from
+  `data/kultura-liberalna.yml`, which `scripts/update-kl.py` updates from
+  `kulturaliberalna.pl/autor/ben-stanley` on every build; the file keeps every
+  piece, as the author page shows only the 15 most recent. The Polityka.pl and
+  “Other” lists are in `data/media.yml`, edited by hand. The page is laid out
+  like Publications: one row per piece, grouped by outlet, with a ribbon filter.
 
 - **Navbar icons.** Social links use Iconify icon tokens (`{icon:collection:name}`),
   fetched at build time. The mapping mirrors the original

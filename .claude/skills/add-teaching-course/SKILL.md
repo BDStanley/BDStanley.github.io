@@ -13,8 +13,8 @@ this site.** The primary work happens inside `calepin-site/` — the **canonical
 produces the live website — and a final step mirrors the two changed artifacts into the
 `quarto-site/` **backup** (see *Two site builds* below).
 
-A course's **slug** is the `.qmd` basename used in the Teaching repo's `index.qmd`
-(`### [Foo Bar](foo-bar.qmd)` → slug `foo-bar`). It is the key for every per-course value.
+A course's **slug** is its key in the Teaching repo's `landing.json` (the course-slug
+convention there, e.g. `systemy-polityczne`). It is the key for every per-course value.
 
 ## Two site builds: Calepin is canonical, Quarto is a backup
 
@@ -42,7 +42,7 @@ Teaching: only edit the Quarto version to mirror Calepin, never to lead it.
 ## What's automatic vs. what this skill supplies
 
 Running `./build.sh` already handles, for any course listed under a term in
-`../../Teaching/index.qmd`:
+`../../Teaching/landing.json` (written from `TERMS` in the Teaching repo's `scripts/gen_landing.py`):
 - the landing row and the per-course page (slide/handout links → the Netlify teaching site);
 - the **term badge(s)** — Polish for `lang: pl` courses ("Zima 2025" / "Lato 2026"), English otherwise; a course relisted under another term just gains another badge;
 - the course's **language** — read from the first slide deck's (`<slug>-1-slides.qmd`) `lang:` field — which sets whether the term badges render in Polish or English.
@@ -60,10 +60,10 @@ per course, and this skill supplies them:
 1. **See what's needed.** From `calepin-site/`, run `python3 scripts/sync-teaching.py`
    (or `./build.sh`). Read the `[teaching] needs attention:` lines — each names a slug and
    what it's missing (`description`, `icon`). If the new course isn't listed at all,
-   it isn't in `../../Teaching/index.qmd` yet — tell the user to add it there (under the right
-   term); the website never edits the Teaching repo.
+   it isn't in `../../Teaching/landing.json` yet — tell the user to add it to `TERMS` in the
+   Teaching repo's `scripts/gen_landing.py` (under the right term) and run its pipeline; the website never edits the Teaching repo.
 
-2. **Description** (if flagged). Read `../../Teaching/<slug>.qmd` (its lecture/slide topics)
+2. **Description** (if flagged). Read the course's session titles in `../../Teaching/landing.json` (or its slide decks' `subtitle:` lines)
    and the first slide deck for `lang:`. Draft ONE concise sentence summarising the topics, in
    the course's language (Polish for `lang: pl`, English for `lang: en`), matching the tone of
    the existing `COURSE_DESCRIPTIONS` entries. Add it there keyed by slug. Tell the user it's a

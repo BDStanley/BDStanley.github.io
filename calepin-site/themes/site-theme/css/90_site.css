@@ -564,35 +564,6 @@ body {
   }
 }
 
-/* Research projects — mirrors the CV's `timeline` layout (academicv): the date
-   sits in a right-aligned left column, a vertical line divides it from the body,
-   then bold title / italic funder / smaller details stack on the right.
-   (see pages/research-projects.typ) */
-.proj {
-  display: grid;
-  grid-template-columns: 7em 1fr;
-  column-gap: 1em;
-  margin-bottom: 1.1em;
-}
-.proj-date {
-  text-align: right;
-  white-space: nowrap;
-}
-.proj-body {
-  border-left: 1px solid var(--calepin-color-border);
-  padding-left: 0.7em;
-}
-.proj-title strong {
-  font-weight: 300;
-}
-.proj-funder {
-  font-style: italic;
-}
-.proj-detail {
-  font-size: 0.85em;
-  color: var(--calepin-color-muted);
-}
-
 /* Embedded pages — break out of the narrow reading column to give them a bit
    more room (centred on the viewport, capped width). */
 .embed-frame {
