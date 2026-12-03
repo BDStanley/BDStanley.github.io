@@ -1,15 +1,15 @@
 {
  "_about": "Data behind the Media reach page, from Google News search and Google Alerts. Written by scripts/update-media-reach.py; see that file for what is counted and how.",
- "as_of": "2026-11",
+ "as_of": "2026-12",
  "totals": {
-  "articles": 79,
-  "outlets": 37,
+  "articles": 83,
+  "outlets": 39,
   "countries": 17,
   "languages": 11,
   "first_year": 2017,
   "unchecked": 13,
-  "commentary": 64,
-  "ideas": 7,
+  "commentary": 67,
+  "ideas": 8,
   "research": 8
  },
  "categories": [
@@ -17,13 +17,13 @@
    "key": "commentary",
    "name": "Interviews and commentary",
    "colour": "#2a78d6",
-   "articles": 64
+   "articles": 67
   },
   {
    "key": "ideas",
    "name": "Ideas",
    "colour": "#eb6834",
-   "articles": 7
+   "articles": 8
   },
   {
    "key": "research",
@@ -36,12 +36,22 @@
   {
    "code": "PL",
    "name": "Poland",
-   "articles": 19,
-   "outlets": 7,
+   "articles": 20,
+   "outlets": 8,
+   "on_map": true,
+   "colour": "#a72219",
+   "tip": "Poland: 20 articles in 8 outlets",
+   "w": 1.0
+  },
+  {
+   "code": "BE",
+   "name": "Belgium",
+   "articles": 10,
+   "outlets": 3,
    "on_map": true,
    "colour": "#c13d30",
-   "tip": "Poland: 19 articles in 7 outlets",
-   "w": 1.0
+   "tip": "Belgium: 10 articles in 3 outlets",
+   "w": 0.5
   },
   {
    "code": "FR",
@@ -51,17 +61,7 @@
    "on_map": true,
    "colour": "#c13d30",
    "tip": "France: 10 articles in 3 outlets",
-   "w": 0.5263
-  },
-  {
-   "code": "BE",
-   "name": "Belgium",
-   "articles": 9,
-   "outlets": 3,
-   "on_map": true,
-   "colour": "#d55d4b",
-   "tip": "Belgium: 9 articles in 3 outlets",
-   "w": 0.4737
+   "w": 0.5
   },
   {
    "code": "GB",
@@ -71,17 +71,17 @@
    "on_map": true,
    "colour": "#d55d4b",
    "tip": "United Kingdom: 9 articles in 3 outlets",
-   "w": 0.4737
+   "w": 0.45
   },
   {
    "code": "US",
    "name": "United States",
-   "articles": 6,
+   "articles": 7,
    "outlets": 5,
    "on_map": true,
    "colour": "#d55d4b",
-   "tip": "United States: 6 articles in 5 outlets",
-   "w": 0.3158
+   "tip": "United States: 7 articles in 5 outlets",
+   "w": 0.35
   },
   {
    "code": "NO",
@@ -91,7 +91,7 @@
    "on_map": true,
    "colour": "#d55d4b",
    "tip": "Norway: 5 articles in 2 outlets",
-   "w": 0.2632
+   "w": 0.25
   },
   {
    "code": "ES",
@@ -101,7 +101,7 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Spain: 4 articles in 1 outlet",
-   "w": 0.2105
+   "w": 0.2
   },
   {
    "code": "NL",
@@ -111,7 +111,7 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Netherlands: 3 articles in 3 outlets",
-   "w": 0.1579
+   "w": 0.15
   },
   {
    "code": "RS",
@@ -121,7 +121,7 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Serbia: 3 articles in 1 outlet",
-   "w": 0.1579
+   "w": 0.15
   },
   {
    "code": "EE",
@@ -131,7 +131,7 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Estonia: 2 articles in 1 outlet",
-   "w": 0.1053
+   "w": 0.1
   },
   {
    "code": "DE",
@@ -141,7 +141,7 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Germany: 2 articles in 2 outlets",
-   "w": 0.1053
+   "w": 0.1
   },
   {
    "code": "IT",
@@ -151,7 +151,7 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Italy: 2 articles in 1 outlet",
-   "w": 0.1053
+   "w": 0.1
   },
   {
    "code": "BO",
@@ -161,7 +161,7 @@
    "on_map": true,
    "colour": "#eda496",
    "tip": "Bolivia: 1 article in 1 outlet",
-   "w": 0.0526
+   "w": 0.05
   },
   {
    "code": "HU",
@@ -171,7 +171,17 @@
    "on_map": true,
    "colour": "#eda496",
    "tip": "Hungary: 1 article in 1 outlet",
-   "w": 0.0526
+   "w": 0.05
+  },
+  {
+   "code": "INT",
+   "name": "International outlets",
+   "articles": 1,
+   "outlets": 1,
+   "on_map": false,
+   "colour": "#eda496",
+   "tip": "International outlets: 1 article in 1 outlet",
+   "w": 0.05
   },
   {
    "code": "ME",
@@ -181,7 +191,7 @@
    "on_map": true,
    "colour": "#eda496",
    "tip": "Montenegro: 1 article in 1 outlet",
-   "w": 0.0526
+   "w": 0.05
   },
   {
    "code": "QA",
@@ -191,7 +201,7 @@
    "on_map": true,
    "colour": "#eda496",
    "tip": "Qatar: 1 article in 1 outlet",
-   "w": 0.0526
+   "w": 0.05
   },
   {
    "code": "SE",
@@ -201,7 +211,7 @@
    "on_map": true,
    "colour": "#eda496",
    "tip": "Sweden: 1 article in 1 outlet",
-   "w": 0.0526
+   "w": 0.05
   }
  ],
  "bins": [
@@ -254,10 +264,10 @@
    "name": "POLITICO.eu",
    "domain": "politico.eu",
    "country": "Belgium",
-   "articles": 7,
+   "articles": 8,
    "colour": "#8b0000",
-   "tip": "POLITICO.eu (Belgium): 7 articles",
-   "w": 0.7778
+   "tip": "POLITICO.eu (Belgium): 8 articles",
+   "w": 0.8889
   },
   {
    "name": "The Guardian",
@@ -314,6 +324,15 @@
    "w": 0.3333
   },
   {
+   "name": "Vox",
+   "domain": "vox.com",
+   "country": "United States",
+   "articles": 3,
+   "colour": "#8b0000",
+   "tip": "Vox (United States): 3 articles",
+   "w": 0.3333
+  },
+  {
    "name": "ERR",
    "domain": "err.ee",
    "country": "Estonia",
@@ -338,15 +357,6 @@
    "articles": 2,
    "colour": "#8b0000",
    "tip": "VG (Norway): 2 articles",
-   "w": 0.2222
-  },
-  {
-   "name": "Vox",
-   "domain": "vox.com",
-   "country": "United States",
-   "articles": 2,
-   "colour": "#8b0000",
-   "tip": "Vox (United States): 2 articles",
    "w": 0.2222
   },
   {
@@ -382,6 +392,14 @@
    "articles": 1,
    "colour": "#8b0000",
    "tip": "commonspace.eu (Netherlands): 1 article"
+  },
+  {
+   "name": "DemocracySOS",
+   "domain": "substack.com",
+   "country": "International outlets",
+   "articles": 1,
+   "colour": "#8b0000",
+   "tip": "DemocracySOS (International outlets): 1 article"
   },
   {
    "name": "DW.com",
@@ -542,86 +560,94 @@
    "articles": 1,
    "colour": "#8b0000",
    "tip": "Worldcrunch (France): 1 article"
+  },
+  {
+   "name": "wPolityce.pl",
+   "domain": "wpolityce.pl",
+   "country": "Poland",
+   "articles": 1,
+   "colour": "#8b0000",
+   "tip": "wPolityce.pl (Poland): 1 article"
   }
  ],
  "top_outlets": 15,
  "languages": [
   {
    "name": "English",
-   "articles": 40,
+   "articles": 43,
    "colour": "#8b0000",
-   "tip": "English: 40 articles",
+   "tip": "English: 43 articles",
    "w": 1.0
   },
   {
    "name": "Polish",
-   "articles": 10,
+   "articles": 11,
    "colour": "#8b0000",
-   "tip": "Polish: 10 articles",
-   "w": 0.25
+   "tip": "Polish: 11 articles",
+   "w": 0.2558
   },
   {
    "name": "Spanish",
    "articles": 7,
    "colour": "#8b0000",
    "tip": "Spanish: 7 articles",
-   "w": 0.175
+   "w": 0.1628
   },
   {
    "name": "French",
    "articles": 5,
    "colour": "#8b0000",
    "tip": "French: 5 articles",
-   "w": 0.125
+   "w": 0.1163
   },
   {
    "name": "Norwegian",
    "articles": 5,
    "colour": "#8b0000",
    "tip": "Norwegian: 5 articles",
-   "w": 0.125
+   "w": 0.1163
   },
   {
    "name": "Italian",
    "articles": 4,
    "colour": "#8b0000",
    "tip": "Italian: 4 articles",
-   "w": 0.1
+   "w": 0.093
   },
   {
    "name": "Dutch",
    "articles": 3,
    "colour": "#8b0000",
    "tip": "Dutch: 3 articles",
-   "w": 0.075
+   "w": 0.0698
   },
   {
    "name": "Estonian",
    "articles": 2,
    "colour": "#8b0000",
    "tip": "Estonian: 2 articles",
-   "w": 0.05
+   "w": 0.0465
   },
   {
    "name": "Hungarian",
    "articles": 1,
    "colour": "#8b0000",
    "tip": "Hungarian: 1 article",
-   "w": 0.025
+   "w": 0.0233
   },
   {
    "name": "Portuguese",
    "articles": 1,
    "colour": "#8b0000",
    "tip": "Portuguese: 1 article",
-   "w": 0.025
+   "w": 0.0233
   },
   {
    "name": "Swedish",
    "articles": 1,
    "colour": "#8b0000",
    "tip": "Swedish: 1 article",
-   "w": 0.025
+   "w": 0.0233
   }
  ],
  "years": {
@@ -812,23 +838,23 @@
    },
    {
     "year": 2026,
-    "label": "2026 (to November)",
-    "count": 17,
-    "h": 0.5667,
+    "label": "2026 (to December)",
+    "count": 21,
+    "h": 0.7,
     "minor": true,
-    "tip": "2026 (to November): 17 articles (Interviews and commentary 9, Ideas 6, Research in the news 2)",
+    "tip": "2026 (to December): 21 articles (Interviews and commentary 12, Ideas 7, Research in the news 2)",
     "segments": [
      {
       "name": "Interviews and commentary",
-      "count": 9,
+      "count": 12,
       "colour": "#2a78d6",
-      "tip": "2026, Interviews and commentary: 9 articles"
+      "tip": "2026, Interviews and commentary: 12 articles"
      },
      {
       "name": "Ideas",
-      "count": 6,
+      "count": 7,
       "colour": "#eb6834",
-      "tip": "2026, Ideas: 6 articles"
+      "tip": "2026, Ideas: 7 articles"
      },
      {
       "name": "Research in the news",
@@ -878,9 +904,21 @@
   {
    "key": "trilemma",
    "idea": "The post-illiberal trilemma",
-   "articles": 6,
-   "summary": "6 articles",
+   "articles": 7,
+   "summary": "7 articles",
    "items": [
+    {
+     "date": "2026-11-05",
+     "when": "5 November 2026",
+     "title": "Reversing Trump may not be easy: lessons from Poland and Hungary",
+     "url": "https://democracysos.substack.com/p/reversing-trump-may-not-be-easy-lessons",
+     "outlet": "DemocracySOS",
+     "country": "International outlets",
+     "author": "Steven Hill",
+     "language": "English",
+     "checked": true,
+     "meta": "5 November 2026 · DemocracySOS (International outlets) · Steven Hill"
+    },
     {
      "date": "2026-07-19",
      "when": "19 July 2026",
@@ -966,8 +1004,20 @@
  "commentary": [
   {
    "year": 2026,
-   "summary": "2026: 9 articles",
+   "summary": "2026: 12 articles",
    "items": [
+    {
+     "date": "2026-11-03",
+     "when": "3 November 2026",
+     "title": "Crisis over top court shapes Poland’s battle lines before 2027 election",
+     "url": "https://www.politico.eu/article/crisis-over-top-court-shapes-polands-battle-lines-before-2027-election/",
+     "outlet": "POLITICO.eu",
+     "country": "Belgium",
+     "author": "Wojciech Kość, Bartosz Brzeziński",
+     "language": "English",
+     "checked": true,
+     "meta": "3 November 2026 · POLITICO.eu (Belgium) · Wojciech Kość, Bartosz Brzeziński"
+    },
     {
      "date": "2026-09-08",
      "when": "8 September 2026",
@@ -991,6 +1041,18 @@
      "language": "Spanish",
      "checked": true,
      "meta": "23 August 2026 · Los Tiempos (Bolivia)"
+    },
+    {
+     "date": "2026-07-13",
+     "when": "13 July 2026",
+     "title": "Dziennikarka \"Politico\" oburzona nazwą... wagonów \"Wars\". Wcześniej napisała kłamliwy artykuł nt. Polski. Twitter wrze!",
+     "url": "https://wpolityce.pl/media/dziennikarka-politico-oburzona-nazwa-wagonow-wars,202099",
+     "outlet": "wPolityce.pl",
+     "country": "Poland",
+     "author": "Zespół wPolityce.pl",
+     "language": "Polish",
+     "checked": true,
+     "meta": "13 July 2026 · wPolityce.pl (Poland) · Zespół wPolityce.pl"
     },
     {
      "date": "2026-05-08",
@@ -1039,6 +1101,18 @@
      "language": "English",
      "checked": true,
      "meta": "6 March 2026 · POLITICO.eu (Belgium) · Wojciech Kość"
+    },
+    {
+     "date": "2026-02-25",
+     "when": "25 February 2026",
+     "title": "Can you fix a broken democracy without breaking it more?",
+     "url": "https://www.vox.com/today-explained-newsletter/480339/poland-democracy-resilience",
+     "outlet": "Vox",
+     "country": "United States",
+     "author": "Caitlin Dewey",
+     "language": "English",
+     "checked": true,
+     "meta": "25 February 2026 · Vox (United States) · Caitlin Dewey"
     },
     {
      "date": "2026-02-23",
@@ -1888,8 +1962,54 @@
    }
   ]
  },
- "searched": "2026-11-01",
+ "searched": "2026-12-03",
  "records": [
+  {
+   "gid": "CBMigAFBVV95cUxNSEVxeDJ6M3lPRTBOYW9NdmIyeXhxSUxncUlZS1k1R1YzSUdHc0wyUkZDMkI1S3UxcERlTU5YWE1zN0xSeXdVaElLSlNZRXpyamQ0TTY2Y3RLMWlBdDlwSkxUWlljdU5McHExWTZfTG40UW13OWlqQjZkZFlHMFRoVQ",
+   "google_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSEVxeDJ6M3lPRTBOYW9NdmIyeXhxSUxncUlZS1k1R1YzSUdHc0wyUkZDMkI1S3UxcERlTU5YWE1zN0xSeXdVaElLSlNZRXpyamQ0TTY2Y3RLMWlBdDlwSkxUWlljdU5McHExWTZfTG40UW13OWlqQjZkZFlHMFRoVQ?oc=5",
+   "url": "https://democracysos.substack.com/p/reversing-trump-may-not-be-easy-lessons",
+   "title": "Reversing Trump may not be easy: lessons from Poland and Hungary",
+   "outlet": "DemocracySOS",
+   "outlet_url": "https://democracysos.substack.com",
+   "date": "2026-11-05",
+   "edition_language": "English",
+   "key": "democracysos.substack.com/p/reversing-trump-may-not-be-easy-lessons",
+   "queries": [
+    0,
+    1,
+    21,
+    31
+   ],
+   "checked": true,
+   "author": "Steven Hill",
+   "language": "English",
+   "domain": "substack.com",
+   "country": "INT",
+   "category": "ideas",
+   "idea": "trilemma"
+  },
+  {
+   "gid": "CBMipgFBVV95cUxNNU1YVHgwVmJHZ0pLUlBrNkJCLVV3R054dUFwVVNaYlpVb2p1RmhuX1NKUkRwVHJ6YzBKWkNHSnhfNWZoanF4SVNlUF9HWFh2Q040UTFDbUNjUGoyUzlMenRBUTR6V3FGZk9uNU9wcFA3a0tGcHlGYm1sdFZGYXhCdXVkZWl6cnRqRnhXYldVQlJneXh0WmdTOTBERzY3VE5CZUtBZDB3",
+   "google_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNU1YVHgwVmJHZ0pLUlBrNkJCLVV3R054dUFwVVNaYlpVb2p1RmhuX1NKUkRwVHJ6YzBKWkNHSnhfNWZoanF4SVNlUF9HWFh2Q040UTFDbUNjUGoyUzlMenRBUTR6V3FGZk9uNU9wcFA3a0tGcHlGYm1sdFZGYXhCdXVkZWl6cnRqRnhXYldVQlJneXh0WmdTOTBERzY3VE5CZUtBZDB3?oc=5",
+   "url": "https://www.politico.eu/article/crisis-over-top-court-shapes-polands-battle-lines-before-2027-election/",
+   "title": "Crisis over top court shapes Poland’s battle lines before 2027 election",
+   "outlet": "POLITICO.eu",
+   "outlet_url": "https://www.politico.eu",
+   "date": "2026-11-03",
+   "edition_language": "English",
+   "key": "politico.eu/article/crisis-over-top-court-shapes-polands-battle-lines-before-2027-election",
+   "queries": [
+    0,
+    1
+   ],
+   "checked": true,
+   "author": "Wojciech Kość, Bartosz Brzeziński",
+   "language": "English",
+   "domain": "politico.eu",
+   "country": "BE",
+   "category": "commentary",
+   "idea": null
+  },
   {
    "gid": "CBMipwFBVV95cUxPNVhpRGd6VVlsdlFSUEJaU1N0WDhSM0staWlYdlR6c3hsTnRtbE5YTE94OGpRUXcxb3l0MFNMRzl4ZVNwelhWU1ZBSnd3NHBxcVh2ZlJqNEtfNkpRUkMzMmFwWnA4eWpSNi1OeTFoZklLSXNlRXF4a251aGctWXlqV19tS0VmdXowUERKbDNod3VyeWNyWHU2M0pkSV9hLThjTkpIUVF2UQ",
    "google_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVhpRGd6VVlsdlFSUEJaU1N0WDhSM0staWlYdlR6c3hsTnRtbE5YTE94OGpRUXcxb3l0MFNMRzl4ZVNwelhWU1ZBSnd3NHBxcVh2ZlJqNEtfNkpRUkMzMmFwWnA4eWpSNi1OeTFoZklLSXNlRXF4a251aGctWXlqV19tS0VmdXowUERKbDNod3VyeWNyWHU2M0pkSV9hLThjTkpIUVF2UQ?oc=5",
@@ -1952,6 +2072,27 @@
    "country": "NL",
    "category": "ideas",
    "idea": "trilemma"
+  },
+  {
+   "gid": "CBMiiwFBVV95cUxPVF80LTVQNG1sWW5ZSExveF9OUDdOY2hQZjltNkUxUlhFT1hycmZXc01teWt6LVgxTUxuRkRVY25GYWliTllydkFFMzNhQWxNUkpOYUxQQzNNMjRkTTZtMGprQ05zNnFtQXZxN1ZxQ3hIbEFsWG9HT211S2hQSFY2WnZFekZFdGlVVGNJ",
+   "google_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVF80LTVQNG1sWW5ZSExveF9OUDdOY2hQZjltNkUxUlhFT1hycmZXc01teWt6LVgxTUxuRkRVY25GYWliTllydkFFMzNhQWxNUkpOYUxQQzNNMjRkTTZtMGprQ05zNnFtQXZxN1ZxQ3hIbEFsWG9HT211S2hQSFY2WnZFekZFdGlVVGNJ?oc=5",
+   "url": "https://wpolityce.pl/media/dziennikarka-politico-oburzona-nazwa-wagonow-wars,202099",
+   "title": "Dziennikarka \"Politico\" oburzona nazwą... wagonów \"Wars\". Wcześniej napisała kłamliwy artykuł nt. Polski. Twitter wrze!",
+   "outlet": "wPolityce.pl",
+   "outlet_url": "https://wpolityce.pl",
+   "date": "2026-07-13",
+   "edition_language": "Polish",
+   "key": "wpolityce.pl/media/dziennikarka-politico-oburzona-nazwa-wagonow-wars,202099",
+   "queries": [
+    2
+   ],
+   "checked": true,
+   "author": "Zespół wPolityce.pl",
+   "language": "Polish",
+   "domain": "wpolityce.pl",
+   "country": "PL",
+   "category": "commentary",
+   "idea": null
   },
   {
    "gid": "CBMibkFVX3lxTE1VUHExX3RLQ2p6OG9YNFBuRVdnY1MyeVJvSVBaZVVfSmZxTDA4SjBLbVVXS0w2T2lEemVqVWxYN2hYcE5ZNFFscThLa195dVF4VUp3UGIxSEpHd2dyVDVhaGFvaGFDTHAwcXZfTjhB",
@@ -2162,6 +2303,27 @@
    "language": "English",
    "domain": "politico.eu",
    "country": "BE",
+   "category": "commentary",
+   "idea": null
+  },
+  {
+   "gid": "CBMiiAFBVV95cUxOelZYRkJ5dDl6UEdMaDE3X1VEbjBOelNyVDVRdG5FVVdfMnd1UkJrRlVObHNWMG90bzBvMWNiUzQ4RkFmQnZsMUlCZEFzbDRvMkd0WS1WQkpocndfcGRPc21YRUUyT3B4OEJBLV9LZXhlYVFtWWZfN2JReGdrbXJFaE9TaDVjUmVE",
+   "google_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelZYRkJ5dDl6UEdMaDE3X1VEbjBOelNyVDVRdG5FVVdfMnd1UkJrRlVObHNWMG90bzBvMWNiUzQ4RkFmQnZsMUlCZEFzbDRvMkd0WS1WQkpocndfcGRPc21YRUUyT3B4OEJBLV9LZXhlYVFtWWZfN2JReGdrbXJFaE9TaDVjUmVE?oc=5",
+   "url": "https://www.vox.com/today-explained-newsletter/480339/poland-democracy-resilience",
+   "title": "Can you fix a broken democracy without breaking it more?",
+   "outlet": "Vox",
+   "outlet_url": "https://www.vox.com",
+   "date": "2026-02-25",
+   "edition_language": "English",
+   "key": "vox.com/today-explained-newsletter/480339/poland-democracy-resilience",
+   "queries": [
+    0
+   ],
+   "checked": true,
+   "author": "Caitlin Dewey",
+   "language": "English",
+   "domain": "vox.com",
+   "country": "US",
    "category": "commentary",
    "idea": null
   },
@@ -3669,6 +3831,7 @@
   "gnews:CBMihwFBVV95cUxNSmlqNkg5SHQ3M3pCclhGZUE3VWtLTWJrSkxQRGhWbmoyblgxSVJsQTRYZ2JtR1cxb3I3V0tUdkZlbG11bGJMVWNYSnEwWVBCdVJ5b2Y4dExTUEs3VGxmeW5TYnJPMUsydUZzdVhwdmFYSFduVC1yeWZBUjlTYzUyQkQ4VDN5bDQ": "page does not have what the query requires: Riki Ellison: An all-American Kiwi hero",
   "gnews:CBMia0FVX3lxTE5GbmxUbVJIR2dQUWVQY3JPV3NhaUVfTlRvMDcyY1JTUzdxaExWdWloQmlXMVJrbE5KNUpHdVhramNvV2JIVGJScUJ4Vll1VVlDVlZYeHdrMEhmVFZhTUhtd3UzM0dxRzZxX2xn": "page does not have what the query requires: Raser etter dette",
   "gnews:CBMickFVX3lxTE1rRUhTWlVjZVRGVEZlRThZM2tSdWxFMXdfeWR1cm0ya3BEQ2cwYVJ1V05UbHFRN1YxaU1QSmFJVlZGWkk1LU83NkRDSFZQbDFNNWtCMDZzcVZvaURzdjNtWG4xc3RDdzFKNnFrLTNWZXY4UQ": "page does not have what the query requires: Isvogn skaper rabalder",
-  "gnews:CBMidEFVX3lxTFBRVWpSbnhuY0VGUWN5M1h5YjFJSmk2SG5VMjUzZmxOY3JtQzBrNWFmV3c1NzlvTzVZclhvU0NCR0laQi0ycFFDNGljSVNtX00zSzdfdkJvR0s4amJiOXN3MXBPeFB4RC1RV1gyT2xaN3NYMm1G": "page does not have what the query requires: A new type of democratic transition: lessons from Hungary and Poland"
+  "gnews:CBMidEFVX3lxTFBRVWpSbnhuY0VGUWN5M1h5YjFJSmk2SG5VMjUzZmxOY3JtQzBrNWFmV3c1NzlvTzVZclhvU0NCR0laQi0ycFFDNGljSVNtX00zSzdfdkJvR0s4amJiOXN3MXBPeFB4RC1RV1gyT2xaN3NYMm1G": "page does not have what the query requires: A new type of democratic transition: lessons from Hungary and Poland",
+  "gnews:CBMisgFBVV95cUxNUURCejQ0UXpaaXJiM0s0c2I2NmVrUC1XTzc1ZUVwUWRCUUpKcVJ0bFh4MWhNQlYtNFFJTl9rT2JxT3BQSzdlTEM1NDlSclU3eW9wRjlHcDg4bWMwVWREUTFFcVZjOE9NSmpLc19KcXN2eXBadE5XcERJcFB0c1M0VUVjWklkRmM5VGZpWWkzRU1MTUN1c19UZWdiY2pSUk9CaUhRQ2FlUldqMEp2ajUxQ3Z3": "written by Ben (his columns are on the Media page): Przegrana KO w wyborach na prezydenta Krakowa to znak przed 2027?"
  }
 }

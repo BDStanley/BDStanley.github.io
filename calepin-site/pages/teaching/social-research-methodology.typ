@@ -19,6 +19,7 @@
   { link("https://bdstanley.netlify.app/social-research-methodology-6-slides-77ut2", "Secondary data analysis") },
   { link("https://bdstanley.netlify.app/social-research-methodology-7-slides-ehzrz", "Qualitative approaches to social research") },
   { link("https://bdstanley.netlify.app/social-research-methodology-8-slides-7kuj4", "Quantitative approaches and measurement") },
+  { link("https://bdstanley.netlify.app/social-research-methodology-9-slides-tdusx", "Mixed methods research") },
 )
 
 #heading(level: 2)[#"Handouts"]
@@ -32,4 +33,5 @@
   { link("https://bdstanley.netlify.app/social-research-methodology-6-handout-z3xdc", "Secondary data analysis") },
   { link("https://bdstanley.netlify.app/social-research-methodology-7-handout-zu4f4", "Qualitative approaches to social research") },
   { link("https://bdstanley.netlify.app/social-research-methodology-8-handout-s7pfx", "Quantitative approaches and measurement") },
+  { link("https://bdstanley.netlify.app/social-research-methodology-9-handout-cunwp", "Mixed methods research") },
 )
