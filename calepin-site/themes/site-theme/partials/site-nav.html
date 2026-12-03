@@ -1,73 +1,47 @@
     {# Public-facing header, shown instead of the one below when a page under
        polish-political-analyses is opened with ?public (see site-head.html). #}
-    <header class="academic-topbar calepin-site-topbar public-topbar">
-        <nav class="academic-nav calepin-site-nav" aria-label="Polish politics">
-            <a class="calepin-site-brand contrast" aria-label="Polish politics: facts, trends and analyses" href="/pages/polish-political-analyses.html?public"><span class="calepin-site-brand-text">Polish politics: facts, trends and analyses</span></a>
-            <button class="academic-nav-toggle calepin-nav-toggle" type="button" aria-controls="public-menu" aria-expanded="false" aria-label="Toggle navigation">
-                <span aria-hidden="true"></span>
-                <span aria-hidden="true"></span>
-                <span aria-hidden="true"></span>
-            </button>
-            <div id="public-menu" class="academic-menu calepin-site-menu">
-                <span class="academic-menu-break-social" aria-hidden="true"></span>
-                {% for item in site.menus.social %}
-                {% if 'tel:' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href %}{% include "partials/site-nav-item.html" %}{% endif %}
-                {% endfor %}
-                <a href="https://benstanley.eu/">benstanley.eu</a>
-            </div>
+    <header class="public-topbar">
+        <nav id="public-tabrow" class="tabrow" aria-label="Polish politics">
+            <a class="tab active" href="/pages/polish-political-analyses.html?public">Polish politics: facts, trends and analyses</a>
+            {% for item in site.menus.social %}
+            {% if 'mailto:' in item.href or 'bsky.app' in item.href %}<a class="tab tab-icon" href="{{ item.href }}" aria-label="{{ item.label }}">{{ item.label_html }}</a>{% endif %}
+            {% endfor %}
+            <a class="brand" href="https://benstanley.eu/">benstanley<span>.eu</span></a>
         </nav>
     </header>
-    <header class="academic-topbar calepin-site-topbar site-topbar-main">
-        <nav class="academic-nav calepin-site-nav" aria-label="Site">
-            {% include "partials/site-brand.html" %}
-            <button class="academic-nav-toggle calepin-nav-toggle" type="button" aria-controls="academic-menu" aria-expanded="false" aria-label="Toggle navigation">
-                <span aria-hidden="true"></span>
-                <span aria-hidden="true"></span>
-                <span aria-hidden="true"></span>
-            </button>
-            <div id="academic-menu" class="academic-menu calepin-site-menu">
-                {% for item in site.menus.main %}
-                {% include "partials/site-nav-item.html" %}
-                {% endfor %}
-                {# Spacer before the icon + CV cluster. site.css makes it an auto-margin
-                   push to the right on wide landscape screens, and a full-width break
-                   that drops the cluster to a row of its own in narrow landscape and
-                   portrait. #}
-                <span class="academic-menu-break-social" aria-hidden="true"></span>
+    {# The apps' layout (Ben's house style, APPS.md): a red tab row with the
+       site's sections as tabs and the name at the right, then a ribbon of
+       commands. A page may bring its own ribbon groups in a .page-ribbon element,
+       which assets/site-shell.js moves here in place of the default groups
+       (contact, profiles, CV). Pages with an analysis app have no ribbon: the app
+       has its own. #}
+    <header id="app-top" class="site-topbar-main">
+        <nav id="tabrow" aria-label="Site">
+            <a class="tab tab-home" href="/">Home</a>
+            {% for item in site.menus.main %}
+            {% include "partials/site-nav-item.html" %}
+            {% endfor %}
+            <a class="brand" href="/" aria-label="Ben Stanley home">Ben <span>Stanley</span></a>
+        </nav>
+        <div id="ribbon">
+            <div class="grp grp-default"><div class="btns">
                 {% for item in site.menus.social %}
-                {% include "partials/site-nav-item.html" %}
-                {% endfor %}
-                {% if site.pagefind %}
-                <pagefind-modal-trigger></pagefind-modal-trigger>
+                {% if 'tel:' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href or 'linkedin' in item.href %}
+                <a class="big" href="{{ item.href }}"><span class="ico">{{ item.label_html }}</span><span class="lbl">{% if 'tel:' in item.href %}WhatsApp{% elif 'mailto:' in item.href %}Email{% elif 'bsky.app' in item.href %}Bluesky{% else %}LinkedIn{% endif %}</span></a>
                 {% endif %}
-                {% include "partials/site-language-picker.html" %}
-            </div>
-            {# Phones only: the social icons (everything but CV) again, as a row of
-               the bar itself. site.css shows this copy at <=48rem and hides the
-               in-menu one there, so each link is only ever exposed once. #}
-            <div class="academic-social-bar">
-                {% for item in site.menus.social %}
-                {% if item.label != 'CV' %}{% include "partials/site-nav-item.html" %}{% endif %}
                 {% endfor %}
-            </div>
-        </nav>
+            </div><div class="cap">Contact</div></div>
+            <div class="grp grp-default"><div class="btns">
+                {% for item in site.menus.social %}
+                {% if not ('tel:' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href or 'linkedin' in item.href or item.label == 'CV') %}
+                <a class="big" href="{{ item.href }}"><span class="ico">{% if 'openalex' in item.href %}<img src="/assets/icons/openalex.svg" alt="">{% else %}{{ item.label_html }}{% endif %}</span><span class="lbl">{% if 'orcid' in item.href %}ORCID{% elif 'scholar.google' in item.href %}Scholar{% elif 'openalex' in item.href %}OpenAlex{% elif 'scopus' in item.href %}Scopus{% elif 'github' in item.href %}GitHub{% elif 'dataverse' in item.href %}Dataverse{% else %}{{ item.label }}{% endif %}</span></a>
+                {% endif %}
+                {% endfor %}
+            </div><div class="cap">Profiles and data</div></div>
+            <div class="grp grp-default grp-cv"><div class="btns">
+                {% for item in site.menus.social %}{% if item.label == 'CV' %}
+                <a class="big primary" href="{{ item.href }}"><svg class="ico-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="lbl">CV (PDF)</span></a>
+                {% endif %}{% endfor %}
+            </div><div class="cap">Download</div></div>
+        </div>
     </header>
-    {# Calepin's own mobile-menu script wires only the first .academic-nav-toggle on
-       the page to #academic-menu. That is the hidden public-mode header's button, so
-       the visible header's button did nothing. Wire every toggle to the menu it names
-       in aria-controls. #}
-    <script>
-    (() => {
-      document.querySelectorAll(".academic-nav-toggle[aria-controls]").forEach(button => {
-        const menu = document.getElementById(button.getAttribute("aria-controls"));
-        if (!menu) return;
-        const setOpen = open => {
-          menu.classList.toggle("is-open", open);
-          button.setAttribute("aria-expanded", open ? "true" : "false");
-        };
-        button.addEventListener("click", () => setOpen(!menu.classList.contains("is-open")));
-        menu.addEventListener("click", e => { if (e.target.closest("a")) setOpen(false); });
-        document.addEventListener("keydown", e => { if (e.key === "Escape") setOpen(false); });
-      });
-    })();
-    </script>

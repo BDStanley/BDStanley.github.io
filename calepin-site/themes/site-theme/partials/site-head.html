@@ -5,9 +5,11 @@
    old icons: raise it here and in calepin.toml whenever the icon changes. #}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=2">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap">
+{# Jost is served with the site (assets/fonts, SIL Open Font License; the
+   @font-face rules are in css/95_shell.css), not fetched from Google Fonts.
+   theme-color: the tab row's red, never changed by script (APPS.md). #}
+<meta name="theme-color" content="#8B0000">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 {% include "partials/site-head-meta.html" %}
 {% include "partials/theme-init-script.html" %}
 {% include "partials/theme-styles.html" %}

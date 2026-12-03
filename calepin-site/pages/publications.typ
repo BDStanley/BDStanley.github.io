@@ -1,12 +1,14 @@
 #set document(title: [Publications])
 #metadata((title: "Publications")) <website-metadata>
 
-// No on-page title heading (kept off, like the other pages); the nav label and
-// browser-tab title still come from the metadata / #set document above.
+// In the apps' layout (Ben's house style; themes/site-theme/css/95_shell.css):
+// a side column with the citation counts and the list of sections, and the
+// publications in one panel. The page's own ribbon (the .page-ribbon below,
+// moved into place by assets/site-shell.js) filters the list by type, orders it
+// newest first (the CV's order) or by citations, and links the three reach
+// pages and the CV.
 
-= Citations
-
-// One list. Academic: the counts in data/citations.json, which scripts/update-citations.py
+// Citations. Academic: Academic: the counts in data/citations.json, which scripts/update-citations.py
 // refreshes from Scopus, Google Scholar and OpenAlex on every build. Policy:
 // the totals in data/policy-reach.json (scripts/update-policy-reach.py), the
 // policy documents from Sage Policy Profiles and the research from policy
@@ -50,15 +52,6 @@
   num(n) + suffix
 }
 
-_Updated: #month(latest)_
-
-- #link("https://www.scopus.com/authid/detail.uri?authorId=23493968300")[Scopus]#when(scopus): #num(scopus.citations) (h-index = #scopus.h_index)
-- #link("https://scholar.google.com/citations?user=8AO7H9gAAAAJ&hl=en")[Google Scholar]#when(gs): #num(gs.citations) (h-index = #gs.h_index, i10-index = #gs.i10_index)
-- #link("https://openalex.org/authors/A5015716464")[OpenAlex]#when(oa): #num(oa.citations) (h-index = #oa.h_index, i10-index = #oa.i10_index\; #link("citation-reach.html")[reach by country and discipline])
-- #link("https://doi.org/" + se.doi)[Stanford–Elsevier top 2% list] (single-year citation impact, from Scopus): listed in #se.editions_listed.map(str).join(", ", last: " and ")\; in the #se.edition edition, #ordinal(se.subfield_rank) of #num(se.subfield_authors) authors in #se.subfield (#link("https://topcitedscientists.com/scientist/728337/")[profile])
-- Think tanks and other policy organisations#when(policy): #num(policy.documents) policy documents and #num(policy.works) research works, from #num(policy.organisations) organisations in #num(policy.countries) countries (#link("https://policyprofiles.sagepub.com/profile/21087/ben-stanley")[Sage Policy Profiles] and #link("https://openalex.org/authors/A5015716464")[OpenAlex]\; #link("policy-reach.html")[reach by organisation and country])
-- News media#when(media): #num(media.articles) articles quoting, interviewing or citing me, in #num(media.outlets) outlets in #num(media.countries) countries and #num(media.languages) languages (Google News and Google Alerts\; #link("media-reach.html")[reach by outlet and country])
-
 // ============================================================================
 // Single source of truth: the CV. These lists are read straight from
 // cv/cv.yml (the same file that builds cv/cv.pdf), so editing a publication in
@@ -95,36 +88,87 @@ _Updated: #month(latest)_
 // data/publication-citations.json (scripts/update-citations.py), keyed by the
 // entry's DOI, or by the whole entry for those without one.
 #let pub-cites = json("/data/publication-citations.json")
-#let with-count(s) = {
+#let count-of(s) = {
   let m = s.match(regex("doi:(10\.[^\s]+)"))
-  let rec = if m != none {
+  if m != none {
     pub-cites.by_doi.at(lower(m.captures.at(0).trim(".", at: end)), default: none)
   } else {
     pub-cites.by_entry.at(s, default: none)
   }
-  let note = if rec == none {
-    [ (no citation count available)]
-  } else if rec.citations == 0 {
-    [ (0 citations)]
-  } else {
-    let n = rec.citations
-    let label = if n == 1 [1 citation] else [#num(n) citations]
-    [ (#link("https://openalex.org/works?filter=cites:" + rec.openalex, label))]
-  }
-  if s.ends-with(".") [#render-entry(s.slice(0, -1))#note.] else [#render-entry(s)#note]
+}
+#let year-of(s) = {
+  let m = s.match(regex("\b(19|20)\d{2}\b"))
+  if m == none { "" } else { m.text }
 }
 
-#{
-  let pub-keys = ("monographs", "journal_articles", "book_chapters", "datasets")
-  for sec in cv.sections {
-    if pub-keys.contains(sec.key) {
-      // Tolerate an empty/removed section (`entries:` -> none) without erroring.
-      let entries = sec.at("entries", default: ())
-      if entries == none { entries = () }
-      if entries.len() > 0 {
-        heading(level: 1, sec.title)
-        list(..entries.map(with-count))
-      }
+#let pub-keys = ("monographs", "journal_articles", "book_chapters", "datasets")
+#let short = (monographs: "Books", journal_articles: "Articles", book_chapters: "Chapters", datasets: "Datasets")
+#let sections = cv.sections.filter(sec => pub-keys.contains(sec.key)).map(sec => {
+  let entries = sec.at("entries", default: ())
+  if entries == none { entries = () }
+  (key: sec.key, title: sec.title, entries: entries)
+}).filter(sec => sec.entries.len() > 0)
+#let total = sections.map(sec => sec.entries.len()).sum(default: 0)
+
+#let el(tag, cls, body) = html.elem(tag, attrs: (class: cls), body)
+#let icon(d) = html.elem("svg", attrs: (class: "ico-svg", viewBox: "0 0 24 24", "aria-hidden": "true"), html.elem("path", attrs: (d: d)))
+#let big(href, d, label, cls: "big") = html.elem("a", attrs: (class: cls, href: href))[#icon(d)#html.elem("span", attrs: (class: "lbl"))[#label]]
+#let seg-button(attrs, label) = html.elem("button", attrs: (type: "button", ..attrs), label)
+
+// The page's own ribbon groups and status note (moved into place by site-shell.js).
+#el("div", "page-ribbon")[
+  #el("div", "grp")[#el("div", "btns")[#html.elem("div", attrs: (class: "seg", role: "group", "aria-label": "Show"))[
+    #seg-button(("data-filter": "type", "data-value": "all", "aria-pressed": "true"))[All]
+    #for sec in sections { seg-button(("data-filter": "type", "data-value": sec.key, "aria-pressed": "false"), short.at(sec.key)) }
+  ]]#el("div", "cap")[Show]]
+  #el("div", "grp")[#el("div", "btns")[#html.elem("div", attrs: (class: "seg", role: "group", "aria-label": "Order"))[
+    #seg-button(("data-sort": "default", "aria-pressed": "true"))[Newest]
+    #seg-button(("data-sort": "cites", "aria-pressed": "false"))[Most cited]
+  ]]#el("div", "cap")[Order]]
+  #el("div", "grp")[#el("div", "btns")[
+    #big("citation-reach.html", "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z", "Citation reach")
+    #big("policy-reach.html", "M4 21V9l8-5 8 5v12M9 21v-6h6v6", "Policy reach")
+    #big("media-reach.html", "M3 5h18v14H3zM7 9h6M7 13h10M7 16h8", "Media reach")
+  ]#el("div", "cap")[Reach]]
+  #el("div", "grp")[#el("div", "btns")[
+    #big("../cv/cv.pdf", "M12 4v11M7 10l5 5 5-5M5 20h14", "CV (PDF)", cls: "big primary")
+  ]#el("div", "cap")[Download]]
+]
+#el("span", "page-status")[#total publications · citation counts from OpenAlex, #month(oa.as_of)]
+
+#el("div", "desk desk-pubs")[
+  #el("div", "side")[
+    #el("section", "panel")[
+      #el("div", "panel-title")[Citations #html.elem("small")[#month(latest)]]
+      #html.elem("a", attrs: (class: "kv", href: "https://scholar.google.com/citations?user=8AO7H9gAAAAJ&hl=en"))[#html.elem("span")[Google Scholar#when(gs) · h #gs.h_index]#html.elem("b")[#num(gs.citations)]]
+      #html.elem("a", attrs: (class: "kv", href: "citation-reach.html"))[#html.elem("span")[OpenAlex#when(oa) · h #oa.h_index]#html.elem("b")[#num(oa.citations)]]
+      #html.elem("a", attrs: (class: "kv", href: "https://www.scopus.com/authid/detail.uri?authorId=23493968300"))[#html.elem("span")[Scopus#when(scopus) · h #scopus.h_index]#html.elem("b")[#num(scopus.citations)]]
+      #html.elem("a", attrs: (class: "kv", href: "policy-reach.html"))[#html.elem("span")[Policy documents and works#when(policy)]#html.elem("b")[#num(policy.documents + policy.works)]]
+      #html.elem("a", attrs: (class: "kv", href: "media-reach.html"))[#html.elem("span")[News articles#when(media)]#html.elem("b")[#num(media.articles)]]
+      #el("div", "side-note")[#link("https://doi.org/" + se.doi)[Stanford–Elsevier top 2% list] (single-year citation impact, from Scopus): listed in #se.editions_listed.map(str).join(", ", last: " and ")\; in the #se.edition edition, #ordinal(se.subfield_rank) of #num(se.subfield_authors) authors in #se.subfield (#link("https://topcitedscientists.com/scientist/728337/")[profile]). Policy: #num(policy.documents) policy documents and #num(policy.works) research works from #num(policy.organisations) organisations in #num(policy.countries) countries (#link("https://policyprofiles.sagepub.com/profile/21087/ben-stanley")[Sage Policy Profiles] and OpenAlex). Media: #num(media.articles) articles in #num(media.outlets) outlets in #num(media.countries) countries and #num(media.languages) languages (Google News and Google Alerts).]
+    ]
+    #el("section", "panel toc")[
+      #el("div", "panel-title")[Sections]
+      #for sec in sections { html.elem("a", attrs: (href: "#" + sec.key))[#sec.title#html.elem("span")[#sec.entries.len()]] }
+    ]
+  ]
+  #el("section", "panel")[
+    #el("div", "panel-title")[Publications #html.elem("small")[#total items]]
+    #for sec in sections {
+      html.elem("div", attrs: (class: "pub-section", id: sec.key, "data-filter-section": ""))[
+        #html.elem("h3")[#sec.title]
+        #html.elem("ol", attrs: (class: "pubs", "data-sortable": ""))[
+          #for e in sec.entries {
+            let rec = count-of(e)
+            let n = if rec == none { 0 } else { rec.citations }
+            html.elem("li", attrs: ("data-type": sec.key, "data-cites": str(n)))[
+              #el("span", "y")[#year-of(e)]
+              #el("span", "t")[#render-entry(e)]
+              #el("span", "c")[#if rec == none [–] else if n == 0 [#html.elem("b")[0]citations] else [#link("https://openalex.org/works?filter=cites:" + rec.openalex)[#html.elem("b")[#num(n)]#if n == 1 [citation] else [citations]]]]
+            ]
+          }
+        ]
+      ]
     }
-  }
-}
+  ]
+]

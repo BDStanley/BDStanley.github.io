@@ -14,5 +14,5 @@
 extends = "academic"
 
 [shared]
-css = ["90_site.css"]
+css = ["90_site.css", "95_shell.css"]
 partials = ["site-head.html", "theme-init-script.html", "site-footer.html", "site-nav.html", "site-nav-prev-next.html"]

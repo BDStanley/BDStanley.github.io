@@ -1,21 +1,11 @@
-    <footer class="calepin-site-footer">
-        <div class="calepin-site-footer-inner">
-            {% for item in site.menus.footer %}
-            <span class="calepin-site-footer-item"><a href="{{ item.href }}">{{ item.label_html }}</a></span>
-            {% endfor %}
-        </div>
+    {# The apps' status bar in place of a footer: the licence and credit at the
+       left (site.menus.footer), a page's own note (a .page-status element, moved
+       here by assets/site-shell.js) after them, and benstanley.eu at the right. #}
+    <footer id="status" class="calepin-site-footer">
+        {% for item in site.menus.footer %}
+        <span class="st-item"><a href="{{ item.href }}">{{ item.label_html }}</a></span>
+        {% endfor %}
+        <span class="st-page"></span>
+        <span class="r">benstanley.eu</span>
     </footer>
-    <script>
-    // Pages with an app frame (Polish political analyses): the frame fills the window
-    // above the footer, whose height changes with the width, so it is measured here
-    // (90_site.css uses it).
-    (() => {
-        if (!document.querySelector(".embed-frame--app")) return;
-        const fit = () => {
-            const f = document.querySelector(".calepin-site-footer");
-            if (f) document.documentElement.style.setProperty("--app-foot", f.offsetHeight + "px");
-        };
-        fit();
-        addEventListener("resize", fit);
-    })();
-    </script>
+    <script src="/assets/site-shell.js"></script>
