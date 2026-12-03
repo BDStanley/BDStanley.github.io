@@ -122,37 +122,38 @@
 }
 
 
-// ---- House style (as on benstanley.eu and in the apps; set November 2026) ----
-// The name and section headings light and dark red, each section heading over
-// a grey hairline; ink text, a grey timeline rule, grey page numbers; links
-// dark red (color-hyperlink in cv.yml). Replaces academicv's semibold black
-// headings and full-width black rules without forking the package.
+// ---- House style (as on benstanley.eu and in the apps; set December 2026) ----
+// The CV's type follows the website's.
+// Website -> CV, at a 9pt body: row text 15px -> 9pt ink, weight 400; row titles
+// 500; sub-lines 14px soft grey -> 8.5pt; detail lines and year column 13px grey
+// -> 8pt; section labels 11px, weight 500, uppercase, tracked 0.15em, dark red
+// -> 6.8pt; the name light dark red like the home page's; bold in entries 600.
 #let house-red = rgb("#8B0000")
 #let house-ink = rgb("#141414")
+#let house-soft = rgb("#4B4B4B")
 #let house-grey = rgb("#767676")
 #let house-rule = rgb("#D5D5D5")
+#let house-line = rgb("#E4E4E4")
 
 #let house-showrules(doc) = {
-  set text(fill: house-ink)
-  set grid.vline(stroke: 0.6pt + house-rule)
-  // Section headings: light dark red over a grey hairline.
-  show heading.where(level: 2): it => block(width: 100%, breakable: false)[
-    #v(settings.spacing-section)
+  set text(fill: house-ink, weight: 400)
+  set strong(delta: 200)                         // 400 -> 600, as on the site
+  show heading.where(level: 2): it => block(width: 100%, breakable: false, above: 0pt, below: 0pt)[
+    #v(16pt)
     #set align(left)
-    #text(font: settings.font-heading, size: 1.45em, weight: "light", fill: house-red, it.body)
-    #v(-0.55em) #line(length: 100%, stroke: 0.6pt + house-rule)
+    #text(font: settings.font-heading, size: 6.8pt, weight: 500, tracking: 0.15em, fill: house-red, upper(it.body))
+    #v(-3pt)
+    #line(length: 100%, stroke: 0.5pt + house-rule)
+    #v(6pt)
   ]
-  // The name: large, light, dark red.
-  show heading.where(level: 1): it => block(width: 100%)[
-    #text(font: settings.font-heading, size: 2.6em, weight: "light", fill: house-red, it.body)
-    #v(2pt)
+  show heading.where(level: 1): it => block(width: 100%, below: 14pt)[
+    #text(font: settings.font-heading, size: 24pt, weight: 300, fill: house-red, it.body)
   ]
   doc
 }
 
-// Page numbers in grey (the margins and paper stay as set in cv.yml).
 #let house-page(doc) = {
-  set page(footer: context align(center, text(size: 8pt, fill: house-grey,
+  set page(footer: context align(center, text(size: 7.5pt, fill: house-grey,
     counter(page).display("1 / 1", both: true))))
   doc
 }
@@ -167,42 +168,78 @@
 
 #show: doc => cvinit(doc)
 
-// Process CV sections dynamically based on the YAML configuration
-#if "sections" in cv-data {
-  for section in cv-data.sections {
-    if section.at("show", default: true) == true {
-      if section.key == "personal" {
-        // Special case for personal/heading section
-        layout-header(cv-data, settings)
-      } else {
-        // Standard sections
-        let layout = section.layout
-        let key = section.key
-        let title = section.title
+// academicv's header, timeline and numbered-list layouts hard-code bold,
+// italics and an 8pt detail size, which show rules cannot reach, so the CV
+// draws those layouts itself below from the same cv.yml fields. The package
+// still supplies setrules() and get-section-data().
 
-        // Get the data for this section
-        let section-data = get-section-data(section, cv-data)
+// The header: name, then role and place in grey, then the contact links in
+// red at normal weight, separated by grey middle dots (as in the status bar).
+#let house-header(data) = align(center)[
+  = #data.personal.name
+  #let p = data.personal
+  #let place = p.location.pairs().filter(x => x.at(1) != none and str(x.at(1)) != "").map(x => str(x.at(1))).join(", ")
+  #text(size: 8.5pt, fill: house-soft)[#p.titles.join(" · ") · #place]
+  #v(-2pt)
+  #let links = (
+    link("mailto:" + p.contact.email),
+    link("tel:" + p.contact.phone),
+    link(p.contact.website)[#p.contact.website.split("//").at(1)],
+    ..p.at("profiles", default: ()).map(x => link(x.url)[#x.url.split("//").at(1)]),
+  )
+  #text(size: 8.5pt)[#links.join(text(fill: house-grey)[#h(0.6em)·#h(0.6em)])]
+]
 
-        // Create a temporary dictionary with just this section's data
-        let temp-data = (
-          personal: cv-data.personal, // Keep personal for reference
-          (key): section-data.entries, // Add this section's entries
-        )
-
-        // Add layout configuration if present
-        if "primary-element" in section-data {
-          temp-data.insert("primary-element", section-data.primary-element)
+// Dated entries: year column in grey (en dash in ranges), the first primary
+// element at 500, location and other primaries at 400, the secondary line in
+// soft grey (no italics), the tertiary line smaller in grey.
+#let date-text(e) = {
+  let s = e.at("start-date", default: none)
+  let en = e.at("end-date", default: none)
+  if en != none and s != none {
+    if lower(str(en)) == "present" [#s–present]
+    else if str(s) == str(en) [#s] else [#s–#en]
+  } else if en != none [#en] else if s != none [#s] else []
+}
+#let pick(e, fields) = fields.filter(f => f in e and e.at(f) != none).map(f => e.at(f))
+#let house-timeline(entries, primary, secondary, tertiary) = {
+  for (i, e) in entries.enumerate() {
+    let prim = pick(e, primary)
+    let sec = pick(e, secondary)
+    let ter = pick(e, tertiary)
+    grid(
+      columns: (6.5em, 1fr), column-gutter: 0.9em,
+      align(right, text(size: 8pt, fill: house-grey)[#date-text(e)]),
+      grid.vline(stroke: 0.5pt + house-rule),
+      pad(left: 0.9em)[
+        #if prim.len() > 0 {
+          text(weight: 500)[#prim.at(0)]
+          if "location" in e and e.location != none and primary.at(0) == "institution" [, #e.location]
+          if prim.len() > 1 [, #prim.slice(1).join(", ")]
         }
-        if "secondary-element" in section-data {
-          temp-data.insert("secondary-element", section-data.secondary-element)
-        }
-        if "tertiary-element" in section-data {
-          temp-data.insert("tertiary-element", section-data.tertiary-element)
-        }
+        #if sec.len() > 0 { linebreak(); text(size: 8.5pt, fill: house-soft)[#sec.join(", ")] }
+        #if ter.len() > 0 { linebreak(); text(size: 8pt, fill: house-grey)[#ter.map(t => str(t).trim()).join(", ")] }
+      ]
+    )
+    if i < entries.len() - 1 { v(-2pt) }
+  }
+}
+// Numbered lists: the numbers in grey, as the site's year column.
+#let house-list(entries) = for (i, c) in entries.enumerate() {
+  grid(columns: (2em, 1fr), column-gutter: 1em,
+    align(right, text(size: 8pt, fill: house-grey)[#(i + 1)]),
+    eval(c, mode: "markup"))
+  if i < entries.len() - 1 { v(3pt) }
+}
+#let house-prose(entries) = for t in entries { pad(left: 0em, eval(t, mode: "markup")) }
 
-        // Call cvsection with the appropriate data
-        cvsection(temp-data, layout: layout, section: key, settings: settings, title: title)
-      }
-    }
+#for section in cv-data.sections.filter(s => s.at("show", default: true)) {
+  if section.key == "personal" { house-header(cv-data) } else {
+    let entries = get-section-data(section, cv-data).entries
+    if entries == none or entries.len() == 0 { continue }
+    let body = if section.layout == "timeline" {
+      house-timeline(entries, section.at("primary-element", default: ()), section.at("secondary-element", default: ()), section.at("tertiary-element", default: ()))
+    } else if section.layout == "numbered-list" { house-list(entries) } else if section.layout == "prose" { house-prose(entries) }
+    block(heading(level: 2, section.title) + body)
   }
 }

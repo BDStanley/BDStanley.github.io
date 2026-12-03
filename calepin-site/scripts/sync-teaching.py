@@ -222,6 +222,10 @@ def emit_landing(entries) -> str:
     out.append('#set document(title: "Teaching")')
     out.append('#metadata((title: "Teaching")) <website-metadata>')
     out.append("")
+    # In the site's layout: one panel on the desk, titled like the others.
+    out.append('#html.elem("div", attrs: (class: "desk desk-narrow"))[')
+    out.append('#html.elem("section", attrs: (class: "panel"))[')
+    out.append('#html.elem("div", attrs: (class: "panel-title"))[Teaching #html.elem("small")[%d courses]]' % len(entries))
     out.append('#html.elem("div", attrs: (class: "course-list"))[')
     for e in entries:
         out.append('#html.elem("div", attrs: (class: "course-row"))[')
@@ -243,6 +247,8 @@ def emit_landing(entries) -> str:
         out.append("]")  # course-body
         out.append("]")  # course-row
     out.append("]")  # course-list
+    out.append("]")  # panel
+    out.append("]")  # desk
     return "\n".join(out).rstrip() + "\n"
 
 

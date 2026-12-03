@@ -719,14 +719,18 @@ body:has(.embed-frame--app) .calepin-site-footer {
   flex-wrap: wrap;
   gap: 0.4rem;
 }
+/* Semester badges: the site's chips (95_shell.css .chip). */
 .course-term {
   display: inline-block;
-  padding: 0.2rem 0.6rem;
-  border-radius: 0.35rem;
-  background: #8b0000;
-  color: #ffffff;
-  font-size: 0.78rem;
-  line-height: 1.4;
+  padding: 1px 9px;
+  border-radius: 10px;
+  background: rgba(165, 44, 96, 0.1);
+  color: #a52c60;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.6;
 }
 @media (max-width: 34rem) {
   .course-row { flex-direction: column; gap: 0.8rem; }
@@ -769,8 +773,8 @@ details.method > summary {
   display: inline-block;
   cursor: pointer;
   list-style: none;
-  font-size: 1.1rem;
-  font-weight: 300;
+  font-size: 0.92rem;
+  font-weight: 400;
   line-height: 1.3;
   color: #8b0000;
 }
@@ -869,26 +873,29 @@ nav.tracker-nav a.on {
    greys (never the series colour), a legend for each multi-colour chart and a
    table under each one. The headline figures are set like the analyses' big
    numbers: light dark red over a small uppercase label. The Quarto backup copies this block into its styles.css. */
+/* The headline figures: tiles, as the Citations panel on the home page
+   (95_shell.css .stats). */
 .reach-kpis {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
-  margin: 1.4rem 0 0.4rem;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+.reach-kpi {
+  background: #f6f6f6;
+  border-radius: 6px;
+  padding: 10px 12px;
 }
 .reach-kpi-value {
   display: block;
-  font-size: 2.4rem;
+  font-size: 24px;
   font-weight: 300;
   line-height: 1.1;
-  color: #8b0000;
+  color: #141414;
 }
 .reach-kpi-label {
   display: block;
-  margin-top: 0.3rem;
-  font-size: 0.65rem;
-  font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  font-size: 12px;
   color: #767676;
 }
 @media (max-width: 600px) {

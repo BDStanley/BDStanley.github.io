@@ -3,8 +3,8 @@
 // Home page, in the apps' layout (Ben's house style; see
 // themes/site-theme/css/95_shell.css): the bio in a large panel with the
 // portrait floated left, and a column of panels beside it: citation counts
-// (data/citations.json), the latest book, the three newest journal articles
-// (cv/cv.yml) and four of the Polish political analyses. Built HTML-only
+// (data/citations.json), the latest book and the three newest journal
+// articles (cv/cv.yml). Built HTML-only
 // (pdf = false), so html.elem is safe here. The bio is the first-person version
 // of /bio.md at the repository root; change them together.
 
@@ -35,9 +35,8 @@
 #html.elem("div", attrs: (class: "desk desk-home"))[
   #html.elem("section", attrs: (class: "panel bio-panel"))[
     #html.elem("img", attrs: (class: "portrait", src: "assets/profile.jpg", alt: "Ben Stanley"))
-    #el("div", "eyebrow")[SWPS University, Warsaw]
     #el("div", "who")[Ben Stanley]
-    #el("div", "role")[Associate Professor of Social Science · Faculty of Social Sciences]
+    #el("div", "role")[Associate Professor of Social Science · Faculty of Social Sciences · SWPS University, Warsaw]
 
     I am Associate Professor of Social Science in the Faculty of Social
     Sciences, SWPS University, Warsaw. A political scientist and sociologist, I
@@ -97,14 +96,6 @@
           html.elem("a", attrs: (class: "rowl", href: if href == none { "pages/publications.html" } else { href }))[#el("div", "eyebrow")[#p.journal · #p.year]#p.title]
         }
       }
-    ]
-    #el("section", "panel")[
-      #el("div", "panel-title")[Polish political analyses #html.elem("small")[#html.elem("a", attrs: (href: "pages/polish-political-analyses.html"))[All analyses]]]
-      #el("div", "thumbs")[
-        #for (slug, name) in (("polling-tracker", "Polling tracker"), ("election-results", "Election results"), ("sejm", "Sejm"), ("political-attitudes", "Social and political trends")) {
-          html.elem("a", attrs: (href: "pages/polish-political-analyses/" + slug + ".html"))[#html.elem("img", attrs: (src: "assets/analyses/" + slug + ".png", alt: "", width: "480", height: "300", loading: "lazy"))#name]
-        }
-      ]
     ]
   ]
 ]

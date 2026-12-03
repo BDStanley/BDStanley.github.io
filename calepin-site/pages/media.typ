@@ -64,7 +64,7 @@
 #el("div", "desk desk-pubs")[
   #el("div", "side")[
     #el("section", "panel")[
-      #el("div", "panel-title")[Media]
+      #el("div", "panel-title")[Summary]
       #for g in groups { html.elem("a", attrs: (class: "kv", href: "#" + g.key))[#html.elem("span")[#g.title]#html.elem("b")[#g.items.len()]] }
       #html.elem("a", attrs: (class: "kv", href: "media-reach.html"))[#html.elem("span")[News articles]#html.elem("b")[#news]]
     ]

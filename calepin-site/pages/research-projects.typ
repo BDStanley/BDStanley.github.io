@@ -60,7 +60,7 @@
 #el("div", "desk desk-pubs")[
   #el("div", "side")[
     #el("section", "panel")[
-      #el("div", "panel-title")[Projects]
+      #el("div", "panel-title")[Summary]
       #for g in groups { html.elem("a", attrs: (class: "kv", href: "#" + g.key))[#html.elem("span")[#g.short]#html.elem("b")[#g.entries.len()]] }
       #el("div", "kv")[#html.elem("span")[As principal investigator]#html.elem("b")[#n-role("pi")]]
       #el("div", "kv")[#html.elem("span")[As co-investigator]#html.elem("b")[#n-role("coi")]]

@@ -56,11 +56,29 @@
   name
 })
 
-#el("p", class: "reach-back")[#link("publications.html")[← Publications]]
+// The page's own ribbon (moved into place by assets/site-shell.js): back to
+// Publications, the three reach pages (this one marked), and the CV.
+#let reach-icon(d) = html.elem("svg", attrs: (class: "ico-svg", viewBox: "0 0 24 24", "aria-hidden": "true"), html.elem("path", attrs: (d: d)))
+#html.elem("div", attrs: (class: "page-ribbon"))[
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big", href: "publications.html"))[#reach-icon("M4 5h16M4 10h16M4 15h10M4 20h10")#html.elem("span", attrs: (class: "lbl"))[Publications]]
+  ]#html.elem("div", attrs: (class: "cap"))[Back]]
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big", href: "citation-reach.html", "aria-current": "page"))[#reach-icon("M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z")#html.elem("span", attrs: (class: "lbl"))[Citation reach]]
+    #html.elem("a", attrs: (class: "big", href: "policy-reach.html"))[#reach-icon("M4 21V9l8-5 8 5v12M9 21v-6h6v6")#html.elem("span", attrs: (class: "lbl"))[Policy reach]]
+    #html.elem("a", attrs: (class: "big", href: "media-reach.html"))[#reach-icon("M3 5h18v14H3zM7 9h6M7 13h10M7 16h8")#html.elem("span", attrs: (class: "lbl"))[Media reach]]
+  ]#html.elem("div", attrs: (class: "cap"))[Reach]]
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big primary", href: "../cv/cv.pdf"))[#reach-icon("M12 4v11M7 10l5 5 5-5M5 20h14")#html.elem("span", attrs: (class: "lbl"))[CV (PDF)]]
+  ]#html.elem("div", attrs: (class: "cap"))[Download]]
+]
 
-= Citation reach
+// Each section is a panel on the desk; the first carries the title and the
+// month of the figures, as the Citations panel on the Publications page.
 
-_Updated: #month(reach.as_of)_
+#el("div", class: "desk desk-narrow")[
+#el("section", class: "panel")[
+#el("div", class: "panel-title")[Citation reach #el("small")[#month(reach.as_of)]]
 
 Where, and in which disciplines, my work is cited. The figures come from
 #link("https://openalex.org/authors/A5015716464")[OpenAlex], an open index of
@@ -96,6 +114,8 @@ scholarly works, and cover the works it records as citing my publications.
   }
 })
 
+]
+#el("section", class: "panel")[
 = Countries
 
 Where the scholars citing my work are based, by the institutions they list on
@@ -131,6 +151,8 @@ The #reach.top_countries countries with the most citing scholars:
 #data-table([All #t.countries countries], ("Country", "Citing scholars", "Citing works"),
   reach.countries.map(c => (c.name, c.scholars, c.works)))
 
+]
+#el("section", class: "panel")[
 = Disciplines
 
 Citations by the discipline of the citing work: the field of its main topic in
@@ -140,6 +162,8 @@ OpenAlex's classification of research.
 #data-table([As a table], ("Discipline", "Citations", "Share"),
   reach.fields.map(f => (f.name, f.citations, str(f.share) + "%")))
 
+]
+#el("section", class: "panel")[
 = Subdisciplines
 
 The #reach.top_subfields subdisciplines (OpenAlex's subfields) with the most
@@ -150,6 +174,8 @@ subdisciplines are grouped as Other.
 #data-table([All #reach.subfields.len() subdisciplines], ("Subdiscipline", "Discipline", "Citations"),
   reach.subfields.map(s => (s.name, s.field, s.citations)))
 
+]
+#el("section", class: "panel")[
 = Citations by year
 
 Citations each year, by the year the citing work was published, divided by
@@ -184,3 +210,5 @@ subdiscipline. Hover over a bar to see its numbers.
     let s = y.segments.find(s => s.name == l.name)
     if s == none { 0 } else { s.citations }
   }))))
+]
+]

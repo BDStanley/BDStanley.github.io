@@ -1,0 +1,25 @@
+/* controls.css: the analysis pages' controls in the site's style (the ribbon's
+   segmented buttons in themes/site-theme/css/95_shell.css). Each app links it
+   after its own <style>, so these rules win over a page's own .seg and .btn2.
+   Set December 2026. */
+
+/* Segmented choices: bordered, the chosen one filled dark red. */
+/* Wrapping and sideways scrolling stay as each app sets them (the election
+   strip on Election results scrolls); the end buttons take the corners. */
+.seg{gap:0;padding:0;background:#fff;border:1px solid #D5D5D5;border-radius:8px;box-shadow:none}
+.seg button:first-child{border-top-left-radius:7px;border-bottom-left-radius:7px}
+.seg button:last-child{border-top-right-radius:7px;border-bottom-right-radius:7px}
+.seg button{border:0;border-radius:0;flex:none;height:30px;padding:0 12px;font-size:13px;font-weight:400;color:#141414;background:none;box-shadow:none}
+.seg button+button{border-left:1px solid #D5D5D5}
+.seg button[aria-pressed="true"],.seg button[aria-selected="true"]{background:#8B0000;color:#fff;font-weight:500;box-shadow:none}
+.seg.small button{height:26px;font-size:12.5px;padding:0 9px}
+@media (hover:hover){.seg button[aria-pressed="false"]:hover,.seg button[aria-selected="false"]:hover{background:#E9E9E9}}
+
+/* Single buttons (PNG, CSV, Copy link, Reset view): the same border and corners. */
+.btn2{height:30px;padding:0 12px;border:1px solid #D5D5D5;border-radius:8px;background:#fff;color:#141414;font-size:13px;font-weight:400}
+.btn2.sm{height:26px;padding:0 9px;font-size:12.5px}
+@media (hover:hover){.btn2:not(:disabled):hover{background:#E9E9E9;border-color:#D5D5D5;color:#141414}}
+
+/* A control's name: small grey text beside it, as "Sejm term" and "Colour by". */
+.strip>.label,.striprow>.label,.group>.label,.group summary .label{font-size:12.5px;font-weight:400;letter-spacing:0;text-transform:none;color:#4B4B4B}
+.controls>.group{flex-direction:row;flex-wrap:wrap;align-items:center;gap:7px}

@@ -69,11 +69,29 @@
   }]
 ]
 
-#el("p", class: "reach-back")[#link("publications.html")[← Publications]]
+// The page's own ribbon (moved into place by assets/site-shell.js): back to
+// Publications, the three reach pages (this one marked), and the CV.
+#let reach-icon(d) = html.elem("svg", attrs: (class: "ico-svg", viewBox: "0 0 24 24", "aria-hidden": "true"), html.elem("path", attrs: (d: d)))
+#html.elem("div", attrs: (class: "page-ribbon"))[
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big", href: "publications.html"))[#reach-icon("M4 5h16M4 10h16M4 15h10M4 20h10")#html.elem("span", attrs: (class: "lbl"))[Publications]]
+  ]#html.elem("div", attrs: (class: "cap"))[Back]]
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big", href: "citation-reach.html"))[#reach-icon("M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z")#html.elem("span", attrs: (class: "lbl"))[Citation reach]]
+    #html.elem("a", attrs: (class: "big", href: "policy-reach.html", "aria-current": "page"))[#reach-icon("M4 21V9l8-5 8 5v12M9 21v-6h6v6")#html.elem("span", attrs: (class: "lbl"))[Policy reach]]
+    #html.elem("a", attrs: (class: "big", href: "media-reach.html"))[#reach-icon("M3 5h18v14H3zM7 9h6M7 13h10M7 16h8")#html.elem("span", attrs: (class: "lbl"))[Media reach]]
+  ]#html.elem("div", attrs: (class: "cap"))[Reach]]
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big primary", href: "../cv/cv.pdf"))[#reach-icon("M12 4v11M7 10l5 5 5-5M5 20h14")#html.elem("span", attrs: (class: "lbl"))[CV (PDF)]]
+  ]#html.elem("div", attrs: (class: "cap"))[Download]]
+]
 
-= Policy reach
+// Each section is a panel on the desk; the first carries the title and the
+// month of the figures, as the Citations panel on the Publications page.
 
-_Updated: #month(latest)_
+#el("div", class: "desk desk-narrow")[
+#el("section", class: "panel")[
+#el("div", class: "panel-title")[Policy reach #el("small")[#month(latest)]]
 
 Where my work is taken up beyond academia: the policy documents that cite it,
 and the research by think tanks, foundations, government bodies and
@@ -115,6 +133,8 @@ scholarly works.
   }
 })
 
+]
+#el("section", class: "panel")[
 = Countries
 
 Where the organisations are based. Hover over a country to see its numbers. EU
@@ -149,6 +169,8 @@ chart below the map, but not on it.
 #data-table([As a table], ("Country", "Documents and works", "Organisations"),
   pr.countries.map(c => (c.name, c.records, c.organisations)))
 
+]
+#el("section", class: "panel")[
 = Organisations
 
 The #num(t.organisations) organisations, by type:
@@ -163,6 +185,8 @@ type:
 #data-table([All #num(t.organisations) organisations], ("Organisation", "Type", "Country", "Policy documents", "Research works"),
   pr.organisations.map(o => (o.name, o.type_label, o.country, o.documents, o.works)))
 
+]
+#el("section", class: "panel")[
 = By year
 
 Documents and works each year, by the year they were published, divided by the
@@ -198,6 +222,8 @@ type of organisation. Hover over a bar to see its numbers.
     if s == none { 0 } else { s.count }
   }))))
 
+]
+#el("section", class: "panel")[
 = Key ideas
 
 #for g in pr.ideas {
@@ -211,6 +237,8 @@ type of organisation. Hover over a bar to see its numbers.
   ]
 }
 
+]
+#el("section", class: "panel")[
 = Other publications
 
 My other publications cited in policy documents or in research from policy
@@ -219,3 +247,5 @@ organisations, the most cited first.
 #for g in pr.other_publications {
   items([_#g.title;_ (#g.year): #g.summary], g.items)
 }
+]
+]

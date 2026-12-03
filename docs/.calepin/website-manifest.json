@@ -61,6 +61,7 @@
     "assets/constitutional-tribunal/rulings-2026.json",
     "assets/constitutional-tribunal/rulings-pending.json",
     "assets/constitutional-tribunal/rulings.json",
+    "assets/controls.css",
     "assets/election-results/app.js",
     "assets/election-results/covariates-agriculture.json",
     "assets/election-results/covariates-business.json",

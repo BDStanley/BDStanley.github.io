@@ -67,11 +67,29 @@
   }]
 ]
 
-#el("p", class: "reach-back")[#link("publications.html")[← Publications]]
+// The page's own ribbon (moved into place by assets/site-shell.js): back to
+// Publications, the three reach pages (this one marked), and the CV.
+#let reach-icon(d) = html.elem("svg", attrs: (class: "ico-svg", viewBox: "0 0 24 24", "aria-hidden": "true"), html.elem("path", attrs: (d: d)))
+#html.elem("div", attrs: (class: "page-ribbon"))[
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big", href: "publications.html"))[#reach-icon("M4 5h16M4 10h16M4 15h10M4 20h10")#html.elem("span", attrs: (class: "lbl"))[Publications]]
+  ]#html.elem("div", attrs: (class: "cap"))[Back]]
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big", href: "citation-reach.html"))[#reach-icon("M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z")#html.elem("span", attrs: (class: "lbl"))[Citation reach]]
+    #html.elem("a", attrs: (class: "big", href: "policy-reach.html"))[#reach-icon("M4 21V9l8-5 8 5v12M9 21v-6h6v6")#html.elem("span", attrs: (class: "lbl"))[Policy reach]]
+    #html.elem("a", attrs: (class: "big", href: "media-reach.html", "aria-current": "page"))[#reach-icon("M3 5h18v14H3zM7 9h6M7 13h10M7 16h8")#html.elem("span", attrs: (class: "lbl"))[Media reach]]
+  ]#html.elem("div", attrs: (class: "cap"))[Reach]]
+  #html.elem("div", attrs: (class: "grp"))[#html.elem("div", attrs: (class: "btns"))[
+    #html.elem("a", attrs: (class: "big primary", href: "../cv/cv.pdf"))[#reach-icon("M12 4v11M7 10l5 5 5-5M5 20h14")#html.elem("span", attrs: (class: "lbl"))[CV (PDF)]]
+  ]#html.elem("div", attrs: (class: "cap"))[Download]]
+]
 
-= Media reach
+// Each section is a panel on the desk; the first carries the title and the
+// month of the figures, as the Citations panel on the Publications page.
 
-_Updated: #month(md.as_of)_
+#el("div", class: "desk desk-narrow")[
+#el("section", class: "panel")[
+#el("div", class: "panel-title")[Media reach #el("small")[#month(md.as_of)]]
 
 Where my work and expertise appear in the news: articles that quote or
 interview me, that take up my ideas, or that report on my research. They were
@@ -108,6 +126,8 @@ are kept up to date with Google Alerts.
   }
 })
 
+]
+#el("section", class: "panel")[
 = Countries
 
 Where the outlets are based. Hover over a country to see its numbers.
@@ -142,6 +162,8 @@ in the chart below the map, but not on it.
 #data-table([As a table], ("Country", "Articles", "Outlets"),
   md.countries.map(c => (c.name, c.articles, c.outlets)))
 
+]
+#el("section", class: "panel")[
 = Outlets
 
 The #md.top_outlets outlets with the most articles:
@@ -150,10 +172,14 @@ The #md.top_outlets outlets with the most articles:
 #data-table([All #num(t.outlets) outlets], ("Outlet", "Country", "Articles"),
   md.outlets.map(o => (o.name, o.country, o.articles)))
 
+]
+#el("section", class: "panel")[
 = Languages
 
 #bars(md.languages, "name", "articles")
 
+]
+#el("section", class: "panel")[
 = By year
 
 Articles each year, divided into interviews and commentary, ideas, and research
@@ -189,6 +215,8 @@ in the news. Hover over a bar to see its numbers.
     if s == none { 0 } else { s.count }
   }))))
 
+]
+#el("section", class: "panel")[
 = Key ideas
 
 #for g in md.ideas {
@@ -200,6 +228,8 @@ in the news. Hover over a bar to see its numbers.
   ]
 }
 
+]
+#el("section", class: "panel")[
 = Interviews and commentary
 
 Articles that quote or interview me, by year.
@@ -208,9 +238,13 @@ Articles that quote or interview me, by year.
   items([#g.summary], g.items)
 }
 
+]
+#el("section", class: "panel")[
 = Research in the news
 
 Articles about my research: _Good Change_ and other work with Stanley Bill, and
 Pooling the Poles.
 
 #if md.research.items.len() == 0 [No articles found yet.] else [#items([#md.research.summary], md.research.items)]
+]
+]

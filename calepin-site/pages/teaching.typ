@@ -4,6 +4,9 @@
 #set document(title: "Teaching")
 #metadata((title: "Teaching")) <website-metadata>
 
+#html.elem("div", attrs: (class: "desk desk-narrow"))[
+#html.elem("section", attrs: (class: "panel"))[
+#html.elem("div", attrs: (class: "panel-title"))[Teaching #html.elem("small")[9 courses]]
 #html.elem("div", attrs: (class: "course-list"))[
 #html.elem("div", attrs: (class: "course-row"))[
 #html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/unia-europejska.svg", alt: ""))
@@ -97,6 +100,8 @@
 #html.elem("div", attrs: (class: "course-desc"))[#"Czym jest dziennikarstwo danych: źródła i analiza danych, narzędzia, wizualizacja oraz krytyczna ocena praktyki dziennikarskiej."]
 #html.elem("div", attrs: (class: "course-terms"))[
 #html.elem("span", attrs: (class: "course-term"))[#"Zima 2025"]
+]
+]
 ]
 ]
 ]
