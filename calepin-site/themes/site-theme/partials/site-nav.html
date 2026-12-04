@@ -26,14 +26,14 @@
         <div id="ribbon">
             <div class="grp grp-default"><div class="btns">
                 {% for item in site.menus.social %}
-                {% if 'tel:' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href or 'linkedin' in item.href %}
-                <a class="big" href="{{ item.href }}"><span class="ico">{{ item.label_html }}</span><span class="lbl">{% if 'tel:' in item.href %}WhatsApp{% elif 'mailto:' in item.href %}Email{% elif 'bsky.app' in item.href %}Bluesky{% else %}LinkedIn{% endif %}</span></a>
+                {% if 'tel:' in item.href or 'signal.me' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href or 'linkedin' in item.href %}
+                <a class="big" href="{{ item.href }}"><span class="ico">{{ item.label_html }}</span><span class="lbl">{% if 'tel:' in item.href %}WhatsApp{% elif 'signal.me' in item.href %}Signal{% elif 'mailto:' in item.href %}Email{% elif 'bsky.app' in item.href %}Bluesky{% else %}LinkedIn{% endif %}</span></a>
                 {% endif %}
                 {% endfor %}
             </div><div class="cap">Contact</div></div>
             <div class="grp grp-default"><div class="btns">
                 {% for item in site.menus.social %}
-                {% if not ('tel:' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href or 'linkedin' in item.href or item.label == 'CV') %}
+                {% if not ('tel:' in item.href or 'signal.me' in item.href or 'mailto:' in item.href or 'bsky.app' in item.href or 'linkedin' in item.href or item.label == 'CV') %}
                 <a class="big" href="{{ item.href }}"><span class="ico">{% if 'openalex' in item.href %}<img src="/assets/icons/openalex.svg" alt="">{% else %}{{ item.label_html }}{% endif %}</span><span class="lbl">{% if 'orcid' in item.href %}ORCID{% elif 'scholar.google' in item.href %}Scholar{% elif 'openalex' in item.href %}OpenAlex{% elif 'scopus' in item.href %}Scopus{% elif 'github' in item.href %}GitHub{% elif 'dataverse' in item.href %}Dataverse{% else %}{{ item.label }}{% endif %}</span></a>
                 {% endif %}
                 {% endfor %}

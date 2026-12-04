@@ -87,6 +87,11 @@ label  = "{icon:fa6-brands:whatsapp}"
 weight = 30
 
 [[menus.social]]
+target = "https://signal.me/#p/+48798814801"
+label  = "{icon:fa6-brands:signal-messenger}"
+weight = 35
+
+[[menus.social]]
 target = "mailto:bstanley@swps.edu.pl"
 label  = "{icon:lucide:mail}"
 weight = 40
