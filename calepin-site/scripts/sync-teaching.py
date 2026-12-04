@@ -4,7 +4,7 @@
 READ-ONLY with respect to the Teaching repo (BDStanley/Classes). It parses the
 Quarto sources there and writes Typst pages into THIS site:
 
-    pages/teaching.typ              the landing page (Heiss-style flat course list)
+    pages/teaching.typ              the landing page (one panel of courses per term)
     pages/teaching/<slug>.typ       one page per course (a stub; see lib/teaching.typ)
     data/teaching.json              the Teaching repo's landing.json, copied
 
@@ -29,7 +29,6 @@ from __future__ import annotations
 
 import json
 import os
-import re
 import shutil
 import sys
 from pathlib import Path
@@ -55,74 +54,6 @@ GENERATED_NOTE = (
 )
 
 # ---------------------------------------------------------------------------
-# Short course descriptions for the landing cards, in the LANGUAGE OF THE COURSE.
-# These don't exist in the Teaching repo, so they're authored here. Drafted from
-# each course's lecture topics — EDIT FREELY (this is the place to refine them).
-# A slug with no entry simply renders without a description.
-# ---------------------------------------------------------------------------
-COURSE_DESCRIPTIONS = {
-    "social-research-methodology":
-        "An introduction to social research methodology: the nature and purpose of social "
-        "research, qualitative and quantitative approaches, and the stages of the research "
-        "process from design to interpretation.",
-    "english-professional-purposes":
-        "English for the professional workplace: reading comprehension, grammar and business "
-        "vocabulary, writing proposals, and delivering presentations.",
-    "unia-europejska":
-        "Funkcjonowanie instytucji Unii Europejskiej, proces integracji i rozszerzenia "
-        "oraz rola państw członkowskich w systemie politycznym UE.",
-    "jezyk-angielski":
-        "Język angielski w kontekście zawodowym i biznesowym: komunikacja pisemna i ustna, "
-        "kultura organizacyjna, przywództwo oraz słownictwo biznesowe.",
-    "podstawy-dziennikarstwa":
-        "Wprowadzenie do dziennikarstwa danych: pozyskiwanie i analiza danych, wizualizacja "
-        "oraz budowanie narracji opartej na danych.",
-    "social-psychology-democracies":
-        "The social psychology of post-communist transition: communist legacies, attitudes "
-        "and values, intergroup relations, and the foundations of democracy and democratic "
-        "backsliding.",
-    "wprowadzenie-metodologia":
-        "Projektowanie badań społecznych: podejścia ilościowe, jakościowe i mieszane, dobór "
-        "próby, etyka oraz analiza i prezentacja wyników.",
-    "dziennikarstwo-danych":
-        "Czym jest dziennikarstwo danych: źródła i analiza danych, narzędzia, wizualizacja "
-        "oraz krytyczna ocena praktyki dziennikarskiej.",
-    "wyzwania-uprzedzenia":
-        "Stereotypy, uprzedzenia i dyskryminacja: mechanizmy powstawania uprzedzeń, "
-        "tożsamość społeczna oraz społeczne konsekwencje uprzedzeń.",
-    "systemy-polityczne":
-        "Pojęcia i typy systemów politycznych, systemy demokratyczne i niedemokratyczne, "
-        "konstytucja i praworządność w Polsce oraz współczesne kryzysy demokracji.",
-}
-
-# Course codes for courses whose slide decks carry no code in their footer. Taken
-# from the SWPS course catalogue (USOS). Fallback only — a code found in the
-# slides always wins. Edit/extend as the catalogue changes.
-COURSE_CODES = {
-    "dziennikarstwo-danych": "DZ.N22.T10",
-    "systemy-polityczne": "DZ.S13.T18",
-    "wprowadzenie-metodologia": "ZA.S11.T40",
-    "wyzwania-uprzedzenia": "ZP.S12.T13",
-}
-
-# Season → (within-calendar-year rank, English label, Polish label). The badge
-# for each term is shown in the LANGUAGE OF THE COURSE (English vs Polish). Badges
-# are sorted by (calendar year, rank); within a calendar year the spring/summer
-# semester (starts ~Feb) precedes the autumn/winter semester (starts ~Oct), so
-# e.g. Zima 2025 → Lato 2026 → Zima 2026 reads in true chronological order.
-SEASONS = {
-    "spring": (0, "Spring", "Wiosna"),
-    "summer": (0, "Summer", "Lato"),
-    "letni":  (0, "Summer", "Lato"),
-    "fall":   (1, "Fall", "Jesień"),
-    "autumn": (1, "Autumn", "Jesień"),
-    "winter": (1, "Winter", "Zima"),
-    "zimowy": (1, "Winter", "Zima"),
-}
-
-
-
-# ---------------------------------------------------------------------------
 # Text helpers
 # ---------------------------------------------------------------------------
 def smart(s: str) -> str:
@@ -133,70 +64,6 @@ def smart(s: str) -> str:
 def tystr(s: str) -> str:
     """Escape a (display) string for use inside a Typst string literal."""
     return smart(s).replace("\\", "\\\\").replace('"', '\\"')
-
-
-# ---------------------------------------------------------------------------
-# Course metadata: academic year (from term), code/university/lang (from slides),
-# and the hexsticker image source.
-# ---------------------------------------------------------------------------
-def parse_term(term_name: str):
-    """'2026 summer term' -> {year, rank, en, pl}, or None if unparseable."""
-    ym = re.search(r"(\d{4})", term_name)
-    low = term_name.lower()
-    season = next((s for s in SEASONS if s in low), None)
-    if not ym or season is None:
-        return None
-    rank, en, pl = SEASONS[season]
-    return {"year": int(ym.group(1)), "rank": rank, "en": en, "pl": pl}
-
-
-def badge_label(term: dict, lang: str) -> str:
-    """Term badge in the course's language, e.g. 'Winter 2025' / 'Semestr zimowy 2026'."""
-    if lang == "pl":
-        word = term["pl"]
-        return "%s %d" % (word[0].upper() + word[1:], term["year"])
-    return "%s %d" % (term["en"], term["year"])
-
-
-def slide_meta(slug: str) -> dict:
-    """Pull code/university/lang from the course's first slide deck (.qmd)."""
-    cands = sorted(TEACHING_SRC.glob("*/Slides/%s-1-slides.qmd" % slug))
-    if not cands:
-        cands = sorted(TEACHING_SRC.glob("*/Slides/%s-*-slides.qmd" % slug))
-    out = {"code": None, "university": None, "lang": None}
-    if not cands:
-        return out
-    text = cands[0].read_text(encoding="utf-8")
-    lines = text.splitlines()
-    fm = text
-    if lines and lines[0].strip() == "---":
-        for i in range(1, len(lines)):
-            if lines[i].strip() == "---":
-                fm = "\n".join(lines[1:i])
-                break
-    m = re.search(r'^\s*footer:\s*"(.*)"\s*$', fm, re.M)
-    if m:
-        cm = re.search(r"\(([^)]+)\)\s*$", m.group(1).strip())
-        if cm:
-            out["code"] = cm.group(1).strip()
-    m = re.search(r"^\s*lang:\s*([A-Za-z-]+)\s*$", fm, re.M)
-    if m:
-        out["lang"] = m.group(1).strip()
-    m = re.search(r'^\s*affiliation:\s*"(.*)"\s*$', fm, re.M)
-    if m:
-        aff = m.group(1).strip()
-        out["university"] = aff.split(",")[-1].strip() if "," in aff else aff
-    return out
-
-
-def hex_src(slug: str) -> str:
-    """Per-course hexsticker if one was dropped in assets/teaching/, else the
-    shared placeholder. Paths are relative to the landing page (/pages/)."""
-    assets = SITE_DIR / "assets" / "teaching"
-    for ext in ("svg", "png", "jpg", "jpeg", "webp"):
-        if (assets / ("%s.%s" % (slug, ext))).is_file():
-            return "../assets/teaching/%s.%s" % (slug, ext)
-    return "../assets/teaching/_placeholder.svg"
 
 
 # ---------------------------------------------------------------------------
@@ -215,39 +82,31 @@ def emit_course_page(slug: str, title: str) -> str:
     ])
 
 
-def emit_landing(entries) -> str:
-    """Heiss-style landing: a single list of course rows (hexsticker · name ·
-    description · one badge per semester taught)."""
+def emit_landing(model) -> str:
+    """The landing, laid out as the Netlify teaching site's: one panel per term,
+    newest first, each course a row with its title and language (EN/PL)."""
+    courses = model["courses"]
+    n = len({s for t in model["terms"] for s in t["courses"]})
     out = [GENERATED_NOTE]
     out.append('#set document(title: "Teaching")')
     out.append('#metadata((title: "Teaching")) <website-metadata>')
     out.append("")
-    # In the site's layout: one panel on the desk, titled like the others.
-    out.append('#html.elem("div", attrs: (class: "desk desk-narrow"))[')
-    out.append('#html.elem("section", attrs: (class: "panel"))[')
-    out.append('#html.elem("div", attrs: (class: "panel-title"))[Teaching #html.elem("small")[%d courses]]' % len(entries))
-    out.append('#html.elem("div", attrs: (class: "course-list"))[')
-    for e in entries:
-        out.append('#html.elem("div", attrs: (class: "course-row"))[')
-        out.append(
-            '#html.elem("img", attrs: (class: "course-hex", src: "%s", alt: ""))' % e["hex"]
-        )
-        out.append('#html.elem("div", attrs: (class: "course-body"))[')
-        out.append(
-            '#html.elem("a", attrs: (class: "course-name", href: "teaching/%s.html"))[#"%s"]'
-            % (e["slug"], tystr(e["title"]))
-        )
-        if e["description"]:
-            out.append('#html.elem("div", attrs: (class: "course-desc"))[#"%s"]' % tystr(e["description"]))
-        if e["badges"]:
-            out.append('#html.elem("div", attrs: (class: "course-terms"))[')
-            for b in e["badges"]:
-                out.append('#html.elem("span", attrs: (class: "course-term"))[#"%s"]' % tystr(b))
-            out.append("]")
-        out.append("]")  # course-body
-        out.append("]")  # course-row
-    out.append("]")  # course-list
-    out.append("]")  # panel
+    out.append('#html.elem("span", attrs: (class: "page-status"))[%d courses]' % n)
+    out.append('#html.elem("div", attrs: (class: "desk teach"))[')
+    out.append('#html.elem("div", attrs: (class: "cols home"))[')
+    for t in model["terms"]:
+        out.append('#html.elem("section", attrs: (class: "panel"))[')
+        out.append('#html.elem("h2")[#"%s"]' % tystr(t["term"].capitalize()))
+        for slug in t["courses"]:
+            c = courses[slug]
+            out.append(
+                '#html.elem("a", attrs: (class: "row", href: "teaching/%s.html"))'
+                '[#html.elem("span", attrs: (class: "t"))[#"%s"]'
+                '#html.elem("span", attrs: (class: "tag"))[%s]]'
+                % (slug, tystr(c["title"]), (c.get("lang") or "en")[:2].upper())
+            )
+        out.append("]")  # panel
+    out.append("]")  # cols
     out.append("]")  # desk
     return "\n".join(out).rstrip() + "\n"
 
@@ -265,81 +124,16 @@ def main() -> int:
         return 0
     model = json.loads(source.read_text(encoding="utf-8"))
     DATA_FILE.write_text(json.dumps(model, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    courses = model["courses"]
-    terms = [{"name": t["term"], "courses": [{"title": courses[s]["title"], "slug": s} for s in t["courses"]]}
-             for t in model["terms"]]
-
     # Clean previously generated output so removed courses disappear.
     if COURSE_DIR.exists():
         shutil.rmtree(COURSE_DIR)
     COURSE_DIR.mkdir(parents=True, exist_ok=True)
+    for slug, c in model["courses"].items():
+        (COURSE_DIR / (slug + ".typ")).write_text(emit_course_page(slug, c["title"]), encoding="utf-8")
 
-    # Generate per-course pages and collect a single flat list of courses (no
-    # year grouping). A course is deduplicated by slug across all terms; each term
-    # it appears in adds a badge — so re-listing a course under a new semester in
-    # index.qmd just appends another badge next to the existing ones.
-    n_courses = 0
-    by_slug: dict = {}
-    order: list = []   # slug order = first appearance in index.qmd (page order)
-    for term in terms:
-        tinfo = parse_term(term["name"])
-        for c in term["courses"]:
-            slug = c["slug"]
-            if slug not in by_slug:
-                title = c["title"]
-                (COURSE_DIR / (slug + ".typ")).write_text(
-                    emit_course_page(slug, title), encoding="utf-8"
-                )
-                n_courses += 1
-                sm = slide_meta(slug)
-                code = sm["code"] or COURSE_CODES.get(slug)   # slides win; else fallback
-                univ = sm["university"]
-                meta = ("%s | %s" % (code, univ)) if code and univ else (code or univ or "")
-                hexsrc = hex_src(slug)
-                # Flag what a new course is still missing (see the add-teaching-course skill).
-                missing = []
-                if slug not in COURSE_DESCRIPTIONS:
-                    missing.append("description")
-                if hexsrc.endswith("_placeholder.svg"):
-                    missing.append("icon")
-                by_slug[slug] = {
-                    "slug": slug,
-                    "title": c["title"],      # the course title from landing.json
-                    "meta": meta,
-                    "description": COURSE_DESCRIPTIONS.get(slug, ""),
-                    "hex": hexsrc,
-                    "lang": sm["lang"],
-                    "_badges": [],            # (year, rank, label) tuples
-                    "_missing": missing,
-                }
-                order.append(slug)
-
-            if tinfo is not None:
-                e = by_slug[slug]
-                e["_badges"].append((tinfo["year"], tinfo["rank"], badge_label(tinfo, e["lang"])))
-
-    # Finalise each course's badges: chronological (oldest first), de-duplicated.
-    entries = []
-    for slug in order:
-        e = by_slug[slug]
-        seen, labels = set(), []
-        for _, _, lbl in sorted(e["_badges"]):
-            if lbl not in seen:
-                seen.add(lbl)
-                labels.append(lbl)
-        e["badges"] = labels
-        entries.append(e)
-
-    LANDING_FILE.write_text(emit_landing(entries), encoding="utf-8")
-    print("  [teaching] generated landing (%d courses) + %d course pages (links -> %s)."
-          % (len(entries), n_courses, NETLIFY_BASE))
-
-    # Flag courses that still need a human-supplied description / code / icon.
-    flagged = [(e["slug"], e["_missing"]) for e in entries if e["_missing"]]
-    if flagged:
-        print("  [teaching] needs attention (run the add-teaching-course skill):")
-        for slug, m in flagged:
-            print("    - %s: missing %s" % (slug, ", ".join(m)))
+    LANDING_FILE.write_text(emit_landing(model), encoding="utf-8")
+    print("  [teaching] generated landing (%d terms) + %d course pages (links -> %s)."
+          % (len(model["terms"]), len(model["courses"]), NETLIFY_BASE))
     return 0
 
 

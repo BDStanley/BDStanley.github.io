@@ -4,105 +4,34 @@
 #set document(title: "Teaching")
 #metadata((title: "Teaching")) <website-metadata>
 
-#html.elem("div", attrs: (class: "desk desk-narrow"))[
+#html.elem("span", attrs: (class: "page-status"))[9 courses]
+#html.elem("div", attrs: (class: "desk teach"))[
+#html.elem("div", attrs: (class: "cols home"))[
 #html.elem("section", attrs: (class: "panel"))[
-#html.elem("div", attrs: (class: "panel-title"))[Teaching #html.elem("small")[9 courses]]
-#html.elem("div", attrs: (class: "course-list"))[
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/unia-europejska.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/unia-europejska.html"))[#"Unia Europejska i jej instytucje"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Funkcjonowanie instytucji Unii Europejskiej, proces integracji i rozszerzenia oraz rola państw członkowskich w systemie politycznym UE."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Lato 2026"]
-#html.elem("span", attrs: (class: "course-term"))[#"Lato 2027"]
+#html.elem("h2")[#"2027 summer term"]
+#html.elem("a", attrs: (class: "row", href: "teaching/unia-europejska.html"))[#html.elem("span", attrs: (class: "t"))[#"Unia Europejska i jej instytucje"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/jezyk-angielski.html"))[#html.elem("span", attrs: (class: "t"))[#"Język angielski w zastosowaniu zawodowym"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/podstawy-dziennikarstwa.html"))[#html.elem("span", attrs: (class: "t"))[#"Podstawy dziennikarstwa danych"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/english-professional-purposes.html"))[#html.elem("span", attrs: (class: "t"))[#"English for Professional Purposes"]#html.elem("span", attrs: (class: "tag"))[EN]]
 ]
+#html.elem("section", attrs: (class: "panel"))[
+#html.elem("h2")[#"2026 winter term"]
+#html.elem("a", attrs: (class: "row", href: "teaching/social-research-methodology.html"))[#html.elem("span", attrs: (class: "t"))[#"Introduction to Social Research Methodology"]#html.elem("span", attrs: (class: "tag"))[EN]]
+#html.elem("a", attrs: (class: "row", href: "teaching/systemy-polityczne.html"))[#html.elem("span", attrs: (class: "t"))[#"Systemy polityczne"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/wyzwania-uprzedzenia.html"))[#html.elem("span", attrs: (class: "t"))[#"Wyzwania życia publicznego - uprzedzenia"]#html.elem("span", attrs: (class: "tag"))[PL]]
 ]
+#html.elem("section", attrs: (class: "panel"))[
+#html.elem("h2")[#"2026 summer term"]
+#html.elem("a", attrs: (class: "row", href: "teaching/unia-europejska.html"))[#html.elem("span", attrs: (class: "t"))[#"Unia Europejska i jej instytucje"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/jezyk-angielski.html"))[#html.elem("span", attrs: (class: "t"))[#"Język angielski w zastosowaniu zawodowym"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/podstawy-dziennikarstwa.html"))[#html.elem("span", attrs: (class: "t"))[#"Podstawy dziennikarstwa danych"]#html.elem("span", attrs: (class: "tag"))[PL]]
 ]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/jezyk-angielski.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/jezyk-angielski.html"))[#"Język angielski w zastosowaniu zawodowym"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Język angielski w kontekście zawodowym i biznesowym: komunikacja pisemna i ustna, kultura organizacyjna, przywództwo oraz słownictwo biznesowe."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Lato 2026"]
-#html.elem("span", attrs: (class: "course-term"))[#"Lato 2027"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/podstawy-dziennikarstwa.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/podstawy-dziennikarstwa.html"))[#"Podstawy dziennikarstwa danych"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Wprowadzenie do dziennikarstwa danych: pozyskiwanie i analiza danych, wizualizacja oraz budowanie narracji opartej na danych."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Lato 2026"]
-#html.elem("span", attrs: (class: "course-term"))[#"Lato 2027"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/english-professional-purposes.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/english-professional-purposes.html"))[#"English for Professional Purposes"]
-#html.elem("div", attrs: (class: "course-desc"))[#"English for the professional workplace: reading comprehension, grammar and business vocabulary, writing proposals, and delivering presentations."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Summer 2027"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/social-research-methodology.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/social-research-methodology.html"))[#"Introduction to Social Research Methodology"]
-#html.elem("div", attrs: (class: "course-desc"))[#"An introduction to social research methodology: the nature and purpose of social research, qualitative and quantitative approaches, and the stages of the research process from design to interpretation."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Winter 2026"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/systemy-polityczne.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/systemy-polityczne.html"))[#"Systemy polityczne"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Pojęcia i typy systemów politycznych, systemy demokratyczne i niedemokratyczne, konstytucja i praworządność w Polsce oraz współczesne kryzysy demokracji."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Zima 2025"]
-#html.elem("span", attrs: (class: "course-term"))[#"Zima 2026"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/wyzwania-uprzedzenia.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/wyzwania-uprzedzenia.html"))[#"Wyzwania życia publicznego - uprzedzenia"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Stereotypy, uprzedzenia i dyskryminacja: mechanizmy powstawania uprzedzeń, tożsamość społeczna oraz społeczne konsekwencje uprzedzeń."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Zima 2025"]
-#html.elem("span", attrs: (class: "course-term"))[#"Zima 2026"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/wprowadzenie-metodologia.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/wprowadzenie-metodologia.html"))[#"Wprowadzenie do metodologii badań społecznych"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Projektowanie badań społecznych: podejścia ilościowe, jakościowe i mieszane, dobór próby, etyka oraz analiza i prezentacja wyników."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Zima 2025"]
-]
-]
-]
-#html.elem("div", attrs: (class: "course-row"))[
-#html.elem("img", attrs: (class: "course-hex", src: "../assets/teaching/dziennikarstwo-danych.svg", alt: ""))
-#html.elem("div", attrs: (class: "course-body"))[
-#html.elem("a", attrs: (class: "course-name", href: "teaching/dziennikarstwo-danych.html"))[#"Dziennikarstwo danych"]
-#html.elem("div", attrs: (class: "course-desc"))[#"Czym jest dziennikarstwo danych: źródła i analiza danych, narzędzia, wizualizacja oraz krytyczna ocena praktyki dziennikarskiej."]
-#html.elem("div", attrs: (class: "course-terms"))[
-#html.elem("span", attrs: (class: "course-term"))[#"Zima 2025"]
-]
-]
-]
+#html.elem("section", attrs: (class: "panel"))[
+#html.elem("h2")[#"2025 winter term"]
+#html.elem("a", attrs: (class: "row", href: "teaching/wprowadzenie-metodologia.html"))[#html.elem("span", attrs: (class: "t"))[#"Wprowadzenie do metodologii badań społecznych"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/dziennikarstwo-danych.html"))[#html.elem("span", attrs: (class: "t"))[#"Dziennikarstwo danych"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/wyzwania-uprzedzenia.html"))[#html.elem("span", attrs: (class: "t"))[#"Wyzwania życia publicznego - uprzedzenia"]#html.elem("span", attrs: (class: "tag"))[PL]]
+#html.elem("a", attrs: (class: "row", href: "teaching/systemy-polityczne.html"))[#html.elem("span", attrs: (class: "t"))[#"Systemy polityczne"]#html.elem("span", attrs: (class: "tag"))[PL]]
 ]
 ]
 ]

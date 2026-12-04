@@ -307,13 +307,20 @@ body > .academic-page > main:has(.gc-book) { max-width: 1180px; }
 /* ---- Teaching course pages (lib/teaching.typ) --------------------------------
    The same panels and rows as the course landing pages on the Netlify teaching
    site (Teaching repo, house_site.css): by type or by session, switched in the
-   ribbon. */
+   ribbon. The Teaching landing (pages/teaching.typ) uses the same rows, one
+   panel per term, as the Netlify site's home page. */
 .teach { gap: 12px; }
 .teach-head { display: flex; align-items: baseline; gap: 16px; padding: 0 4px; }
 .teach-head a { font-size: 14px; color: var(--h-grey) !important; text-decoration: none !important; white-space: nowrap; }
 .teach-head h1 { margin: 0 !important; font-size: 21px !important; font-weight: 300 !important; color: var(--h-red); line-height: 1.2; }
 .teach .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 14px; align-items: start; }
 .teach .view-session { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.teach .cols.home { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.teach .tag {
+  flex: none; display: inline-block; margin-top: 2px; padding: 1px 9px; border-radius: 10px;
+  background: var(--h-desk); color: var(--h-grey);
+  font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+}
 .teach[data-view="type"] .view-session, .teach[data-view="session"] .view-type { display: none; }
 .teach .panel > h2 small { margin-left: auto; }
 .teach .panel h3 { margin: 14px 0 4px !important; font-size: 11px !important; font-weight: 500 !important; letter-spacing: 0.15em; text-transform: uppercase; color: var(--h-red); }
