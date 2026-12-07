@@ -7,7 +7,8 @@
 <meta name="theme-color" content="#8B0000">
 <!--
   What each Polish party's Sejm election manifesto stressed, 1991–2019, from the Manifesto
-  Project's coding. Embedded in pages/polish-political-analyses/party-manifestos.typ; works on
+  Project's coding, and (switch: Sejm / European Parliament) its European Parliament election
+  programme, 2004–2019, from the Euromanifesto study. Embedded in pages/polish-political-analyses/party-manifestos.typ; works on
   its own too. Data: manifestos.json beside this file, written by "Party manifestos/analysis/
   30_export.R" in the Polish political analyses repo and copied here by scripts/sync-analyses.py
   on each build. Logic in app.js; no libraries.
@@ -67,6 +68,10 @@ td.sig{font-weight:600}
 <div class="app" id="app">
   <div class="asof" id="asof">Loading the manifesto data…</div>
   <div class="toolbar">
+    <div class="seg" id="etype" role="group" aria-label="Elections">
+      <button type="button" data-t="sejm">Sejm</button>
+      <button type="button" data-t="ep">European Parliament</button>
+    </div>
     <div class="seg" id="views" role="tablist" aria-label="View">
       <button type="button" role="tab" data-v="profile">Manifesto</button>
       <button type="button" role="tab" data-v="time">Over time</button>
@@ -83,11 +88,15 @@ td.sig{font-weight:600}
     <p class="notice" id="pnotice" hidden></p>
     <div class="two">
       <div class="card" id="card"></div>
-      <div class="chartbox"><div class="charttitle">Share of the manifesto by domain, % of sentences (bars: 95% interval)</div><svg id="domains" role="img" aria-label="Domain shares"></svg></div>
+      <div class="chartbox"><div class="charttitle" id="domtitle">Share of the manifesto by domain, % of sentences (bars: 95% interval)</div><svg id="domains" role="img" aria-label="Domain shares"></svg><p class="help" id="domhelp" hidden></p></div>
     </div>
     <div class="two">
-      <div class="chartbox"><div class="charttitle">The ten categories it stressed most, % of sentences</div><svg id="top" role="img" aria-label="Most stressed categories"></svg></div>
+      <div class="chartbox"><div class="charttitle" id="toptitle">The ten categories it stressed most, % of sentences</div><svg id="top" role="img" aria-label="Most stressed categories"></svg></div>
       <div class="card" id="positions"></div>
+    </div>
+    <div class="two" id="emrow" hidden>
+      <div class="card" id="emcats"></div>
+      <div class="card" id="emdims"></div>
     </div>
   </section>
   <section class="view" id="v-time" aria-label="Over time" hidden>
@@ -133,6 +142,7 @@ td.sig{font-weight:600}
   </section>
   <footer class="credit" id="credit">
     <p><b>Data:</b> the <a href="https://manifesto-project.wzb.eu" target="_top">Manifesto Project</a>, WZB Berlin Social Science Center and IfDem Göttingen. Lehmann, Franzmann, Al-Gaddooa, Ivanusch, Riethmüller, Samstag, Volkens, Weßels and Zehnter (2026), <i>The Manifesto Data Collection</i>, Manifesto Project (MRG/CMP/MARPOR), version 2026a, <a href="https://doi.org/10.25522/manifesto.mpds.2026a" target="_top">doi.org/10.25522/manifesto.mpds.2026a</a>; and the <i>Manifesto Corpus</i>, version 2026-1. Expert ratings: the <a href="https://www.chesdata.eu" target="_top">Chapel Hill Expert Survey</a>. The dimensions on this page are my own readings of the Manifesto Project's coded categories, not its scales.</p>
+    <p><b>European Parliament programmes:</b> the Euromanifesto study, European Election Studies. Carteny, Reinl, Braun, Popa and Schmitt (2023), <i>European Parliament Election Study 1979–2019, Euromanifesto Study</i>, GESIS Data Archive, Cologne, ZA5102, data file version 3.0.0, <a href="https://doi.org/10.4232/1.14120" target="_top">doi.org/10.4232/1.14120</a>; EES (2023), <i>European Election Studies 1979–2019 Manifesto Study Data</i>. Its codes are mapped to the Manifesto Project's categories by me.</p>
   </footer>
 </div>
 <script src="../site-ui.js"></script>

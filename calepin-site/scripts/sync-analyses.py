@@ -140,7 +140,7 @@ FILES = [
     ("Governments/web/governments.json", "assets/governments/governments.json",
      {"meta", "cabinets", "posts", "ministries", "stats"}),
     ("Party manifestos/web/manifestos.json", "assets/party-manifestos/manifestos.json",
-     {"meta", "elections", "programmes", "categories", "domains", "ches", "chesCorrelations"}),
+     {"meta", "elections", "programmes", "categories", "domains", "ches", "chesCorrelations", "euromanifesto"}),
     ("Political attitudes/web/attitudes.json", "assets/political-attitudes/attitudes.json",
      {"meta", "attitudes"}),
     ("Election results/web/elections.json", "assets/election-results/elections.json",

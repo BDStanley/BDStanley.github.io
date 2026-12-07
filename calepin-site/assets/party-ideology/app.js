@@ -866,7 +866,8 @@ function manifestoDumbbell(prog, rated) {
 }
 function manifestoCard(p, w) {
   if (!MAN || !p.pl) return "";
-  const rated = MAN.ches.filter(c => c.wave === w && MANBY[c.programme]);
+  // Sejm manifestos only: the European Parliament programmes (electionType "ep") share the file
+  const rated = MAN.ches.filter(c => c.wave === w && MANBY[c.programme] && MANBY[c.programme].electionType !== "ep");
   const mine = rated.filter(c => String(MANBY[c.programme].ches) === String(p.id)).map(c => MANBY[c.programme]).sort((x, y) => x.election < y.election ? -1 : 1);
   if (!mine.length) return "";
   const base = "../../pages/polish-political-analyses/";
