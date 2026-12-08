@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "2026-11-30",
-    "n": 54
+    "updated": "2026-12-08",
+    "n": 55
   },
   "attitudes": [
     {
@@ -13,26 +13,33 @@
       "question": "Do Poles place themselves on the left or on the right?",
       "measure": "Average self-placement, from 0 (left) to 10 (right)",
       "start": "1990-06-01",
-      "last_data": "2026-10-06",
-      "n_readings": 900,
-      "n_surveys": 579,
+      "last_data": "2026-11-10",
+      "n_readings": 977,
+      "n_surveys": 656,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Central and Eastern Eurobarometer",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Justice Project",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "SWPS online panels",
+        "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -45,26 +52,33 @@
       "measure": "Average position on economic questions, from 0 (left) to 10 (right)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 345,
-      "n_surveys": 110,
+      "n_readings": 413,
+      "n_surveys": 127,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Central and Eastern Eurobarometer",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Justice Project",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-07",
       "breakdowns": ["issue", "party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -77,25 +91,34 @@
       "measure": "Average position on social and cultural questions, from 0 (libertarian) to 10 (traditional)",
       "start": "1990-05-01",
       "last_data": "2026-05-15",
-      "n_readings": 772,
-      "n_surveys": 232,
+      "n_readings": 906,
+      "n_surveys": 260,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
+        "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["issue", "party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -108,23 +131,30 @@
       "measure": "Average position on redistribution, from 0 (for redistribution from rich to poor) to 10 (against)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 87,
-      "n_surveys": 58,
+      "n_readings": 126,
+      "n_surveys": 74,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Justice Project",
+        "International Social Survey Programme (ISSP)",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -137,24 +167,29 @@
       "measure": "Average position on the role of the state in the economy, from 0 (state) to 10 (market)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 137,
-      "n_surveys": 82,
+      "n_readings": 155,
+      "n_surveys": 91,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Central and Eastern Eurobarometer",
         "Consolidation of Democracy in CEE",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "International Social Justice Project",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -167,8 +202,8 @@
       "measure": "Average position on public services and benefits, from 0 (more public services and benefits) to 10 (lower taxes and self-reliance)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 91,
-      "n_surveys": 54,
+      "n_readings": 99,
+      "n_surveys": 60,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -176,15 +211,20 @@
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Justice Project",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -197,19 +237,21 @@
       "measure": "Average position on trade and foreign capital, from 0 (free trade) to 10 (protection)",
       "start": "1995-04-01",
       "last_data": "2025-06-15",
-      "n_readings": 81,
-      "n_surveys": 58,
+      "n_readings": 100,
+      "n_surveys": 67,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Eurobarometer",
         "European Election Study",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
-        "Polish Panel Survey (POLPAN)"
+        "Polish Panel Survey (POLPAN)",
+        "Transatlantic Trends"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -222,15 +264,15 @@
       "measure": "Average position on support for agriculture, from 0 (urban interests: no special support) to 10 (rural interests: subsidies and protection)",
       "start": "1995-07-01",
       "last_data": "2024-06-24",
-      "n_readings": 17,
-      "n_surveys": 15,
+      "n_readings": 27,
+      "n_surveys": 21,
       "sources": [
         "CBOS",
         "Eurobarometer",
         "Other surveys",
         "Polish National Election Study (PGSW)"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-07",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -243,23 +285,30 @@
       "measure": "Average position on social lifestyle questions, from 0 (liberal) to 10 (conservative)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 357,
-      "n_surveys": 139,
+      "n_readings": 389,
+      "n_surveys": 151,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-07",
       "breakdowns": ["issue", "party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -272,22 +321,29 @@
       "measure": "Average position on gay and lesbian rights, from 0 (for equal rights) to 10 (against)",
       "start": "1990-06-01",
       "last_data": "2025-07-09",
-      "n_readings": 160,
-      "n_surveys": 85,
+      "n_readings": 173,
+      "n_surveys": 96,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -300,23 +356,28 @@
       "measure": "Average position on women's roles and rights, from 0 (equality) to 10 (traditional roles)",
       "start": "1990-06-01",
       "last_data": "2026-07-07",
-      "n_readings": 152,
-      "n_surveys": 51,
+      "n_readings": 195,
+      "n_surveys": 61,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "International Social Survey Programme (ISSP)",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -329,20 +390,25 @@
       "measure": "Average position on the Church and the state, from 0 (a secular state) to 10 (religious principles in politics)",
       "start": "1990-05-01",
       "last_data": "2025-12-10",
-      "n_readings": 139,
-      "n_surveys": 80,
+      "n_readings": 169,
+      "n_surveys": 88,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "European Values Study",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-07",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -355,20 +421,25 @@
       "measure": "Average position on crime and punishment, from 0 (civil liberties) to 10 (tough on crime)",
       "start": "1990-11-01",
       "last_data": "2025-12-10",
-      "n_readings": 84,
-      "n_surveys": 62,
+      "n_readings": 93,
+      "n_surveys": 69,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
+        "Diagnoza Społeczna",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -381,8 +452,8 @@
       "measure": "Average position on the environment and the climate, from 0 (environment first) to 10 (growth first)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 201,
-      "n_surveys": 105,
+      "n_readings": 209,
+      "n_surveys": 110,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
@@ -395,10 +466,11 @@
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Pulse of Europe (Times Mirror)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -409,24 +481,30 @@
       "short": "Immigration",
       "question": "Should Poland welcome immigrants and refugees?",
       "measure": "Average position on immigration and refugees, from 0 (open) to 10 (restrictive)",
-      "start": "1991-08-01",
+      "start": "1991-05-01",
       "last_data": "2026-07-07",
-      "n_readings": 317,
-      "n_surveys": 127,
+      "n_readings": 366,
+      "n_surveys": 142,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
+        "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -439,8 +517,8 @@
       "measure": "Average position on the integration of immigrants, from 0 (multiculturalism) to 10 (assimilation)",
       "start": "1994-07-01",
       "last_data": "2025-12-10",
-      "n_readings": 26,
-      "n_surveys": 19,
+      "n_readings": 29,
+      "n_surveys": 21,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -448,9 +526,10 @@
         "European Social Survey",
         "European Values Study",
         "Polish National Election Study (PGSW)",
-        "SWPS online panels"
+        "SWPS online panels",
+        "Transatlantic Trends"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -461,23 +540,29 @@
       "short": "Nationalism",
       "question": "What makes a true Pole?",
       "measure": "Average position on the nation, from 0 (cosmopolitan) to 10 (nationalist)",
-      "start": "1995-04-01",
+      "start": "1991-05-01",
       "last_data": "2025-12-10",
-      "n_readings": 54,
-      "n_surveys": 23,
+      "n_readings": 81,
+      "n_surveys": 34,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
+        "Diagnoza Społeczna",
         "European Social Survey",
         "European Values Study",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
         "SWPS online panels",
+        "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -490,19 +575,21 @@
       "measure": "Average position on minority rights, from 0 (more rights) to 10 (the majority first)",
       "start": "1990-10-01",
       "last_data": "2025-12-15",
-      "n_readings": 45,
-      "n_surveys": 27,
+      "n_readings": 48,
+      "n_surveys": 30,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Eurobarometer",
         "European Social Survey",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -515,23 +602,27 @@
       "measure": "Supporters of EU membership, % of those with a view",
       "start": "1990-11-01",
       "last_data": "2026-05-23",
-      "n_readings": 325,
-      "n_surveys": 292,
+      "n_readings": 349,
+      "n_surveys": 310,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Central and Eastern Eurobarometer",
         "Commercial polls",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
+        "Europinions (online panel)",
         "Flash Eurobarometer",
+        "IntUne",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
-        "Polish Panel Survey (POLPAN)"
+        "Polish Panel Survey (POLPAN)",
+        "Transatlantic Trends"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-07",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -544,23 +635,26 @@
       "measure": "Average position on European integration, from 0 (guard national independence) to 10 (closer integration)",
       "start": "1990-11-01",
       "last_data": "2026-04-15",
-      "n_readings": 232,
-      "n_surveys": 146,
+      "n_readings": 253,
+      "n_surveys": 158,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Central and Eastern Eurobarometer",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
+        "Europinions (online panel)",
         "Flash Eurobarometer",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -573,15 +667,16 @@
       "measure": "Average support for NATO and Poland's membership, from 0 (opposed) to 10 (strongly in favour)",
       "start": "1995-11-01",
       "last_data": "2025-03-18",
-      "n_readings": 64,
-      "n_surveys": 48,
+      "n_readings": 75,
+      "n_surveys": 59,
       "sources": [
         "CBOS",
         "Central and Eastern Eurobarometer",
         "Pew Global Attitudes",
-        "Polish National Election Study (PGSW)"
+        "Polish National Election Study (PGSW)",
+        "Transatlantic Trends"
       ],
-      "updated": "2026-11-10",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -593,9 +688,9 @@
       "question": "How satisfied are Poles with the way democracy works in Poland?",
       "measure": "Average satisfaction with the way democracy works in Poland, from 0 (not at all satisfied) to 10 (very satisfied)",
       "start": "1990-03-01",
-      "last_data": "2026-03-25",
-      "n_readings": 169,
-      "n_surveys": 167,
+      "last_data": "2026-04-18",
+      "n_readings": 191,
+      "n_surveys": 189,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -605,13 +700,17 @@
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
         "Flash Eurobarometer",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -624,11 +723,13 @@
       "measure": "Average support for democracy as the best form of government, from 0 (another system can be better) to 10 (democracy is best)",
       "start": "1992-09-01",
       "last_data": "2025-10-07",
-      "n_readings": 175,
-      "n_surveys": 82,
+      "n_readings": 183,
+      "n_surveys": 90,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "European Values Study",
         "Other surveys",
         "Pew Global Attitudes",
@@ -637,7 +738,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -649,21 +750,22 @@
       "question": "Do Poles support the government of the day?",
       "measure": "Average support for the government of the day, from 0 (opponent) to 10 (supporter)",
       "start": "1990-01-01",
-      "last_data": "2026-10-06",
-      "n_readings": 1520,
-      "n_surveys": 459,
+      "last_data": "2026-11-10",
+      "n_readings": 1527,
+      "n_surveys": 463,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
         "European Election Study",
         "European Social Survey",
+        "Europinions (online panel)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -676,10 +778,11 @@
       "measure": "Average position on executive power, from 0 (a constrained executive) to 10 (a strong leader unconstrained by parliament)",
       "start": "1992-01-01",
       "last_data": "2025-12-15",
-      "n_readings": 98,
-      "n_surveys": 58,
+      "n_readings": 109,
+      "n_surveys": 62,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
         "European Election Study",
         "European Values Study",
@@ -690,7 +793,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -713,7 +816,7 @@
         "Polish National Election Study (PGSW)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-07",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -726,20 +829,25 @@
       "measure": "Average position on populist attitudes, from 0 (trust in elected representatives) to 10 (the people against the elite)",
       "start": "1991-01-01",
       "last_data": "2025-12-15",
-      "n_readings": 84,
-      "n_surveys": 40,
+      "n_readings": 124,
+      "n_surveys": 49,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
         "European Election Study",
         "European Social Survey",
+        "Europinions (online panel)",
+        "International Social Justice Project",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Pulse of Europe (Times Mirror)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -751,22 +859,26 @@
       "question": "Do Poles feel they have a say in politics?",
       "measure": "Average sense of political efficacy, from 0 (people like me have no say) to 10 (people like me have a say)",
       "start": "1991-01-01",
-      "last_data": "2026-03-25",
-      "n_readings": 152,
-      "n_surveys": 120,
+      "last_data": "2026-04-18",
+      "n_readings": 192,
+      "n_surveys": 156,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Pulse of Europe (Times Mirror)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -778,22 +890,50 @@
       "question": "How interested are Poles in politics?",
       "measure": "Average interest in politics, from 0 (none) to 10 (very great)",
       "start": "1990-03-01",
-      "last_data": "2026-05-15",
-      "n_readings": 375,
-      "n_surveys": 375,
+      "last_data": "2026-05-20",
+      "n_readings": 388,
+      "n_surveys": 388,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Other surveys",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
+      "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
+    },
+    {
+      "slug": "corruption",
+      "file": "corruption.json",
+      "group": "Democracy and government",
+      "title": "Perceived corruption",
+      "short": "Corruption",
+      "question": "How widespread do Poles think corruption is?",
+      "measure": "Average perception of corruption, from 0 (rare or no problem) to 10 (very widespread, a very big problem)",
+      "start": "1991-07-01",
+      "last_data": "2026-02-14",
+      "n_readings": 104,
+      "n_surveys": 33,
+      "sources": [
+        "CBOS",
+        "Eurobarometer",
+        "International Social Survey Programme (ISSP)",
+        "Polish National Election Study (PGSW)"
+      ],
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -806,22 +946,27 @@
       "measure": "Average trust in parliament, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1990-01-01",
       "last_data": "2026-10-06",
-      "n_readings": 802,
-      "n_surveys": 438,
+      "n_readings": 814,
+      "n_surveys": 450,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -834,15 +979,17 @@
       "measure": "Average trust in politicians, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1991-01-01",
       "last_data": "2023-12-08",
-      "n_readings": 18,
-      "n_surveys": 18,
+      "n_readings": 21,
+      "n_surveys": 21,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
         "European Social Survey",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
         "Polish National Election Study (PGSW)"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -855,8 +1002,8 @@
       "measure": "Average trust in political parties, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1991-01-01",
       "last_data": "2026-03-25",
-      "n_readings": 84,
-      "n_surveys": 84,
+      "n_readings": 88,
+      "n_surveys": 88,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -864,11 +1011,12 @@
         "Eurobarometer",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -881,20 +1029,22 @@
       "measure": "Average trust in the courts and the justice system, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1990-06-01",
       "last_data": "2026-09-20",
-      "n_readings": 176,
-      "n_surveys": 173,
+      "n_readings": 181,
+      "n_surveys": 178,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Eurobarometer",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -907,20 +1057,22 @@
       "measure": "Average trust in the police, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1990-06-01",
       "last_data": "2026-09-20",
-      "n_readings": 157,
-      "n_surveys": 154,
+      "n_readings": 160,
+      "n_surveys": 157,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -945,7 +1097,7 @@
         "Polish National Election Study (PGSW)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -958,14 +1110,16 @@
       "measure": "Average trust in local government, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1992-11-01",
       "last_data": "2026-09-20",
-      "n_readings": 149,
-      "n_surveys": 145,
+      "n_readings": 153,
+      "n_surveys": 149,
       "sources": [
         "CBOS",
         "Eurobarometer",
-        "Polish National Election Study (PGSW)"
+        "IntUne",
+        "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -978,18 +1132,20 @@
       "measure": "Average trust in the European Union, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1990-06-01",
       "last_data": "2026-03-25",
-      "n_readings": 77,
-      "n_surveys": 77,
+      "n_readings": 87,
+      "n_surveys": 85,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Eurobarometer",
         "European Election Study",
         "European Values Study",
+        "Europinions (online panel)",
+        "IntUne",
         "Polish National Election Study (PGSW)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1002,19 +1158,20 @@
       "measure": "Average trust in the Church, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1990-01-01",
       "last_data": "2026-09-20",
-      "n_readings": 163,
-      "n_surveys": 160,
+      "n_readings": 164,
+      "n_surveys": 161,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Values Study",
+        "International Social Survey Programme (ISSP)",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1027,19 +1184,20 @@
       "measure": "Average trust in the press, television and the media, from 0 (no trust at all) to 10 (complete trust)",
       "start": "1990-06-01",
       "last_data": "2026-03-25",
-      "n_readings": 121,
-      "n_surveys": 73,
+      "n_readings": 129,
+      "n_surveys": 77,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Values Study",
+        "Europinions (online panel)",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1063,7 +1221,7 @@
         "Polish National Election Study (PGSW)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1075,21 +1233,26 @@
       "question": "Can most people be trusted?",
       "measure": "Average trust in other people, from 0 (you can't be too careful) to 10 (most people can be trusted)",
       "start": "1990-06-01",
-      "last_data": "2026-02-10",
-      "n_readings": 92,
-      "n_surveys": 55,
+      "last_data": "2026-05-20",
+      "n_readings": 105,
+      "n_surveys": 66,
       "sources": [
         "CBOS",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Social Survey",
         "European Values Study",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1102,19 +1265,21 @@
       "measure": "Average view of the country's direction, from 0 (wrong direction) to 10 (right direction)",
       "start": "1990-03-01",
       "last_data": "2026-11-10",
-      "n_readings": 546,
-      "n_surveys": 541,
+      "n_readings": 581,
+      "n_surveys": 576,
       "sources": [
         "CBOS",
         "Central and Eastern Eurobarometer",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Election Study",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
-        "Polish Panel Survey (POLPAN)"
+        "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)"
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1126,9 +1291,9 @@
       "question": "How do Poles rate the state of the Polish economy?",
       "measure": "Average rating of the Polish economy, from 0 (very bad) to 10 (very good)",
       "start": "1990-01-01",
-      "last_data": "2026-10-06",
-      "n_readings": 517,
-      "n_surveys": 517,
+      "last_data": "2026-11-10",
+      "n_readings": 520,
+      "n_surveys": 520,
       "sources": [
         "CBOS",
         "Eurobarometer",
@@ -1137,7 +1302,7 @@
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1150,8 +1315,8 @@
       "measure": "Average expectation for the Polish economy in the coming year, from 0 (much worse) to 10 (much better)",
       "start": "1990-01-01",
       "last_data": "2026-11-10",
-      "n_readings": 517,
-      "n_surveys": 515,
+      "n_readings": 519,
+      "n_surveys": 517,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -1159,11 +1324,12 @@
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
         "European Election Study",
+        "Europinions (online panel)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)"
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1176,23 +1342,31 @@
       "measure": "Average frequency of attending religious services, from 0 (never) to 10 (more than once a week)",
       "start": "1990-03-01",
       "last_data": "2026-11-10",
-      "n_readings": 491,
-      "n_surveys": 490,
+      "n_readings": 514,
+      "n_surveys": 512,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Central and Eastern Eurobarometer",
+        "Diagnoza Społeczna",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "International Social Justice Project",
+        "International Social Survey Programme (ISSP)",
+        "IntUne",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1205,23 +1379,29 @@
       "measure": "Average religiosity, from 0 (not at all religious) to 10 (deeply religious)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 417,
-      "n_surveys": 351,
+      "n_readings": 436,
+      "n_surveys": 360,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
         "European Election Study",
         "European Social Survey",
         "European Values Study",
+        "Europinions (online panel)",
+        "International Social Survey Programme (ISSP)",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)",
+        "Religious and Moral Pluralism (RAMP)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1234,16 +1414,17 @@
       "measure": "Average belief that hidden forces or conspiracies shape events, from 0 (disbelief) to 10 (strong belief)",
       "start": "1995-09-01",
       "last_data": "2023-04-29",
-      "n_readings": 33,
-      "n_surveys": 18,
+      "n_readings": 41,
+      "n_surveys": 22,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "European Social Survey",
         "Other surveys",
         "Polish National Election Study (PGSW)",
         "SWPS online panels"
       ],
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1256,18 +1437,20 @@
       "measure": "Average view of communist Poland, from 0 (very negative) to 10 (very positive)",
       "start": "1991-01-01",
       "last_data": "2021-11-09",
-      "n_readings": 44,
-      "n_surveys": 41,
+      "n_readings": 51,
+      "n_surveys": 47,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
         "European Values Study",
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1280,18 +1463,22 @@
       "measure": "Average view of the change of system after 1989, from 0 (not worth it, more losses) to 10 (worth it, more gains)",
       "start": "1991-01-01",
       "last_data": "2019-07-09",
-      "n_readings": 63,
-      "n_surveys": 33,
+      "n_readings": 84,
+      "n_surveys": 44,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Central and Eastern Eurobarometer",
         "Consolidation of Democracy in CEE",
+        "Diagnoza Społeczna",
         "Other surveys",
         "Pew Global Attitudes",
         "Polish National Election Study (PGSW)",
-        "Polish Panel Survey (POLPAN)"
+        "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
+        "Pulse of Europe (Times Mirror)"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1304,16 +1491,18 @@
       "measure": "Average support for decommunisation and lustration, from 0 (opposed) to 10 (strongly in favour)",
       "start": "1991-01-01",
       "last_data": "2011-11-15",
-      "n_readings": 18,
-      "n_surveys": 15,
+      "n_readings": 23,
+      "n_surveys": 19,
       "sources": [
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
         "Consolidation of Democracy in CEE",
         "Other surveys",
         "Polish National Election Study (PGSW)",
-        "Polish Panel Survey (POLPAN)"
+        "Polish Panel Survey (POLPAN)",
+        "Pulse of Europe (Times Mirror)"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1326,11 +1515,13 @@
       "measure": "Average rating of one's household's material situation, from 0 (very bad) to 10 (very good)",
       "start": "1990-01-01",
       "last_data": "2026-11-10",
-      "n_readings": 580,
-      "n_surveys": 538,
+      "n_readings": 599,
+      "n_surveys": 551,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Social Survey",
         "European Values Study",
@@ -1339,10 +1530,11 @@
         "Polish General Social Survey (PGSS)",
         "Polish National Election Study (PGSW)",
         "Polish Panel Survey (POLPAN)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1355,19 +1547,21 @@
       "measure": "Average expectation for one's household's material situation in the coming year, from 0 (much worse) to 10 (much better)",
       "start": "1990-11-01",
       "last_data": "2026-11-10",
-      "n_readings": 764,
-      "n_surveys": 484,
+      "n_readings": 768,
+      "n_surveys": 488,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
         "Central and Eastern Eurobarometer",
         "Consolidation of Democracy in CEE",
         "Eurobarometer",
+        "Europinions (online panel)",
         "Other surveys",
         "Pew Global Attitudes",
-        "Polish National Election Study (PGSW)"
+        "Polish National Election Study (PGSW)",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)"
       ],
-      "updated": "2026-11-21",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1380,19 +1574,22 @@
       "measure": "Average satisfaction with life as a whole, from 0 (not at all satisfied) to 10 (completely satisfied)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 125,
-      "n_surveys": 125,
+      "n_readings": 162,
+      "n_surveys": 161,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
+        "CBOS: NORPOL4 and POLTEST",
+        "Diagnoza Społeczna",
         "Eurobarometer",
         "European Social Survey",
         "European Values Study",
         "Pew Global Attitudes",
+        "Polish Social Data Archive studies (CBOS, IFiS PAN, Opinia24)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1405,17 +1602,19 @@
       "measure": "Average happiness, from 0 (not at all happy) to 10 (very happy)",
       "start": "1990-06-01",
       "last_data": "2026-05-15",
-      "n_readings": 31,
-      "n_surveys": 31,
+      "n_readings": 39,
+      "n_surveys": 39,
       "sources": [
         "CBOS",
+        "Diagnoza Społeczna",
         "European Social Survey",
         "European Values Study",
+        "International Social Survey Programme (ISSP)",
         "Polish General Social Survey (PGSS)",
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-11-11",
+      "updated": "2026-12-08",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     }
   ]
