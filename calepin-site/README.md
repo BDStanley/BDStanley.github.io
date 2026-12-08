@@ -65,7 +65,7 @@ Its `cv.yml` holds every publication and research project, and it now drives
 1. **`cv/cv.pdf`** — the downloadable CV (built by `typst compile cv/cv.typ`,
    with the academicv package for its settings and helpers; `cv.typ` draws
    the header, dated entries and numbered lists itself, in the website's type:
-   small dark-red capitals for section headings, grey dates and detail lines).
+   dark-red section headings in sentence case, grey dates and detail lines).
    `cv.typ` drops the `doi:…` at the end
    of each publication entry, so DOIs appear only on the website. Datasets
    keep theirs, since the DOI is their only reference.
@@ -230,7 +230,7 @@ cache, `_site/`, and `cv/cv.pdf` are all git-ignored (see `.gitignore`).
   near-black ink (`#141414`), antialiased, with tabular figures; every heading is
   light (300) dark red, h2 at `1.55rem` and h3 at `1.2rem`; neutral greys
   (`#4B4B4B`, `#767676`, `#D5D5D5`, `#ECECEC`) replace the old slate greys;
-  `.eyebrow` is the small uppercase tracked dark-red label; chart labels are
+  `.eyebrow` is the 15px dark-red label in sentence case (small spaced capitals were dropped in December 2026); chart labels are
   thin (300) Jost; and the navbar (2.6rem high on desktop) and footer are slim,
   with the brand in the light heading weight. A page's method note ("How this
   works", "About these figures") is a collapsed `<details class="method">` under

@@ -68,13 +68,12 @@ body {
 #quarto-document-content h2 { font-size: 1.55rem; letter-spacing: -0.01em; margin-top: 2.8rem; }
 #quarto-document-content h3 { font-size: 1.2rem; margin-top: 2.1rem; }
 #quarto-document-content h4 { font-size: 1.05rem; }
-/* Small uppercase tracked label in dark red, set above a heading or block. */
+/* Label in dark red, set above a heading or block. */
 .eyebrow {
-  font-size: 0.65rem;
+  font-size: 15px;
   font-weight: 500;
-  letter-spacing: 0.15em;
+  letter-spacing: normal;
   line-height: 1.3;
-  text-transform: uppercase;
   color: #8b0000;
 }
 /* Undo Quarto's 1rem above the first section heading on narrower screens. */
@@ -497,10 +496,8 @@ footer.footer a:focus-visible {
 }
 #quarto-document-content .gc-facts dt {
   margin: 0;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #767676;
 }
 #quarto-document-content .gc-facts dd {
@@ -574,10 +571,9 @@ footer.footer a:focus-visible {
   text-align: left;
 }
 .gc-review .gc-who {
-  font-size: 0.65rem;
+  font-size: 15px;
   font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
+  letter-spacing: normal;
   color: #8b0000;
 }
 .gc-review .gc-where {
@@ -792,7 +788,7 @@ details.method li {
    a 2px white gap between stacked segments, hairline grid, text in neutral
    greys (never the series colour), a legend for each multi-colour chart and a
    table under each one. The headline figures are set like the analyses' big
-   numbers: light dark red over a small uppercase label. Copied from the Calepin theme's css/90_site.css (where the
+   numbers: light dark red over a small label. Copied from the Calepin theme's css/90_site.css (where the
    data comes from scripts/update-reach.py); keep the two in step. */
 .reach-kpis {
   display: grid;
@@ -810,10 +806,8 @@ details.method li {
 .reach-kpi-label {
   display: block;
   margin-top: 0.3rem;
-  font-size: 0.65rem;
+  font-size: 0.78rem;
   font-weight: 500;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
   color: #767676;
 }
 @media (max-width: 600px) {
@@ -1041,10 +1035,8 @@ details.reach-table[open] > summary::after {
   vertical-align: top;
 }
 .reach-table th {
-  font-size: 0.65rem;
+  font-size: 0.78rem;
   font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #767676;
 }
 .reach-table .num {

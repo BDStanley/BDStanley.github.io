@@ -126,8 +126,8 @@
 // The CV's type follows the website's.
 // Website -> CV, at a 9pt body: row text 15px -> 9pt ink, weight 400; row titles
 // 500; sub-lines 14px soft grey -> 8.5pt; detail lines and year column 13px grey
-// -> 8pt; section labels 11px, weight 500, uppercase, tracked 0.15em, dark red
-// -> 6.8pt; the name light dark red like the home page's; bold in entries 600.
+// -> 8pt; section labels 15px, weight 500, sentence case, dark red
+// -> 9pt; the name light dark red like the home page's; bold in entries 600.
 #let house-red = rgb("#8B0000")
 #let house-ink = rgb("#141414")
 #let house-soft = rgb("#4B4B4B")
@@ -141,7 +141,7 @@
   show heading.where(level: 2): it => block(width: 100%, breakable: false, above: 0pt, below: 0pt)[
     #v(16pt)
     #set align(left)
-    #text(font: settings.font-heading, size: 6.8pt, weight: 500, tracking: 0.15em, fill: house-red, upper(it.body))
+    #text(font: settings.font-heading, size: 9pt, weight: 500, fill: house-red, it.body)
     #v(-3pt)
     #line(length: 100%, stroke: 0.5pt + house-rule)
     #v(6pt)

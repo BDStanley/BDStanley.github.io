@@ -144,11 +144,11 @@ main:has(.embed-frame--app) > :not(:has(.embed-frame--app)):not(.embed-frame--ap
 }
 .panel-title small, .panel > h2 small { margin-left: auto; font-size: 12px; font-weight: 400; color: var(--h-grey); white-space: nowrap; }
 .panel-title small a { color: var(--h-red); }
-.eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--h-red); }
+.eyebrow { font-size: 15px; font-weight: 500; letter-spacing: normal; color: var(--h-red); }
 .chip {
   display: inline-block; padding: 1px 9px; border-radius: 10px;
   background: rgba(165, 44, 96, 0.1); color: var(--h-plum) !important; text-decoration: none !important;
-  font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.6;
+  font-size: 13px; font-weight: 500; line-height: 1.6;
 }
 .chip.grey { background: var(--h-desk); color: var(--h-grey) !important; }
 
@@ -207,7 +207,7 @@ main:has(.embed-frame--app) > :not(:has(.embed-frame--app)):not(.embed-frame--ap
 .side-note { font-size: 13px; color: var(--h-soft); line-height: 1.45; padding-top: 8px; border-top: 1px solid var(--h-line); }
 .toc a { display: flex; justify-content: space-between; padding: 7px 8px; border-radius: 6px; font-size: 14px; color: var(--h-ink) !important; text-decoration: none !important; }
 .toc a span { color: var(--h-grey); }
-.pub-section h3 { margin: 18px 0 0 !important; font-size: 11px !important; font-weight: 500 !important; letter-spacing: 0.15em; text-transform: uppercase; color: var(--h-red); }
+.pub-section h3 { margin: 18px 0 0 !important; font-size: 15px !important; font-weight: 500 !important; letter-spacing: normal; color: var(--h-red); }
 .pub-section:first-of-type h3 { margin-top: 4px !important; }
 ol.pubs { list-style: none; margin: 0; padding: 0; }
 ol.pubs > li { display: flex; gap: 14px; padding: 12px 4px; margin: 0; border-top: 1px solid var(--h-line); }
@@ -319,11 +319,11 @@ body > .academic-page > main:has(.gc-book) { max-width: 1180px; }
 .teach .tag {
   flex: none; display: inline-block; margin-top: 2px; padding: 1px 9px; border-radius: 10px;
   background: var(--h-desk); color: var(--h-grey);
-  font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase;
+  font-size: 13px; font-weight: 500;
 }
 .teach[data-view="type"] .view-session, .teach[data-view="session"] .view-type { display: none; }
 .teach .panel > h2 small { margin-left: auto; }
-.teach .panel h3 { margin: 14px 0 4px !important; font-size: 11px !important; font-weight: 500 !important; letter-spacing: 0.15em; text-transform: uppercase; color: var(--h-red); }
+.teach .panel h3 { margin: 14px 0 4px !important; font-size: 15px !important; font-weight: 500 !important; letter-spacing: normal; color: var(--h-red); }
 .teach .panel .eyebrow { margin-bottom: 2px; }
 .teach .panel.session > h2 { font-size: 19px !important; }
 .teach .empty { margin: 4px 0 8px; color: var(--h-soft); }
@@ -340,7 +340,7 @@ body > .academic-page > main:has(.gc-book) { max-width: 1180px; }
 .teach .row .ki { flex: none; width: 22px; height: 22px; margin-top: 1px; fill: none; stroke: var(--h-grey); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .teach .row .t { flex: 1; min-width: 0; font-size: 15px; line-height: 1.35; }
 .teach .row .t a:not(.chip) { color: var(--h-ink) !important; text-decoration: none !important; }
-.teach .row .k { display: block; font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--h-grey); }
+.teach .row .k { display: block; font-size: 13px; font-weight: 500; color: var(--h-grey); }
 .teach .row .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .teach .row.soon { color: var(--h-grey) !important; }
 .teach .row.soon .n { background: none; border: 1px dashed #bbbbbb; color: var(--h-grey); }

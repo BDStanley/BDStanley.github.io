@@ -1,7 +1,7 @@
 #set document(title: [Good Change])
 #metadata((title: "Good Change")) <website-metadata>
 
-// Set like the Polish political analyses: small uppercase labels, a large light
+// Set like the Polish political analyses: small labels, a large light
 // dark-red title. On a computer screen the page is wider than the reading
 // column: the cover and the publication details beside the title and
 // description, then the reviews in two columns. Below 56rem it all stacks.
