@@ -6,7 +6,7 @@
  },
  "totals": {
   "documents": 41,
-  "works": 41,
+  "works": 40,
   "organisations": 61,
   "countries": 19,
   "first_year": 2013,
@@ -20,8 +20,8 @@
    "name": "Think tanks and foundations",
    "colour": "#2a78d6",
    "organisations": 43,
-   "records": 62,
-   "tip": "Think tanks and foundations: 43 organisations, behind 62 documents and works",
+   "records": 61,
+   "tip": "Think tanks and foundations: 43 organisations, behind 61 documents and works",
    "w": 1.0
   },
   {
@@ -115,18 +115,6 @@
    "colour": "#2a78d6",
    "tip": "Luxembourg Institute of Socio-Economic Research (think tank, Luxembourg): 3 research works",
    "w": 0.5
-  },
-  {
-   "name": "Center for the Study of Democracy",
-   "type": "think_tank",
-   "type_label": "think tank",
-   "country": "Bulgaria",
-   "documents": 0,
-   "works": 2,
-   "total": 2,
-   "colour": "#2a78d6",
-   "tip": "Center for the Study of Democracy (think tank, Bulgaria): 2 research works",
-   "w": 0.3333
   },
   {
    "name": "De Nederlandsche Bank",
@@ -233,7 +221,8 @@
    "works": 1,
    "total": 1,
    "colour": "#2a78d6",
-   "tip": "Baltic Studies Centre (think tank, Latvia): 1 research work"
+   "tip": "Baltic Studies Centre (think tank, Latvia): 1 research work",
+   "w": 0.1667
   },
   {
    "name": "Bank of Finland",
@@ -289,6 +278,17 @@
    "total": 1,
    "colour": "#2a78d6",
    "tip": "Center for a New American Security (think tank, United States): 1 policy document"
+  },
+  {
+   "name": "Center for the Study of Democracy",
+   "type": "think_tank",
+   "type_label": "think tank",
+   "country": "Bulgaria",
+   "documents": 0,
+   "works": 1,
+   "total": 1,
+   "colour": "#2a78d6",
+   "tip": "Center for the Study of Democracy (think tank, Bulgaria): 1 research work"
   },
   {
    "name": "Centre d'Etudes Prospectives et d'Informations Internationales",
@@ -794,16 +794,6 @@
    "w": 0.1739
   },
   {
-   "code": "BG",
-   "name": "Bulgaria",
-   "records": 3,
-   "organisations": 2,
-   "on_map": true,
-   "colour": "#e38070",
-   "tip": "Bulgaria: 3 documents and works, from 2 organisations",
-   "w": 0.1304
-  },
-  {
    "code": "IGO",
    "name": "International organisations",
    "records": 3,
@@ -851,6 +841,16 @@
    "on_map": true,
    "colour": "#e38070",
    "tip": "Belgium: 2 documents and works, from 1 organisation",
+   "w": 0.087
+  },
+  {
+   "code": "BG",
+   "name": "Bulgaria",
+   "records": 2,
+   "organisations": 2,
+   "on_map": true,
+   "colour": "#e38070",
+   "tip": "Bulgaria: 2 documents and works, from 2 organisations",
    "w": 0.087
   },
   {
@@ -1100,16 +1100,16 @@
    {
     "year": 2019,
     "label": "2019",
-    "count": 8,
-    "h": 0.5333,
+    "count": 7,
+    "h": 0.4667,
     "minor": true,
-    "tip": "2019: 8 documents and works (Think tanks and foundations 6, Government 2)",
+    "tip": "2019: 7 documents and works (Think tanks and foundations 5, Government 2)",
     "segments": [
      {
       "name": "Think tanks and foundations",
-      "count": 6,
+      "count": 5,
       "colour": "#2a78d6",
-      "tip": "2019, Think tanks and foundations: 6 documents and works"
+      "tip": "2019, Think tanks and foundations: 5 documents and works"
      },
      {
       "name": "Government",
@@ -1290,8 +1290,8 @@
    "title": "The Thin Ideology of Populism",
    "year": 2008,
    "documents": 26,
-   "works": 16,
-   "summary": "26 policy documents and 16 research works",
+   "works": 15,
+   "summary": "26 policy documents and 15 research works",
    "items": [
     {
      "date": "2026",
@@ -1598,15 +1598,6 @@
      "kind": "",
      "source": "sage",
      "orgs": "Dahrendorf Forum (think tank, Germany)"
-    },
-    {
-     "date": "2019",
-     "when": "2019",
-     "title": "The populist political logic and the analysis of the discursive construction of ‘the people’ and ‘the elite’",
-     "url": "https://doi.org/10.1075/dapsac.83.02cle",
-     "kind": "book chapter",
-     "source": "openalex",
-     "orgs": "Center for the Study of Democracy (think tank, Bulgaria)"
     },
     {
      "date": "2018",
@@ -2353,26 +2344,6 @@
      "name": "Barcelona Centre for International Affairs",
      "type": "government",
      "country": "ES",
-     "from": "openalex"
-    }
-   ],
-   "cites": [
-    "10.1080/13569310701822289"
-   ]
-  },
-  {
-   "id": "openalex:W2967874114",
-   "source": "openalex",
-   "title": "The populist political logic and the analysis of the discursive construction of ‘the people’ and ‘the elite’",
-   "url": "https://doi.org/10.1075/dapsac.83.02cle",
-   "date": "",
-   "year": 2019,
-   "kind": "book chapter",
-   "orgs": [
-    {
-     "name": "Center for the Study of Democracy",
-     "type": "think_tank",
-     "country": "BG",
      "from": "openalex"
     }
    ],

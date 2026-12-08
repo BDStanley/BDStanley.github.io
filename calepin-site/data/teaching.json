@@ -1014,6 +1014,13 @@
        "label": "Wizualizacja danych",
        "href": "/podstawy-dziennikarstwa-4-handout-x9b9t",
        "chips": []
+      },
+      {
+       "n": 5,
+       "released": true,
+       "label": "Budowanie narracji dziennikarstwa danych",
+       "href": "/podstawy-dziennikarstwa-5-handout-yg8sa",
+       "chips": []
       }
      ]
     },
@@ -1342,6 +1349,13 @@
        "chips": []
       },
       {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/podstawy-dziennikarstwa-5-handout-yg8sa",
+       "chips": []
+      },
+      {
        "kind": "exercises",
        "word": "Ćwiczenie",
        "label": "Ćwiczenie narracyjne --- Przykład (UK Housing)",
@@ -1503,7 +1517,7 @@
     }
    ],
    "status": {
-    "files": "Plików: 24",
+    "files": "Plików: 25",
     "next": null
    }
   },
