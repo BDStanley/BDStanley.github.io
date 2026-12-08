@@ -38,9 +38,7 @@
     #el("div", "who")[Ben Stanley]
     #el("div", "role")[Associate Professor of Social Science · Faculty of Social Sciences · SWPS University, Warsaw]
 
-    I am Associate Professor of Social Science in the Faculty of Social
-    Sciences, SWPS University, Warsaw. A political scientist and sociologist, I
-    study populism, illiberalism, democratic backsliding and electoral behaviour
+    A political scientist and sociologist, I study populism, illiberalism, democratic backsliding and electoral behaviour
     in Central and Eastern Europe, especially Poland.
 
     My most recent book,

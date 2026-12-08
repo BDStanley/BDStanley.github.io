@@ -1532,7 +1532,7 @@
    "by_type": [
     {
      "title": "Slajdy",
-     "note": "5 z 7",
+     "note": "6 z 7",
      "rows": [
       {
        "n": 1,
@@ -1571,8 +1571,10 @@
       },
       {
        "n": 6,
-       "released": false,
-       "text": "Dostępne od 7 grudnia"
+       "released": true,
+       "label": "Rola mediów w systemie politycznym",
+       "href": "/systemy-polityczne-6-slides-w3pyx",
+       "chips": []
       },
       {
        "n": 7,
@@ -1622,8 +1624,10 @@
       },
       {
        "n": 6,
-       "released": false,
-       "text": "Dostępne od 7 grudnia"
+       "released": true,
+       "label": "Rola mediów w systemie politycznym",
+       "href": "/systemy-polityczne-6-handout-zdtts",
+       "chips": []
       },
       {
        "n": 7,
@@ -1819,8 +1823,24 @@
     },
     {
      "n": 6,
-     "released": false,
-     "text": "Dostępne od 7 grudnia"
+     "released": true,
+     "lesson": "Rola mediów w systemie politycznym",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/systemy-polityczne-6-slides-w3pyx",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/systemy-polityczne-6-handout-zdtts",
+       "chips": []
+      }
+     ]
     },
     {
      "n": 7,
@@ -1830,8 +1850,8 @@
    ],
    "extra": [],
    "status": {
-    "files": "Plików: 13",
-    "next": "Następne zajęcia: 8 grudnia (KW2)"
+    "files": "Plików: 15",
+    "next": "Następne zajęcia: 15 grudnia (KW1)"
    }
   },
   "wprowadzenie-metodologia": {
@@ -2544,7 +2564,7 @@
    "by_type": [
     {
      "title": "Slides",
-     "note": "9 of 15",
+     "note": "10 of 15",
      "rows": [
       {
        "n": 1,
@@ -2611,28 +2631,30 @@
       },
       {
        "n": 10,
-       "released": false,
-       "text": "Available from 7 December"
+       "released": true,
+       "label": "Sampling and participant recruitment",
+       "href": "/social-research-methodology-10-slides-szx9s",
+       "chips": []
       },
       {
        "n": 11,
        "released": false,
-       "text": "Available from 14 December"
+       "text": "Available from 21 December"
       },
       {
        "n": 12,
        "released": false,
-       "text": "Available from 21 December"
+       "text": "Available from 11 January 2027"
       },
       {
        "n": 13,
        "released": false,
-       "text": "Available from 11 January 2027"
+       "text": "Available from 18 January 2027"
       },
       {
        "n": 14,
        "released": false,
-       "text": "Available from 18 January 2027"
+       "text": "Available from 21 January 2027"
       },
       {
        "n": 15,
@@ -2710,28 +2732,30 @@
       },
       {
        "n": 10,
-       "released": false,
-       "text": "Available from 7 December"
+       "released": true,
+       "label": "Sampling and participant recruitment",
+       "href": "/social-research-methodology-10-handout-66muf",
+       "chips": []
       },
       {
        "n": 11,
        "released": false,
-       "text": "Available from 14 December"
+       "text": "Available from 21 December"
       },
       {
        "n": 12,
        "released": false,
-       "text": "Available from 21 December"
+       "text": "Available from 11 January 2027"
       },
       {
        "n": 13,
        "released": false,
-       "text": "Available from 11 January 2027"
+       "text": "Available from 18 January 2027"
       },
       {
        "n": 14,
        "released": false,
-       "text": "Available from 18 January 2027"
+       "text": "Available from 21 January 2027"
       },
       {
        "n": 15,
@@ -2933,28 +2957,44 @@
     },
     {
      "n": 10,
-     "released": false,
-     "text": "Available from 7 December"
+     "released": true,
+     "lesson": "Sampling and participant recruitment",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slides",
+       "label": "Slides",
+       "href": "/social-research-methodology-10-slides-szx9s",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Study guide",
+       "label": "Study guide",
+       "href": "/social-research-methodology-10-handout-66muf",
+       "chips": []
+      }
+     ]
     },
     {
      "n": 11,
      "released": false,
-     "text": "Available from 14 December"
+     "text": "Available from 21 December"
     },
     {
      "n": 12,
      "released": false,
-     "text": "Available from 21 December"
+     "text": "Available from 11 January 2027"
     },
     {
      "n": 13,
      "released": false,
-     "text": "Available from 11 January 2027"
+     "text": "Available from 18 January 2027"
     },
     {
      "n": 14,
      "released": false,
-     "text": "Available from 18 January 2027"
+     "text": "Available from 21 January 2027"
     },
     {
      "n": 15,
@@ -2964,8 +3004,8 @@
    ],
    "extra": [],
    "status": {
-    "files": "18 files",
-    "next": "Next class: 8 December"
+    "files": "20 files",
+    "next": "Next class: 15 December"
    }
   },
   "english-professional-purposes": {
