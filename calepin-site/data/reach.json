@@ -2,34 +2,34 @@
  "_about": "Data behind the Citation reach page, from OpenAlex. Written by scripts/update-reach.py; see that file for what is counted and how.",
  "as_of": "2026-12",
  "totals": {
-  "citations": 3000,
-  "citing_works": 2636,
-  "scholars": 2997,
+  "citations": 3017,
+  "citing_works": 2653,
+  "scholars": 3014,
   "countries": 79,
   "my_works": 48,
   "first_year": 2008,
   "self_citing_works": 20,
-  "works_without_country": 601,
+  "works_without_country": 582,
   "citations_without_topic": 12,
   "citations_before_first_year": 2,
-  "citations_undated": 11,
-  "classified_citations": 2988
+  "citations_undated": 10,
+  "classified_citations": 3005
  },
  "fields": [
   {
    "name": "Social Sciences",
-   "citations": 2821,
+   "citations": 2837,
    "share": 94.4,
    "colour": "#8b0000",
    "w": 1.0,
-   "tip": "Social Sciences: 2,821 citations (94.4% of classified citations)"
+   "tip": "Social Sciences: 2,837 citations (94.4% of classified citations)"
   },
   {
    "name": "Arts and Humanities",
    "citations": 59,
    "share": 2.0,
    "colour": "#8b0000",
-   "w": 0.0209,
+   "w": 0.0208,
    "tip": "Arts and Humanities: 59 citations (2.0% of classified citations)"
   },
   {
@@ -37,16 +37,16 @@
    "citations": 37,
    "share": 1.2,
    "colour": "#8b0000",
-   "w": 0.0131,
+   "w": 0.013,
    "tip": "Business, Management and Accounting: 37 citations (1.2% of classified citations)"
   },
   {
    "name": "Economics, Econometrics and Finance",
-   "citations": 33,
+   "citations": 34,
    "share": 1.1,
    "colour": "#8b0000",
-   "w": 0.0117,
-   "tip": "Economics, Econometrics and Finance: 33 citations (1.1% of classified citations)"
+   "w": 0.012,
+   "tip": "Economics, Econometrics and Finance: 34 citations (1.1% of classified citations)"
   },
   {
    "name": "Psychology",
@@ -209,11 +209,11 @@
   {
    "name": "Political Science and International Relations",
    "field": "Social Sciences",
-   "citations": 2321,
-   "share": 77.7,
+   "citations": 2337,
+   "share": 77.8,
    "colour": "#2a78d6",
    "w": 1.0,
-   "tip": "Political Science and International Relations (Social Sciences): 2,321 citations"
+   "tip": "Political Science and International Relations (Social Sciences): 2,337 citations"
   },
   {
    "name": "Sociology and Political Science",
@@ -221,7 +221,7 @@
    "citations": 219,
    "share": 7.3,
    "colour": "#eb6834",
-   "w": 0.0944,
+   "w": 0.0937,
    "tip": "Sociology and Political Science (Social Sciences): 219 citations"
   },
   {
@@ -230,7 +230,7 @@
    "citations": 63,
    "share": 2.1,
    "colour": "#1baf7a",
-   "w": 0.0271,
+   "w": 0.027,
    "tip": "Law (Social Sciences): 63 citations"
   },
   {
@@ -239,7 +239,7 @@
    "citations": 45,
    "share": 1.5,
    "colour": "#eda100",
-   "w": 0.0194,
+   "w": 0.0193,
    "tip": "Communication (Social Sciences): 45 citations"
   },
   {
@@ -248,7 +248,7 @@
    "citations": 41,
    "share": 1.4,
    "colour": "#e87ba4",
-   "w": 0.0177,
+   "w": 0.0175,
    "tip": "Linguistics and Language (Social Sciences): 41 citations"
   },
   {
@@ -257,17 +257,17 @@
    "citations": 36,
    "share": 1.2,
    "colour": "#a9a79f",
-   "w": 0.0155,
+   "w": 0.0154,
    "tip": "Demography (Social Sciences): 36 citations"
   },
   {
    "name": "Economics and Econometrics",
    "field": "Economics, Econometrics and Finance",
-   "citations": 29,
+   "citations": 30,
    "share": 1.0,
    "colour": "#a9a79f",
-   "w": 0.0125,
-   "tip": "Economics and Econometrics (Economics, Econometrics and Finance): 29 citations"
+   "w": 0.0128,
+   "tip": "Economics and Econometrics (Economics, Econometrics and Finance): 30 citations"
   },
   {
    "name": "Gender Studies",
@@ -284,7 +284,7 @@
    "citations": 16,
    "share": 0.5,
    "colour": "#a9a79f",
-   "w": 0.0069,
+   "w": 0.0068,
    "tip": "Strategy and Management (Business, Management and Accounting): 16 citations"
   },
   {
@@ -428,7 +428,7 @@
    "citations": 5,
    "share": 0.2,
    "colour": "#a9a79f",
-   "w": 0.0022,
+   "w": 0.0021,
    "tip": "Accounting (Business, Management and Accounting): 5 citations"
   },
   {
@@ -437,7 +437,7 @@
    "citations": 5,
    "share": 0.2,
    "colour": "#a9a79f",
-   "w": 0.0022,
+   "w": 0.0021,
    "tip": "Management of Technology and Innovation (Business, Management and Accounting): 5 citations"
   },
   {
@@ -780,16 +780,16 @@
    {
     "year": 2013,
     "label": "2013",
-    "citations": 21,
-    "h": 0.035,
+    "citations": 22,
+    "h": 0.0367,
     "minor": true,
-    "tip": "2013: 21 citations (Political Science and International Relations 19, Communication 1, Other 1)",
+    "tip": "2013: 22 citations (Political Science and International Relations 20, Communication 1, Other 1)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 19,
+      "citations": 20,
       "colour": "#2a78d6",
-      "tip": "2013, Political Science and International Relations: 19 citations"
+      "tip": "2013, Political Science and International Relations: 20 citations"
      },
      {
       "name": "Communication",
@@ -1002,16 +1002,16 @@
    {
     "year": 2019,
     "label": "2019",
-    "citations": 265,
-    "h": 0.4417,
+    "citations": 267,
+    "h": 0.445,
     "minor": true,
-    "tip": "2019: 265 citations (Political Science and International Relations 211, Sociology and Political Science 12, Law 7, Communication 7, Linguistics and Language 3, Other 24, Unclassified 1)",
+    "tip": "2019: 267 citations (Political Science and International Relations 213, Sociology and Political Science 12, Law 7, Communication 7, Linguistics and Language 3, Other 24, Unclassified 1)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 211,
+      "citations": 213,
       "colour": "#2a78d6",
-      "tip": "2019, Political Science and International Relations: 211 citations"
+      "tip": "2019, Political Science and International Relations: 213 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1106,16 +1106,16 @@
    {
     "year": 2021,
     "label": "2021",
-    "citations": 271,
-    "h": 0.4517,
+    "citations": 276,
+    "h": 0.46,
     "minor": true,
-    "tip": "2021: 271 citations (Political Science and International Relations 223, Sociology and Political Science 14, Law 2, Communication 2, Linguistics and Language 2, Other 27, Unclassified 1)",
+    "tip": "2021: 276 citations (Political Science and International Relations 228, Sociology and Political Science 14, Law 2, Communication 2, Linguistics and Language 2, Other 27, Unclassified 1)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 223,
+      "citations": 228,
       "colour": "#2a78d6",
-      "tip": "2021, Political Science and International Relations: 223 citations"
+      "tip": "2021, Political Science and International Relations: 228 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1158,16 +1158,16 @@
    {
     "year": 2022,
     "label": "2022",
-    "citations": 273,
-    "h": 0.455,
+    "citations": 275,
+    "h": 0.4583,
     "minor": true,
-    "tip": "2022: 273 citations (Political Science and International Relations 205, Sociology and Political Science 18, Law 7, Communication 4, Linguistics and Language 3, Other 36)",
+    "tip": "2022: 275 citations (Political Science and International Relations 206, Sociology and Political Science 18, Law 7, Communication 4, Linguistics and Language 3, Other 37)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 205,
+      "citations": 206,
       "colour": "#2a78d6",
-      "tip": "2022, Political Science and International Relations: 205 citations"
+      "tip": "2022, Political Science and International Relations: 206 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1195,25 +1195,25 @@
      },
      {
       "name": "Other",
-      "citations": 36,
+      "citations": 37,
       "colour": "#a9a79f",
-      "tip": "2022, Other: 36 citations"
+      "tip": "2022, Other: 37 citations"
      }
     ]
    },
    {
     "year": 2023,
     "label": "2023",
-    "citations": 316,
-    "h": 0.5267,
+    "citations": 317,
+    "h": 0.5283,
     "minor": true,
-    "tip": "2023: 316 citations (Political Science and International Relations 251, Sociology and Political Science 23, Law 7, Communication 5, Linguistics and Language 1, Other 27, Unclassified 2)",
+    "tip": "2023: 317 citations (Political Science and International Relations 252, Sociology and Political Science 23, Law 7, Communication 5, Linguistics and Language 1, Other 27, Unclassified 2)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 251,
+      "citations": 252,
       "colour": "#2a78d6",
-      "tip": "2023, Political Science and International Relations: 251 citations"
+      "tip": "2023, Political Science and International Relations: 252 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1256,16 +1256,16 @@
    {
     "year": 2024,
     "label": "2024",
-    "citations": 406,
-    "h": 0.6767,
+    "citations": 407,
+    "h": 0.6783,
     "minor": true,
-    "tip": "2024: 406 citations (Political Science and International Relations 300, Sociology and Political Science 48, Law 8, Communication 1, Linguistics and Language 1, Other 47, Unclassified 1)",
+    "tip": "2024: 407 citations (Political Science and International Relations 301, Sociology and Political Science 48, Law 8, Communication 1, Linguistics and Language 1, Other 47, Unclassified 1)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 300,
+      "citations": 301,
       "colour": "#2a78d6",
-      "tip": "2024, Political Science and International Relations: 300 citations"
+      "tip": "2024, Political Science and International Relations: 301 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1308,16 +1308,16 @@
    {
     "year": 2025,
     "label": "2025",
-    "citations": 384,
-    "h": 0.64,
+    "citations": 387,
+    "h": 0.645,
     "minor": false,
-    "tip": "2025: 384 citations (Political Science and International Relations 284, Sociology and Political Science 35, Law 13, Communication 5, Linguistics and Language 4, Other 40, Unclassified 3)",
+    "tip": "2025: 387 citations (Political Science and International Relations 287, Sociology and Political Science 35, Law 13, Communication 5, Linguistics and Language 4, Other 40, Unclassified 3)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 284,
+      "citations": 287,
       "colour": "#2a78d6",
-      "tip": "2025, Political Science and International Relations: 284 citations"
+      "tip": "2025, Political Science and International Relations: 287 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1360,16 +1360,16 @@
    {
     "year": 2026,
     "label": "2026 (to December)",
-    "citations": 430,
-    "h": 0.7167,
+    "citations": 432,
+    "h": 0.72,
     "minor": true,
-    "tip": "2026 (to December): 430 citations (Political Science and International Relations 319, Sociology and Political Science 39, Law 10, Communication 9, Linguistics and Language 4, Other 48, Unclassified 1)",
+    "tip": "2026 (to December): 432 citations (Political Science and International Relations 321, Sociology and Political Science 39, Law 10, Communication 9, Linguistics and Language 4, Other 48, Unclassified 1)",
     "segments": [
      {
       "name": "Political Science and International Relations",
-      "citations": 319,
+      "citations": 321,
       "colour": "#2a78d6",
-      "tip": "2026, Political Science and International Relations: 319 citations"
+      "tip": "2026, Political Science and International Relations: 321 citations"
      },
      {
       "name": "Sociology and Political Science",
@@ -1415,47 +1415,47 @@
   {
    "code": "GB",
    "name": "United Kingdom",
-   "scholars": 292,
-   "works": 309,
+   "scholars": 296,
+   "works": 312,
    "colour": "#8b0000",
-   "tip": "United Kingdom: 292 citing scholars, in 309 citing works",
+   "tip": "United Kingdom: 296 citing scholars, in 312 citing works",
    "w": 1.0
   },
   {
    "code": "US",
    "name": "United States",
-   "scholars": 278,
-   "works": 273,
+   "scholars": 284,
+   "works": 279,
    "colour": "#8b0000",
-   "tip": "United States: 278 citing scholars, in 273 citing works",
-   "w": 0.9521
+   "tip": "United States: 284 citing scholars, in 279 citing works",
+   "w": 0.9595
   },
   {
    "code": "DE",
    "name": "Germany",
-   "scholars": 241,
-   "works": 238,
+   "scholars": 250,
+   "works": 244,
    "colour": "#8b0000",
-   "tip": "Germany: 241 citing scholars, in 238 citing works",
-   "w": 0.8253
+   "tip": "Germany: 250 citing scholars, in 244 citing works",
+   "w": 0.8446
   },
   {
    "code": "PL",
    "name": "Poland",
-   "scholars": 232,
-   "works": 219,
+   "scholars": 234,
+   "works": 221,
    "colour": "#8b0000",
-   "tip": "Poland: 232 citing scholars, in 219 citing works",
-   "w": 0.7945
+   "tip": "Poland: 234 citing scholars, in 221 citing works",
+   "w": 0.7905
   },
   {
    "code": "IT",
    "name": "Italy",
-   "scholars": 155,
-   "works": 135,
+   "scholars": 156,
+   "works": 139,
    "colour": "#8b0000",
-   "tip": "Italy: 155 citing scholars, in 135 citing works",
-   "w": 0.5308
+   "tip": "Italy: 156 citing scholars, in 139 citing works",
+   "w": 0.527
   },
   {
    "code": "NL",
@@ -1464,79 +1464,79 @@
    "works": 110,
    "colour": "#8b0000",
    "tip": "Netherlands: 102 citing scholars, in 110 citing works",
-   "w": 0.3493
-  },
-  {
-   "code": "ES",
-   "name": "Spain",
-   "scholars": 95,
-   "works": 102,
-   "colour": "#a72219",
-   "tip": "Spain: 95 citing scholars, in 102 citing works",
-   "w": 0.3253
+   "w": 0.3446
   },
   {
    "code": "CZ",
    "name": "Czechia",
-   "scholars": 94,
-   "works": 86,
+   "scholars": 101,
+   "works": 90,
+   "colour": "#8b0000",
+   "tip": "Czechia: 101 citing scholars, in 90 citing works",
+   "w": 0.3412
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "scholars": 96,
+   "works": 104,
    "colour": "#a72219",
-   "tip": "Czechia: 94 citing scholars, in 86 citing works",
-   "w": 0.3219
+   "tip": "Spain: 96 citing scholars, in 104 citing works",
+   "w": 0.3243
   },
   {
    "code": "TR",
    "name": "Turkey",
    "scholars": 91,
-   "works": 85,
+   "works": 87,
    "colour": "#a72219",
-   "tip": "Turkey: 91 citing scholars, in 85 citing works",
-   "w": 0.3116
+   "tip": "Turkey: 91 citing scholars, in 87 citing works",
+   "w": 0.3074
   },
   {
    "code": "SE",
    "name": "Sweden",
-   "scholars": 69,
-   "works": 64,
+   "scholars": 70,
+   "works": 65,
    "colour": "#a72219",
-   "tip": "Sweden: 69 citing scholars, in 64 citing works",
-   "w": 0.2363
+   "tip": "Sweden: 70 citing scholars, in 65 citing works",
+   "w": 0.2365
   },
   {
    "code": "AT",
    "name": "Austria",
-   "scholars": 66,
-   "works": 71,
+   "scholars": 69,
+   "works": 75,
    "colour": "#a72219",
-   "tip": "Austria: 66 citing scholars, in 71 citing works",
-   "w": 0.226
+   "tip": "Austria: 69 citing scholars, in 75 citing works",
+   "w": 0.2331
   },
   {
    "code": "HU",
    "name": "Hungary",
-   "scholars": 63,
-   "works": 56,
+   "scholars": 67,
+   "works": 60,
    "colour": "#a72219",
-   "tip": "Hungary: 63 citing scholars, in 56 citing works",
-   "w": 0.2158
+   "tip": "Hungary: 67 citing scholars, in 60 citing works",
+   "w": 0.2264
   },
   {
    "code": "BE",
    "name": "Belgium",
-   "scholars": 59,
-   "works": 63,
+   "scholars": 61,
+   "works": 66,
    "colour": "#a72219",
-   "tip": "Belgium: 59 citing scholars, in 63 citing works",
-   "w": 0.2021
+   "tip": "Belgium: 61 citing scholars, in 66 citing works",
+   "w": 0.2061
   },
   {
    "code": "FR",
    "name": "France",
-   "scholars": 56,
-   "works": 74,
+   "scholars": 57,
+   "works": 77,
    "colour": "#a72219",
-   "tip": "France: 56 citing scholars, in 74 citing works",
-   "w": 0.1918
+   "tip": "France: 57 citing scholars, in 77 citing works",
+   "w": 0.1926
   },
   {
    "code": "CH",
@@ -1545,7 +1545,7 @@
    "works": 50,
    "colour": "#a72219",
    "tip": "Switzerland: 50 citing scholars, in 50 citing works",
-   "w": 0.1712
+   "w": 0.1689
   },
   {
    "code": "BR",
@@ -1582,10 +1582,10 @@
   {
    "code": "RO",
    "name": "Romania",
-   "scholars": 39,
-   "works": 32,
+   "scholars": 41,
+   "works": 33,
    "colour": "#c13d30",
-   "tip": "Romania: 39 citing scholars, in 32 citing works"
+   "tip": "Romania: 41 citing scholars, in 33 citing works"
   },
   {
    "code": "ID",
@@ -1622,10 +1622,18 @@
   {
    "code": "UA",
    "name": "Ukraine",
-   "scholars": 23,
-   "works": 19,
+   "scholars": 25,
+   "works": 20,
+   "colour": "#c13d30",
+   "tip": "Ukraine: 25 citing scholars, in 20 citing works"
+  },
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "scholars": 22,
+   "works": 25,
    "colour": "#d55d4b",
-   "tip": "Ukraine: 23 citing scholars, in 19 citing works"
+   "tip": "Portugal: 22 citing scholars, in 25 citing works"
   },
   {
    "code": "CL",
@@ -1634,14 +1642,6 @@
    "works": 23,
    "colour": "#d55d4b",
    "tip": "Chile: 20 citing scholars, in 23 citing works"
-  },
-  {
-   "code": "PT",
-   "name": "Portugal",
-   "scholars": 20,
-   "works": 23,
-   "colour": "#d55d4b",
-   "tip": "Portugal: 20 citing scholars, in 23 citing works"
   },
   {
    "code": "IE",
@@ -1676,20 +1676,28 @@
    "tip": "Peru: 18 citing scholars, in 3 citing works"
   },
   {
+   "code": "KR",
+   "name": "South Korea",
+   "scholars": 18,
+   "works": 13,
+   "colour": "#d55d4b",
+   "tip": "South Korea: 18 citing scholars, in 13 citing works"
+  },
+  {
+   "code": "RU",
+   "name": "Russia",
+   "scholars": 17,
+   "works": 17,
+   "colour": "#d55d4b",
+   "tip": "Russia: 17 citing scholars, in 17 citing works"
+  },
+  {
    "code": "CN",
    "name": "China",
    "scholars": 16,
    "works": 15,
    "colour": "#d55d4b",
    "tip": "China: 16 citing scholars, in 15 citing works"
-  },
-  {
-   "code": "RU",
-   "name": "Russia",
-   "scholars": 16,
-   "works": 16,
-   "colour": "#d55d4b",
-   "tip": "Russia: 16 citing scholars, in 16 citing works"
   },
   {
    "code": "IN",
@@ -1740,14 +1748,6 @@
    "tip": "South Africa: 13 citing scholars, in 10 citing works"
   },
   {
-   "code": "KR",
-   "name": "South Korea",
-   "scholars": 13,
-   "works": 9,
-   "colour": "#d55d4b",
-   "tip": "South Korea: 13 citing scholars, in 9 citing works"
-  },
-  {
    "code": "EE",
    "name": "Estonia",
    "scholars": 12,
@@ -1766,18 +1766,18 @@
   {
    "code": "RS",
    "name": "Serbia",
-   "scholars": 11,
-   "works": 7,
+   "scholars": 10,
+   "works": 6,
    "colour": "#d55d4b",
-   "tip": "Serbia: 11 citing scholars, in 7 citing works"
+   "tip": "Serbia: 10 citing scholars, in 6 citing works"
   },
   {
    "code": "CO",
    "name": "Colombia",
    "scholars": 9,
-   "works": 11,
+   "works": 12,
    "colour": "#e38070",
-   "tip": "Colombia: 9 citing scholars, in 11 citing works"
+   "tip": "Colombia: 9 citing scholars, in 12 citing works"
   },
   {
    "code": "LT",
@@ -1820,6 +1820,14 @@
    "tip": "Pakistan: 7 citing scholars, in 6 citing works"
   },
   {
+   "code": "BG",
+   "name": "Bulgaria",
+   "scholars": 6,
+   "works": 8,
+   "colour": "#e38070",
+   "tip": "Bulgaria: 6 citing scholars, in 8 citing works"
+  },
+  {
    "code": "HK",
    "name": "Hong Kong",
    "scholars": 6,
@@ -1834,22 +1842,6 @@
    "works": 3,
    "colour": "#e38070",
    "tip": "Albania: 5 citing scholars, in 3 citing works"
-  },
-  {
-   "code": "BG",
-   "name": "Bulgaria",
-   "scholars": 5,
-   "works": 6,
-   "colour": "#e38070",
-   "tip": "Bulgaria: 5 citing scholars, in 6 citing works"
-  },
-  {
-   "code": "GE",
-   "name": "Georgia",
-   "scholars": 5,
-   "works": 4,
-   "colour": "#e38070",
-   "tip": "Georgia: 5 citing scholars, in 4 citing works"
   },
   {
    "code": "MY",
@@ -1900,20 +1892,20 @@
    "tip": "Jordan: 4 citing scholars, in 3 citing works"
   },
   {
-   "code": "PH",
-   "name": "Philippines",
-   "scholars": 4,
-   "works": 2,
-   "colour": "#eda496",
-   "tip": "Philippines: 4 citing scholars, in 2 citing works"
-  },
-  {
    "code": "CY",
    "name": "Cyprus",
    "scholars": 3,
    "works": 3,
    "colour": "#eda496",
    "tip": "Cyprus: 3 citing scholars, in 3 citing works"
+  },
+  {
+   "code": "GE",
+   "name": "Georgia",
+   "scholars": 3,
+   "works": 3,
+   "colour": "#eda496",
+   "tip": "Georgia: 3 citing scholars, in 3 citing works"
   },
   {
    "code": "KE",
@@ -1986,6 +1978,14 @@
    "works": 2,
    "colour": "#eda496",
    "tip": "Palestine: 2 citing scholars, in 2 citing works"
+  },
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "scholars": 2,
+   "works": 1,
+   "colour": "#eda496",
+   "tip": "Philippines: 2 citing scholars, in 1 citing work"
   },
   {
    "code": "DZ",

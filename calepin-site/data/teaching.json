@@ -427,7 +427,7 @@
     "semestr letni 2026/27",
     "Grupa W1"
    ],
-   "quiz": false,
+   "quiz": true,
    "syllabus": null,
    "empty": "Materiały do każdych zajęć pojawiają się tutaj dzień przed zajęciami.",
    "by_type": [
@@ -963,7 +963,7 @@
       {
        "n": 5,
        "released": true,
-       "label": "Budowanie narracji --- od danych do historii",
+       "label": "Budowanie narracji: od danych do historii",
        "href": "/podstawy-dziennikarstwa-5-slides-tqxvv",
        "chips": []
       }
@@ -997,14 +997,14 @@
       {
        "n": 3,
        "released": true,
-       "label": "Datawrapper --- poradnik do ćwiczenia",
+       "label": "Datawrapper: poradnik do ćwiczenia",
        "href": "/podstawy-dziennikarstwa-3-handout-datawrapper-anqx2",
        "chips": []
       },
       {
        "n": 3,
        "released": true,
-       "label": "jamovi --- poradnik do ćwiczenia",
+       "label": "jamovi: poradnik do ćwiczenia",
        "href": "/podstawy-dziennikarstwa-3-handout-jamovi-agqhc",
        "chips": []
       },
@@ -1339,7 +1339,7 @@
     {
      "n": 5,
      "released": true,
-     "lesson": "Budowanie narracji --- od danych do historii",
+     "lesson": "Budowanie narracji: od danych do historii",
      "rows": [
       {
        "kind": "slides",
@@ -1551,7 +1551,7 @@
       {
        "n": 1,
        "released": true,
-       "label": "Systemy polityczne - pojęcia i typy",
+       "label": "Systemy polityczne: pojęcia i typy",
        "href": "/systemy-polityczne-1-slides-8taqg",
        "chips": []
       },
@@ -1604,7 +1604,7 @@
       {
        "n": 1,
        "released": true,
-       "label": "Systemy polityczne — pojęcia i typy",
+       "label": "Systemy polityczne: pojęcia i typy",
        "href": "/systemy-polityczne-1-handout-te3wa",
        "chips": []
       },
@@ -1697,7 +1697,7 @@
     {
      "n": 1,
      "released": true,
-     "lesson": "Systemy polityczne - pojęcia i typy",
+     "lesson": "Systemy polityczne: pojęcia i typy",
      "rows": [
       {
        "kind": "slides",
