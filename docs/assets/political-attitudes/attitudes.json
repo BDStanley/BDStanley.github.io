@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-10",
     "n": 55
   },
   "attitudes": [
@@ -13,9 +13,9 @@
       "question": "Do Poles place themselves on the left or on the right?",
       "measure": "Average self-placement, from 0 (left) to 10 (right)",
       "start": "1990-06-01",
-      "last_data": "2026-11-10",
-      "n_readings": 977,
-      "n_surveys": 656,
+      "last_data": "2026-11-30",
+      "n_readings": 978,
+      "n_surveys": 657,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -39,7 +39,7 @@
         "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -166,9 +166,9 @@
       "question": "Should the economy be run by the state or by the market?",
       "measure": "Average position on the role of the state in the economy, from 0 (state) to 10 (market)",
       "start": "1990-06-01",
-      "last_data": "2026-05-15",
-      "n_readings": 155,
-      "n_surveys": 91,
+      "last_data": "2026-11-30",
+      "n_readings": 156,
+      "n_surveys": 92,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -189,7 +189,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -201,9 +201,9 @@
       "question": "Should the state provide more, or should taxes be lower?",
       "measure": "Average position on public services and benefits, from 0 (more public services and benefits) to 10 (lower taxes and self-reliance)",
       "start": "1990-06-01",
-      "last_data": "2026-05-15",
-      "n_readings": 99,
-      "n_surveys": 60,
+      "last_data": "2026-11-30",
+      "n_readings": 100,
+      "n_surveys": 61,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -224,7 +224,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -320,9 +320,9 @@
       "question": "Do Poles support equal rights for gay and lesbian couples?",
       "measure": "Average position on gay and lesbian rights, from 0 (for equal rights) to 10 (against)",
       "start": "1990-06-01",
-      "last_data": "2025-07-09",
-      "n_readings": 173,
-      "n_surveys": 96,
+      "last_data": "2026-11-30",
+      "n_readings": 176,
+      "n_surveys": 97,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -343,7 +343,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -451,9 +451,9 @@
       "question": "Should the environment come before economic growth?",
       "measure": "Average position on the environment and the climate, from 0 (environment first) to 10 (growth first)",
       "start": "1990-06-01",
-      "last_data": "2026-05-15",
-      "n_readings": 209,
-      "n_surveys": 110,
+      "last_data": "2026-11-30",
+      "n_readings": 210,
+      "n_surveys": 111,
       "sources": [
         "CBOS",
         "Consolidation of Democracy in CEE",
@@ -470,7 +470,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -482,9 +482,9 @@
       "question": "Should Poland welcome immigrants and refugees?",
       "measure": "Average position on immigration and refugees, from 0 (open) to 10 (restrictive)",
       "start": "1991-05-01",
-      "last_data": "2026-07-07",
-      "n_readings": 366,
-      "n_surveys": 142,
+      "last_data": "2026-11-30",
+      "n_readings": 368,
+      "n_surveys": 143,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -504,7 +504,7 @@
         "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -541,9 +541,9 @@
       "question": "What makes a true Pole?",
       "measure": "Average position on the nation, from 0 (cosmopolitan) to 10 (nationalist)",
       "start": "1991-05-01",
-      "last_data": "2025-12-10",
-      "n_readings": 81,
-      "n_surveys": 34,
+      "last_data": "2026-11-30",
+      "n_readings": 83,
+      "n_surveys": 35,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -562,7 +562,7 @@
         "Transatlantic Trends",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -574,9 +574,9 @@
       "question": "Should national and ethnic minorities have more rights?",
       "measure": "Average position on minority rights, from 0 (more rights) to 10 (the majority first)",
       "start": "1990-10-01",
-      "last_data": "2025-12-15",
-      "n_readings": 48,
-      "n_surveys": 30,
+      "last_data": "2026-11-30",
+      "n_readings": 49,
+      "n_surveys": 31,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -589,7 +589,7 @@
         "Polish Panel Survey (POLPAN)",
         "SWPS online panels"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -601,9 +601,9 @@
       "question": "Do Poles support their country's membership of the European Union?",
       "measure": "Supporters of EU membership, % of those with a view",
       "start": "1990-11-01",
-      "last_data": "2026-05-23",
-      "n_readings": 349,
-      "n_surveys": 310,
+      "last_data": "2026-11-30",
+      "n_readings": 352,
+      "n_surveys": 312,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -622,7 +622,7 @@
         "Polish Panel Survey (POLPAN)",
         "Transatlantic Trends"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-09",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -634,9 +634,9 @@
       "question": "Should Poland seek closer European integration or guard its independence?",
       "measure": "Average position on European integration, from 0 (guard national independence) to 10 (closer integration)",
       "start": "1990-11-01",
-      "last_data": "2026-04-15",
-      "n_readings": 253,
-      "n_surveys": 158,
+      "last_data": "2026-11-30",
+      "n_readings": 254,
+      "n_surveys": 159,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -654,7 +654,7 @@
         "Polish Panel Survey (POLPAN)",
         "SWPS online panels"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-09",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -777,9 +777,9 @@
       "question": "Would a strong leader unconstrained by parliament be good for Poland?",
       "measure": "Average position on executive power, from 0 (a constrained executive) to 10 (a strong leader unconstrained by parliament)",
       "start": "1992-01-01",
-      "last_data": "2025-12-15",
-      "n_readings": 109,
-      "n_surveys": 62,
+      "last_data": "2026-11-30",
+      "n_readings": 113,
+      "n_surveys": 63,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -793,7 +793,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -805,9 +805,9 @@
       "question": "Should the courts be able to stop the government?",
       "measure": "Average position on judicial independence, from 0 (independent courts) to 10 (government influence over the courts)",
       "start": "1995-01-01",
-      "last_data": "2026-05-15",
-      "n_readings": 25,
-      "n_surveys": 19,
+      "last_data": "2026-11-30",
+      "n_readings": 26,
+      "n_surveys": 20,
       "sources": [
         "CBOS",
         "European Election Study",
@@ -816,7 +816,7 @@
         "Polish National Election Study (PGSW)",
         "SWPS online panels"
       ],
-      "updated": "2026-12-07",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -890,9 +890,9 @@
       "question": "How interested are Poles in politics?",
       "measure": "Average interest in politics, from 0 (none) to 10 (very great)",
       "start": "1990-03-01",
-      "last_data": "2026-05-20",
-      "n_readings": 388,
-      "n_surveys": 388,
+      "last_data": "2026-11-30",
+      "n_readings": 389,
+      "n_surveys": 389,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -912,7 +912,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1341,9 +1341,9 @@
       "question": "How often do Poles go to church?",
       "measure": "Average frequency of attending religious services, from 0 (never) to 10 (more than once a week)",
       "start": "1990-03-01",
-      "last_data": "2026-11-10",
-      "n_readings": 514,
-      "n_surveys": 512,
+      "last_data": "2026-11-30",
+      "n_readings": 515,
+      "n_surveys": 513,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -1366,7 +1366,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1378,9 +1378,9 @@
       "question": "How religious are Poles?",
       "measure": "Average religiosity, from 0 (not at all religious) to 10 (deeply religious)",
       "start": "1990-06-01",
-      "last_data": "2026-05-15",
-      "n_readings": 436,
-      "n_surveys": 360,
+      "last_data": "2026-11-30",
+      "n_readings": 437,
+      "n_surveys": 361,
       "sources": [
         "CBOS",
         "CBOS: NORPOL4 and POLTEST",
@@ -1401,7 +1401,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
@@ -1514,9 +1514,9 @@
       "question": "How do Poles rate their household's material situation?",
       "measure": "Average rating of one's household's material situation, from 0 (very bad) to 10 (very good)",
       "start": "1990-01-01",
-      "last_data": "2026-11-10",
-      "n_readings": 599,
-      "n_surveys": 551,
+      "last_data": "2026-11-30",
+      "n_readings": 600,
+      "n_surveys": 552,
       "sources": [
         "Candidate Countries Eurobarometer",
         "CBOS",
@@ -1534,7 +1534,7 @@
         "SWPS online panels",
         "World Values Survey"
       ],
-      "updated": "2026-12-08",
+      "updated": "2026-12-10",
       "breakdowns": ["party", "age", "sex", "age_sex", "educ", "residence"]
     },
     {
