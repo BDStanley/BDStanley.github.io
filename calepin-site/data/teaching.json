@@ -2399,16 +2399,18 @@
    ],
    "quiz": false,
    "syllabus": null,
-   "empty": "Materiały do każdych zajęć pojawiają się tutaj dzień przed zajęciami.",
+   "empty": null,
    "by_type": [
     {
      "title": "Slajdy",
-     "note": "0 z 6",
+     "note": "1 z 6",
      "rows": [
       {
        "n": 1,
-       "released": false,
-       "text": "Dostępne od 14 grudnia"
+       "released": true,
+       "label": "Stereotypy, uprzedzenia i dyskryminacja",
+       "href": "/wyzwania-uprzedzenia-1-slides-vxfbt",
+       "chips": []
       },
       {
        "n": 2,
@@ -2443,8 +2445,10 @@
      "rows": [
       {
        "n": 1,
-       "released": false,
-       "text": "Dostępne od 14 grudnia"
+       "released": true,
+       "label": "Stereotypy, uprzedzenia i dyskryminacja",
+       "href": "/wyzwania-uprzedzenia-1-handout-zb6sb",
+       "chips": []
       },
       {
        "n": 2,
@@ -2479,8 +2483,15 @@
      "rows": [
       {
        "n": 1,
-       "released": false,
-       "text": "Dostępne od 14 grudnia"
+       "released": true,
+       "label": "Stereotypy, uprzedzenia i dyskryminacja",
+       "href": "/wyzwania-uprzedzenia-1-exercise-wtwku",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wyzwania-uprzedzenia-1-exercise-answers-s8d2k"
+        ]
+       ]
       },
       {
        "n": 2,
@@ -2518,8 +2529,36 @@
    "sessions": [
     {
      "n": 1,
-     "released": false,
-     "text": "Dostępne od 14 grudnia"
+     "released": true,
+     "lesson": "Stereotypy, uprzedzenia i dyskryminacja",
+     "rows": [
+      {
+       "kind": "slides",
+       "word": "Slajdy",
+       "label": "Slajdy",
+       "href": "/wyzwania-uprzedzenia-1-slides-vxfbt",
+       "chips": []
+      },
+      {
+       "kind": "handouts",
+       "word": "Materiał do nauki",
+       "label": "Materiał do nauki",
+       "href": "/wyzwania-uprzedzenia-1-handout-zb6sb",
+       "chips": []
+      },
+      {
+       "kind": "exercises",
+       "word": "Ćwiczenie",
+       "label": "Stereotypy, uprzedzenia i dyskryminacja",
+       "href": "/wyzwania-uprzedzenia-1-exercise-wtwku",
+       "chips": [
+        [
+         "odpowiedzi",
+         "/wyzwania-uprzedzenia-1-exercise-answers-s8d2k"
+        ]
+       ]
+      }
+     ]
     },
     {
      "n": 2,
@@ -2549,7 +2588,7 @@
    ],
    "extra": [],
    "status": {
-    "files": "Plików: 0",
+    "files": "Plików: 3",
     "next": "Następne zajęcia: 15 grudnia"
    }
   },
